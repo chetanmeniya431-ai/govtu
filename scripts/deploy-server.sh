@@ -27,6 +27,7 @@ say()  { echo -e "\n==> $*"; }
 warn() { echo "    WARNING: $*"; }
 die()  { echo "    ERROR: $*" >&2; exit 1; }
 
+main() {
 [ "$(id -u)" = "0" ] || die "run as root"
 command -v docker >/dev/null || die "docker is not installed"
 docker compose version >/dev/null 2>&1 || die "docker compose plugin is missing"
@@ -85,8 +86,8 @@ if docker ps --format '{{.Names}}' | grep -qx jenkins; then
     trap 'docker start jenkins >/dev/null 2>&1 && echo "    Jenkins started again"' EXIT
 fi
 cd "$DIR"
-docker compose build app 2>&1 | tail -3 || { warn "build failed, retrying in 20 s"; sleep 20; docker compose build app 2>&1 | tail -3; }
-docker compose up -d 2>&1 | tail -3
+docker compose build app < /dev/null 2>&1 | tail -3 || { warn "build failed, retrying in 20 s"; sleep 20; docker compose build app < /dev/null 2>&1 | tail -3; }
+docker compose up -d < /dev/null 2>&1 | tail -3
 
 echo "    waiting for the app (migrate + content import + asset build, about 1-2 minutes)..."
 ok=""
@@ -95,9 +96,9 @@ for i in $(seq 1 60); do
     [ "$code" = "200" ] && { ok=1; break; }
     sleep 5
 done
-[ -n "$ok" ] || { docker compose logs --tail 40 app; die "app did not become healthy on 127.0.0.1:$PORT"; }
+[ -n "$ok" ] || { docker compose logs --tail 40 app < /dev/null; die "app did not become healthy on 127.0.0.1:$PORT"; }
 echo "    app healthy on 127.0.0.1:$PORT"
-docker compose exec -T app php artisan tutor:import
+docker compose exec -T app php artisan tutor:import < /dev/null
 
 # -------------------------------------------------------------
 say "5/7 Nginx site for $DOMAIN"
@@ -164,3 +165,6 @@ done
 echo
 echo "    Done. Site: https://$DOMAIN"
 echo "    Next deploys: push to main → Jenkins job 'govtu' (Jenkinsfile) with DEPLOY_PATH=$DIR"
+}
+
+main "$@"
