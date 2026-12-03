@@ -1,0 +1,143 @@
+# GSSSB Prelim Tutor — Sub-project CLAUDE.md
+
+## What this product does
+A short tutorial website in Gujarati for the GSSSB Class-3 Combined Prelim exam
+(Notice 468/2026-27, copy in `docs/source/GSSSB_202627_468.pdf`).
+It covers only the fixed-syllabus sections: Reasoning, Maths, English and Gujarati.
+That is 120 of the 150 marks. General Awareness is skipped on purpose.
+Each topic should take 10–15 minutes to read. No calculator is allowed in the exam,
+so mental-maths tricks are a core part of the site.
+
+This is a personal project, approved by the admin on 2026-12-01.
+It is tracked in Nirmantra as opportunity/project slug `gsssb-prelim-tutor`.
+
+## The exam (from the notice, section 21)
+| Section | Marks |
+|---|---|
+| Reasoning | 60 |
+| Quantitative Aptitude (Maths) | 30 |
+| General Awareness & Current Affairs | 30 (NOT covered) |
+| English | 15 |
+| Gujarati | 15 |
+
+- 150 MCQs, 1 mark each, 120 minutes.
+- Each wrong answer costs 0.25 marks.
+- At least 40% needed. Top 7× the posts go to the Main exam.
+- The notice gives no detailed Prelim syllabus. Topics below follow the usual GSSSB pattern.
+
+## Tech stack (fixed — do not change)
+- Backend: Laravel (PHP 8.3)
+- Database: MySQL 8.0
+- Frontend: Laravel Blade + Livewire + Tailwind CSS + Vite
+- Runtime: Docker (docker-compose)
+
+## Assigned ports
+- APP_PORT: 8014
+- DB_PORT:  33074
+
+## Docker setup
+Follows the standard Nirmantra docker-compose template.
+Quick start:
+  cp .env.example .env && docker compose up -d
+  docker compose exec app php artisan key:generate
+  docker compose exec app php artisan migrate --seed
+
+## Content rules (most important)
+- **Language:** Gujarati first. Put the English term in brackets the first time,
+  e.g. "ટકાવારી (Percentage)". English grammar pages explain in Gujarati, examples in English.
+- **Short.** Every topic page has exactly this shape:
+  1. નિયમ / સૂત્ર (Rule / formula) — 2 to 5 lines.
+  2. ટ્રિક (Trick) — the shortcut. Add a small diagram (inline SVG) when it helps:
+     direction, blood relation, Venn, seating, clock, dice.
+  3. Solved examples (usually 2, only where really needed) — step by step, mental maths only.
+  No practice MCQs on topic pages (user decision 2026-12-01: keep tutorials as short as possible).
+  Practice happens only in the mock tests. Old practice MCQs are kept in `docs/practice-mcqs-backup.yaml`.
+- No long paragraphs. No history or theory the exam does not test.
+- Every maths step must be doable in the head or with short rough work.
+- All questions are written fresh. Never copy questions from coaching sites or books.
+
+## Content storage
+- One Markdown file per topic in `content/{section}/{nn}-{topic-slug}.md`
+  with front matter: `title_gu`, `title_en`, `section`, `order`, `marks_weight`.
+- MCQ format (used by mock papers): fenced `mcq` block (YAML list: question, options, answer (A–D), reason).
+- Mock papers: `mocks/mock-NN.md`, front matter `title`, `minutes`; each MCQ also has
+  `section` and `topic` (`section/slug`, used to link wrong answers to the topic page).
+- After editing content run `docker compose exec app php artisan tutor:import` (seeder does the same).
+- The app renders Markdown to Blade pages. Adding a topic = adding a file. No code change.
+
+## Features (MVP scope)
+1. **Section and topic pages** — sidebar with the 5 sections, topic list, page per topic.
+2. **Speed-calculation cheat sheet** — one printable page (see section 1 below).
+3. ~~Practice MCQs on topic pages~~ — removed on user request (2026-12-01); mocks only.
+4. **Mock test mode** — timed 120-question test from `mocks/`, −0.25 marking,
+   result per section, and a link from each wrong answer to its topic page.
+5. **Revision list** — the user marks topics as "revise again"; one page lists them.
+
+## Topic list
+
+### Speed tricks (no separate section)
+Decision 2026-12-01: there is no separate speed section. Each calculation / reasoning trick sits at the end of the
+"ટ્રિક" part of the chapter it helps, under "ઝડપી ગણતરી ટ્રિક" / "ઝડપી ટ્રિક":
+divisibility + unit digit → maths/number-system · multiplication, decimals, 9-check, approximation → maths/simplification ·
+squares, square/cube roots → maths/roots-surds · fraction ↔ percent → maths/percentage ·
+series patterns + primes → reasoning/number-series · alphabet positions → reasoning/letter-series (+ coding) ·
+clock / calendar shortcuts → reasoning/clock, reasoning/calendar. The printable `content/cheat-sheet.md` stays.
+
+### 2. ગણિત (Maths — 30 marks)
+Number system, LCM/HCF, simplification (BODMAS), square and cube roots,
+percentage, profit-loss-discount, simple and compound interest, ratio-proportion,
+partnership, average, ages, mixture and alligation, time and work, pipes and cisterns,
+speed-time-distance, trains, boats and streams, mensuration 2D and 3D,
+data interpretation (table, bar, pie), basic algebra, arithmetic progression.
+
+### 3. તાર્કિક કસોટી (Reasoning — 60 marks)
+Number series, letter series, analogy, odd one out, coding-decoding, blood relations,
+direction sense, ranking and order, seating arrangement (line and circle), puzzles,
+syllogism, statement-conclusion / assumption, Venn diagram, calendar, clock, dice and cube,
+symbol / maths operations, missing number, mirror and water image, paper folding and cutting,
+counting figures, embedded figures, data sufficiency.
+
+### 4. English (15 marks)
+Tenses, articles, prepositions, active-passive voice, direct-indirect speech,
+synonyms / antonyms, one-word substitution, idioms and phrases, error spotting,
+fill in the blanks, spelling, pronouns and adverbs, degree of comparison, joining sentences,
+jumbled sentences, reading comprehension. (Added after the real-paper check, see `coverage/`.)
+
+### 5. ગુજરાતી વ્યાકરણ (Gujarati — 15 marks)
+સંધિ, સમાસ, અલંકાર, છંદ, જોડણી, રૂઢિપ્રયોગ, કહેવત, શબ્દસમૂહ માટે એક શબ્દ,
+સમાનાર્થી / વિરોધી શબ્દ, વાક્યના પ્રકાર, વિભક્તિ, કૃદંત,
+કર્તરિ-કર્મણિ-ભાવે-પ્રેરક પ્રયોગ, વાક્યશુદ્ધિ, ગદ્યાર્થગ્રહણ, વહીવટી પારિભાષિક શબ્દો (ગુજરાતી ↔ English).
+
+### 6. પરીક્ષા વ્યૂહરચના (Exam strategy)
+Time plan per section, order to attack sections, when to guess under −0.25
+(guess only when at least 1 option is ruled out), common traps.
+
+## Quality loop (run after the first full draft, then repeat)
+1. Write a new mock paper in `mocks/mock-NN.md`: 120 MCQs in GSSSB style
+   (Reasoning 60, Maths 30, English 15, Gujarati 15), with answers.
+2. Solve every question using ONLY the site content.
+3. Record each question in `coverage/coverage-NN.md`: covered / partly / not covered,
+   plus the topic page it maps to and any trick that was missing.
+4. Fix gaps: add missing tricks, cut anything not used. Keep pages short.
+5. Repeat with a new mock paper. Stop when 2 mock papers in a row are 100% covered.
+6. If the admin adds real old GSSSB papers to `docs/source/`, use them for the check too.
+
+## Synthetic data plan
+No real user data. The seeder creates one demo user and loads all topic and mock
+files from `content/` and `mocks/`. All questions are original.
+
+## Design
+Inherits Nirmantra design system. Accent colour: **emerald**.
+- Font: Inter for English, plus **Noto Sans Gujarati** (Google Fonts, OFL licence) for Gujarati.
+- Mobile first: students read on phones. Sidebar becomes a hamburger menu.
+- Cheat sheet page must print cleanly on A4.
+
+## Quality checklist
+- [x] Cold start works with docker compose up only (entrypoint creates .env + key, migrates, seeds)
+- [x] Works end-to-end on seeded content (`php artisan test`: 5 feature tests)
+- [x] No hard-coded credentials or localhost in code (DB defaults only in docker-compose, as in the Nirmantra template)
+- [x] .env.example documents every variable
+- [ ] Manually tested for edge cases (long Gujarati text, small phone screens)
+- [x] All assets properly licensed (Inter + Noto Sans Gujarati, OFL, self-hosted via @fontsource)
+- [x] Every topic in the list above has a page in the required shape (88 pages: rule, trick, examples)
+- [x] 2 mock papers in a row fully covered (mock-15 + mock-16, 120 Q each; see `coverage/README.md`)

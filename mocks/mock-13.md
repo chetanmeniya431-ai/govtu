@@ -1,0 +1,130 @@
+---
+title: "મોક 13 — પૂર્ણ પ્રિલિમ (120 પ્રશ્ન)"
+minutes: 96
+scope: full
+---
+
+All questions are original (written for this site). Reasoning 60 · Maths 30 · English 15 · Gujarati 15.
+
+```mcq
+- {section: reasoning, topic: reasoning/number-series, question: "8, 15, 24, 35, 48, ?", options: ["60", "61", "63", "64"], answer: C, reason: "n² − 1 (n = 3…) → 8² − 1"}
+- {section: reasoning, topic: reasoning/number-series, question: "2, 5, 11, 23, 47, ?", options: ["94", "96", "93", "95"], answer: D, reason: "× 2 + 1"}
+- {section: reasoning, topic: reasoning/number-series, question: "1, 3, 4, 7, 11, 18, ?", options: ["25", "27", "29", "30"], answer: C, reason: "આગળના બે પદનો સરવાળો"}
+- {section: reasoning, topic: reasoning/number-series, question: "ખોટું પદ શોધો: 5, 10, 20, 40, 80, 150", options: ["10", "20", "80", "150"], answer: D, reason: "× 2 → 160"}
+- {section: reasoning, topic: reasoning/letter-series, question: "B, E, J, Q, ?", options: ["Y", "X", "Z", "W"], answer: C, reason: "+3, +5, +7, +9 → 26 = Z"}
+- {section: reasoning, topic: reasoning/letter-series, question: "ZA, YB, XC, ?", options: ["VD", "WE", "WD", "XD"], answer: C, reason: "પહેલો − 1, બીજો + 1"}
+- {section: reasoning, topic: reasoning/letter-series, question: "a _ b a a _ a a b — ખાલી જગ્યામાં ક્રમશઃ?", options: ["ba", "ab", "aa", "bb"], answer: B, reason: "જૂથ aab"}
+- {section: reasoning, topic: reasoning/analogy, question: "સોય : દોરો :: કલમ : ?", options: ["કાગળ", "શાહી", "લખાણ", "ટેબલ"], answer: B, reason: "સાધન : તેની અંદર વપરાતી વસ્તુ"}
+- {section: reasoning, topic: reasoning/analogy, question: "11 : 121 :: 13 : ?", options: ["144", "196", "169", "156"], answer: C, reason: "વર્ગ"}
+- {section: reasoning, topic: reasoning/analogy, question: "BDF : CEG :: MOQ : ?", options: ["LNP", "NOP", "OQS", "NPR"], answer: D, reason: "+1"}
+- {section: reasoning, topic: reasoning/odd-one-out, question: "જુદું પડતું શોધો: 49, 63, 81, 77", options: ["49", "63", "81", "77"], answer: C, reason: "બાકી 7 ના ગુણક"}
+- {section: reasoning, topic: reasoning/odd-one-out, question: "જુદું પડતું શોધો: ગુજરાત, મહારાષ્ટ્ર, રાજસ્થાન, અમદાવાદ", options: ["ગુજરાત", "મહારાષ્ટ્ર", "રાજસ્થાન", "અમદાવાદ"], answer: D, reason: "અમદાવાદ શહેર, બાકી રાજ્ય"}
+- {section: reasoning, topic: reasoning/odd-one-out, question: "જુદું પડતું શોધો: ACE, BDF, GIK, MNO", options: ["ACE", "BDF", "GIK", "MNO"], answer: D, reason: "બાકીમાં +2; MNO માં +1"}
+- {section: reasoning, topic: reasoning/coding-decoding, question: "LAMP = MBNQ હોય તો DESK = ?", options: ["EFSL", "CDRJ", "EFTL", "EETL"], answer: C, reason: "+1"}
+- {section: reasoning, topic: reasoning/coding-decoding, question: "A = 2, B = 4, C = 6 … હોય તો CAB = ?", options: ["6", "12", "9", "18"], answer: B, reason: "6 + 2 + 4"}
+- {section: reasoning, topic: reasoning/coding-decoding, question: "'come here now' = 'pa ri to', 'go now' = 'ki to'. 'now' નો સંકેત?", options: ["pa", "ri", "ki", "to"], answer: D, reason: "સામાન્ય શબ્દ now = to"}
+- {section: reasoning, topic: reasoning/coding-decoding, question: "દરેક અક્ષરને સામસામા અક્ષરથી બદલો. SKY = ?", options: ["HPB", "HOB", "IPB", "HPC"], answer: A, reason: "S→H, K→P, Y→B"}
+- {section: reasoning, topic: reasoning/blood-relations, question: "A એ B ના પિતા છે. C એ A ના પિતા છે. D એ C ની પત્ની છે. D એ B ની કોણ?", options: ["માતા", "દાદી", "નાની", "ફોઈ"], answer: B, reason: "પિતાની માતા"}
+- {section: reasoning, topic: reasoning/blood-relations, question: "Q એ R નો ભાઈ છે. S એ R ની માતા છે. T એ S નો ભાઈ છે. T એ Q નો કોણ?", options: ["કાકા", "દાદા", "મામા", "ભાઈ"], answer: C, reason: "માતાનો ભાઈ"}
+- {section: reasoning, topic: reasoning/blood-relations, question: "એક છોકરી તરફ ઇશારો કરી રવિ (પુરુષ) કહે: 'તેની માતા મારી માતાની એકમાત્ર દીકરી છે.' છોકરી રવિની કોણ?", options: ["ભાણી", "ભત્રીજી", "બહેન", "દીકરી"], answer: A, reason: "માતાની એકમાત્ર દીકરી = રવિની બહેન; તેની દીકરી = ભાણી"}
+- {section: reasoning, topic: reasoning/direction-sense, question: "ઉત્તરમાં 10 km, જમણે 5 km, ફરી જમણે 10 km. શરૂઆતથી?", options: ["5 km પૂર્વ", "5 km પશ્ચિમ", "25 km", "10 km ઉત્તર"], answer: A, reason: "ઉત્તર-દક્ષિણ રદ, પૂર્વ 5"}
+- {section: reasoning, topic: reasoning/direction-sense, question: "પૂર્વમાં 9 m, ઉત્તરમાં 12 m. સીધું અંતર?", options: ["21 m", "15 m", "3 m", "18 m"], answer: B, reason: "3-4-5 × 3"}
+- {section: reasoning, topic: reasoning/direction-sense, question: "દક્ષિણ-પશ્ચિમ (SW) તરફ મુખ. 90° ઘડિયાળની દિશામાં ફરો. હવે?", options: ["NW", "SE", "NE", "W"], answer: A, reason: "SW → (90° જમણે) → NW"}
+- {section: reasoning, topic: reasoning/ranking-order, question: "ડાબેથી 13મો અને જમણેથી 17મો. કુલ?", options: ["30", "29", "28", "31"], answer: B, reason: "13 + 17 − 1"}
+- {section: reasoning, topic: reasoning/ranking-order, question: "30 ની હારમાં A ડાબેથી 12મો, B જમણેથી 20મો. A અને B વચ્ચે કેટલા?", options: ["0", "1", "2", "3"], answer: A, reason: "B ડાબેથી 11મો → 12 − 11 − 1 = 0"}
+- {section: reasoning, topic: reasoning/ranking-order, question: "5 માં C ફક્ત D થી ઊંચો; A એ B થી ઊંચો; B એ C થી ઊંચો; E સૌથી ઊંચો. ત્રીજા ક્રમે?", options: ["A", "B", "C", "E"], answer: B, reason: "E A B C D"}
+- {section: reasoning, topic: reasoning/seating-arrangement, question: "6 જણની હારમાં (ઉત્તર મુખ) F જમણેથી 3જો. ડાબેથી?", options: ["3જો", "4થો", "5મો", "2જો"], answer: B, reason: "6 − 3 + 1"}
+- {section: reasoning, topic: reasoning/seating-arrangement, question: "A, B, C, D, E, F વર્તુળમાં કેન્દ્ર તરફ મુખ; A ની જમણી B, B ની જમણી C … (ક્રમ ચાલુ). A ની સામે?", options: ["B", "C", "D", "E"], answer: C, reason: "6 માં 3 સ્થાન દૂર"}
+- {section: reasoning, topic: reasoning/seating-arrangement, question: "4 જણ વર્તુળમાં બહાર તરફ મુખ. A ની જમણી બાજુ B. ઘડિયાળની દિશામાં A પછી તરત કોણ?", options: ["B", "C", "D", "કહી ન શકાય"], answer: A, reason: "બહાર મુખ: જમણી = ઘડિયાળ દિશા"}
+- {section: reasoning, topic: reasoning/puzzles, question: "ગુણ: P > Q, R < S, T > P, S < Q. સૌથી ઓછા?", options: ["P", "Q", "S", "R"], answer: D, reason: "T > P > Q > S > R"}
+- {section: reasoning, topic: reasoning/puzzles, question: "ત્રણ ઘર લાલ, લીલું, પીળું હારમાં. પીળું ડાબા છેડે, લાલ વચ્ચે નથી. લીલું ક્યાં?", options: ["ડાબે", "વચ્ચે", "જમણે", "કહી ન શકાય"], answer: B, reason: "પીળું 1, લાલ 3 → લીલું 2"}
+- {section: reasoning, topic: reasoning/puzzles, question: "B સૌથી મોટો, D સૌથી નાનો, A એ C થી મોટો. બીજા ક્રમે મોટો?", options: ["A", "B", "C", "D"], answer: A, reason: "B A C D"}
+- {section: reasoning, topic: reasoning/syllogism, question: "વિધાન: બધી પેન પેન્સિલ છે. કોઈ પેન્સિલ રબર નથી. નિષ્કર્ષ: I. કોઈ પેન રબર નથી. II. કેટલાક રબર પેન છે.", options: ["માત્ર II", "એકેય નહીં", "I અને II બંને", "માત્ર I"], answer: D, reason: "પેન ⊂ પેન્સિલ; પેન્સિલ ∩ રબર = ∅"}
+- {section: reasoning, topic: reasoning/syllogism, question: "વિધાન: કેટલીક ખુરશી ટેબલ છે. કેટલાંક ટેબલ પંખા છે. નિષ્કર્ષ: I. કેટલીક ખુરશી પંખા છે. II. કોઈ ખુરશી પંખો નથી.", options: ["માત્ર I", "માત્ર II", "I અને II બંને", "એકેય નહીં"], answer: D, reason: "કેટલાક + કેટલાક"}
+- {section: reasoning, topic: reasoning/syllogism, question: "વિધાન: બધાં પક્ષી ઊડે છે. કેટલાંક પક્ષી કાળાં છે. નિષ્કર્ષ: I. કેટલીક કાળી વસ્તુ ઊડે છે. II. બધી ઊડતી વસ્તુ પક્ષી છે.", options: ["માત્ર I", "માત્ર II", "I અને II બંને", "એકેય નહીં"], answer: A, reason: "કાળાં પક્ષી ઊડે; II ઊંધું"}
+- {section: reasoning, topic: reasoning/statement-conclusion, question: "સૂચના: 'ટ્રેન સમયસર ઊપડશે, કૃપા કરી 15 મિનિટ વહેલા આવો.' ધારણા: I. મોડા આવનાર ટ્રેન ચૂકી શકે. II. ટ્રેન હંમેશા મોડી ઊપડે છે.", options: ["માત્ર II", "માત્ર I", "I અને II બંને", "એકેય નહીં"], answer: B, reason: "II વિધાનની વિરુદ્ધ અને ભારે શબ્દ"}
+- {section: reasoning, topic: reasoning/statement-conclusion, question: "વિધાન: 'વરસાદને કારણે આજે શાળા બંધ છે.' નિષ્કર્ષ: I. આજે વરસાદ પડ્યો છે. II. શાળા દર ચોમાસે બંધ રહે છે.", options: ["માત્ર I", "માત્ર II", "I અને II બંને", "એકેય નહીં"], answer: A, reason: "I સીધું; II બહારનું"}
+- {section: reasoning, topic: reasoning/statement-conclusion, question: "વિધાન: 'કેટલાક વિદ્યાર્થીઓ રમતમાં હોશિયાર છે.' કયો નિષ્કર્ષ ચોક્કસ અનુસરે?", options: ["બધા વિદ્યાર્થીઓ રમતમાં હોશિયાર છે", "કોઈ વિદ્યાર્થી ભણવામાં હોશિયાર નથી", "કેટલાક વિદ્યાર્થીઓ રમતમાં હોશિયાર છે", "વિદ્યાર્થીઓએ રમવું જોઈએ"], answer: C, reason: "ફક્ત વિધાનમાંથી સીધું"}
+- {section: reasoning, topic: reasoning/venn-diagram, question: "સસ્તન, પક્ષી, ચામાચીડિયું — આકૃતિ?", options: ["ત્રણ એક અંદર એક", "ત્રણે છેદે", "એક વર્તુળ બીજામાં, ત્રીજું અલગ", "ત્રણ અલગ"], answer: C, reason: "ચામાચીડિયું ⊂ સસ્તન; પક્ષી અલગ"}
+- {section: reasoning, topic: reasoning/venn-diagram, question: "80 માં 45 અંગ્રેજી, 35 ગુજરાતી જાણે, 10 એકેય નહીં. બંને જાણનાર?", options: ["5", "10", "15", "20"], answer: B, reason: "ઓછામાં ઓછું એક = 70; 45 + 35 − 70 = 10"}
+- {section: reasoning, topic: reasoning/venn-diagram, question: "વર્તુળ A માં 20, B માં 30, બંનેમાં 5. ફક્ત A?", options: ["15", "20", "25", "10"], answer: A, reason: "20 − 5"}
+- {section: reasoning, topic: reasoning/calendar, question: "કોઈ મહિનાની 7 તારીખે રવિવાર. 28 તારીખે?", options: ["સોમવાર", "શનિવાર", "રવિવાર", "મંગળવાર"], answer: C, reason: "21 દિવસ = 3 અઠવાડિયા"}
+- {section: reasoning, topic: reasoning/calendar, question: "1 માર્ચ 2027 સોમવાર. 1 માર્ચ 2028?", options: ["મંગળવાર", "બુધવાર", "ગુરુવાર", "સોમવાર"], answer: B, reason: "વચ્ચે 29 ફેબ્રુ 2028 → +2"}
+- {section: reasoning, topic: reasoning/calendar, question: "શું 2100 લીપ વર્ષ છે?", options: ["હા", "ના", "ક્યારેક", "કહી ન શકાય"], answer: B, reason: "સદી વર્ષ: 2100 ÷ 400 થતું નથી"}
+- {section: reasoning, topic: reasoning/clock, question: "10:15 વાગ્યે બે કાંટા વચ્ચેનો નાનો ખૂણો?", options: ["142.5°", "217.5°", "135°", "150°"], answer: A, reason: "|300 − 82.5| = 217.5 → 360 − 217.5"}
+- {section: reasoning, topic: reasoning/clock, question: "1:30 વાગ્યે ખૂણો?", options: ["120°", "135°", "150°", "105°"], answer: B, reason: "|30 − 165|"}
+- {section: reasoning, topic: reasoning/clock, question: "2 અને 3 વાગ્યા વચ્ચે પહેલી વાર કાટખૂણો ક્યારે?", options: ["2:27 3/11", "2:25", "2:30", "2:32 8/11"], answer: A, reason: "(2/11)(60 + 90) = 300/11"}
+- {section: reasoning, topic: reasoning/dice-cube, question: "સામાન્ય પાસામાં 5 ની સામે?", options: ["1", "2", "3", "4"], answer: B, reason: "7 − 5"}
+- {section: reasoning, topic: reasoning/dice-cube, question: "6 × 6 × 6 રંગેલા ઘનમાં ત્રણ બાજુ રંગવાળા?", options: ["8", "24", "48", "64"], answer: A, reason: "ખૂણા હંમેશા 8"}
+- {section: reasoning, topic: reasoning/dice-cube, question: "6 × 6 × 6 રંગેલા ઘનમાં ફક્ત એક બાજુ રંગવાળા?", options: ["64", "96", "144", "48"], answer: B, reason: "6 × 4²"}
+- {section: reasoning, topic: reasoning/maths-operations, question: "÷ એટલે +, × એટલે −, + એટલે ×, − એટલે ÷ : 8 ÷ 6 × 2 + 3 − 3 = ?", options: ["12", "14", "10", "16"], answer: A, reason: "8 + 6 − 2 × 3 ÷ 3 = 8 + 6 − 2"}
+- {section: reasoning, topic: reasoning/maths-operations, question: "P = +, Q = −, R = ×, S = ÷ : 16 S 4 R 3 P 5 Q 2 = ?", options: ["13", "15", "17", "12"], answer: B, reason: "4 × 3 + 5 − 2"}
+- {section: reasoning, topic: reasoning/maths-operations, question: "a ★ b = ab − (a + b) હોય તો 5 ★ 4 = ?", options: ["11", "9", "29", "20"], answer: A, reason: "20 − 9"}
+- {section: reasoning, topic: reasoning/missing-number, question: "3 → 12, 5 → 30, 7 → ?", options: ["49", "56", "63", "42"], answer: B, reason: "n² + n"}
+- {section: reasoning, topic: reasoning/missing-number, question: "હાર: 5, 3, 16 · 6, 2, 16 · 7, 4, ?", options: ["22", "28", "18", "11"], answer: A, reason: "(a + b) × 2"}
+- {section: reasoning, topic: reasoning/missing-number, question: "બહાર 2, 3, 4 અને અંદર અનુક્રમે 8, 27, ?", options: ["16", "12", "64", "48"], answer: C, reason: "ઘન"}
+- {section: reasoning, topic: reasoning/mirror-water-image, question: "પાણીના પ્રતિબિંબમાં કયો શબ્દ એ જ દેખાય?", options: ["BOX", "MAP", "TOY", "SUN"], answer: A, reason: "B, O, X ત્રણે પાણી-યાદીમાં"}
+- {section: reasoning, topic: reasoning/mirror-water-image, question: "ઘડિયાળમાં 7:45. અરીસામાં?", options: ["4:15", "5:15", "4:45", "3:15"], answer: A, reason: "11:60 − 7:45"}
+- {section: reasoning, topic: reasoning/paper-folding, question: "ચોરસ કાગળ બે વાર વાળી 1 કાણું પાડ્યું. ખોલતાં?", options: ["2", "4", "8", "1"], answer: B, reason: "2²"}
+- {section: reasoning, topic: reasoning/counting-figures, question: "3 હાર × 2 કૉલમ ખાનાંમાં કુલ લંબચોરસ?", options: ["12", "18", "9", "24"], answer: B, reason: "6 × 3"}
+- {section: maths, topic: maths/percentage, question: "250 ના 18% = ?", options: ["40", "45", "50", "36"], answer: B, reason: "2.5 × 18"}
+- {section: maths, topic: maths/profit-loss-discount, question: "CP 1200, ખોટ 15%. SP?", options: ["1080", "1000", "1020", "1380"], answer: C, reason: "1200 − 180"}
+- {section: maths, topic: maths/profit-loss-discount, question: "500 ની છાપેલી કિંમત પર 12% વળતર. SP?", options: ["450", "460", "430", "440"], answer: D, reason: "500 − 60"}
+- {section: maths, topic: maths/simple-compound-interest, question: "1500 પર 3 વર્ષનું સાદું વ્યાજ 360. દર?", options: ["6%", "8%", "9%", "12%"], answer: B, reason: "360 × 100 ÷ 4500"}
+- {section: maths, topic: maths/simple-compound-interest, question: "1000 પર 10% લેખે 3 વર્ષનું ચક્રવૃદ્ધિ વ્યાજ?", options: ["300", "330", "331", "310"], answer: C, reason: "1000 → 1100 → 1210 → 1331"}
+- {section: maths, topic: maths/lcm-hcf, question: "6, 8, 12 વડે ભાગતાં દરેક વખતે 3 શેષ વધે તેવી નાનામાં નાની સંખ્યા?", options: ["51", "24", "21", "27"], answer: D, reason: "લ.સા.અ. 24 + 3"}
+- {section: maths, topic: maths/lcm-hcf, question: "70 અને 94 ને ભાગતાં અનુક્રમે 4 અને 6 શેષ વધે તેવી મોટામાં મોટી સંખ્યા?", options: ["22", "11", "44", "2"], answer: A, reason: "ગુ.સા.અ.(70 − 4, 94 − 6) = ગુ.સા.અ.(66, 88) = 22"}
+- {section: maths, topic: maths/ratio-proportion, question: "9 અને 25 નું મધ્ય પ્રમાણપદ?", options: ["17", "16", "15", "225"], answer: C, reason: "√225"}
+- {section: maths, topic: maths/average, question: "પ્રથમ 10 એકી સંખ્યાની સરેરાશ?", options: ["10", "11", "9", "5"], answer: A, reason: "સરવાળો 10² = 100 → 100 ÷ 10"}
+- {section: maths, topic: maths/time-work, question: "A અને B સાથે 10 દિવસ, B એકલો 15 દિવસ. A એકલો?", options: ["25", "30", "20", "6"], answer: B, reason: "લ.સા.અ. 30 → 3 − 2 = 1"}
+- {section: maths, topic: maths/pipes-cisterns, question: "A 8 કલાકમાં ભરે, B 12 કલાકમાં ખાલી કરે. બંને ખુલ્લા?", options: ["20", "4", "48", "24"], answer: D, reason: "લ.સા.અ. 24 → 3 − 2 = 1"}
+- {section: maths, topic: maths/speed-time-distance, question: "25 m/s = ? km/h", options: ["80", "72", "90", "100"], answer: C, reason: "25 × 18/5"}
+- {section: maths, topic: maths/trains, question: "150 m અને 250 m ની ટ્રેન એક જ દિશામાં 80 અને 62 km/h. ઝડપી ટ્રેન પસાર કરતાં?", options: ["80 સે.", "40 સે.", "60 સે.", "100 સે."], answer: A, reason: "18 km/h = 5 m/s; 400 ÷ 5"}
+- {section: maths, topic: maths/boats-streams, question: "24 km downstream 2 કલાકમાં, upstream 3 કલાકમાં. પ્રવાહની ઝડપ?", options: ["4", "2", "10", "5"], answer: B, reason: "d 12, u 8 → (12 − 8) ÷ 2"}
+- {section: maths, topic: maths/mensuration-2d, question: "સમાંતર બાજુ 10 અને 14, ઊંચાઈ 5 — સમલંબનું ક્ષેત્રફળ?", options: ["120", "60", "70", "50"], answer: B, reason: "½ × 24 × 5"}
+- {section: maths, topic: maths/mensuration-3d, question: "r = 3, h = 4 ના શંકુનું ઘનફળ?", options: ["36π", "15π", "12π", "9π"], answer: C, reason: "⅓ × π × 9 × 4"}
+- {section: maths, topic: maths/mixture-alligation, question: "120 અને 180 રૂ./કિલો ની ચા; મિશ્રણ 160 રૂ. → ગુણોત્તર?", options: ["2:1", "3:2", "1:3", "1:2"], answer: D, reason: "(180 − 160) : (160 − 120) = 20 : 40"}
+- {section: maths, topic: maths/ages, question: "5 વર્ષ પહેલાં A ની ઉંમર B કરતાં 3 ગણી હતી. A હાલ 35. B હાલ?", options: ["15", "10", "20", "12"], answer: A, reason: "5 વર્ષ પહેલાં A 30 → B 10 → હાલ 15"}
+- {section: maths, topic: maths/partnership, question: "A ના 6000, B ના 4000. B કામ કરનાર ભાગીદાર, નફાના 10% પગાર. નફો 10000. B ને કુલ?", options: ["4000", "4600", "3600", "5000"], answer: B, reason: "પગાર 1000; બાકી 9000 નો 2/5 = 3600"}
+- {section: maths, topic: maths/number-system, question: "4 આંકડાની સૌથી નાની સંખ્યા જે 12 વડે ભાગ જાય?", options: ["1012", "1004", "1008", "1020"], answer: C, reason: "1000 ÷ 12 શેષ 4 → 1000 + 8"}
+- {section: maths, topic: maths/simplification, question: "(8² − 6²) ÷ (8 − 6) = ?", options: ["28", "7", "10", "14"], answer: D, reason: "a + b"}
+- {section: maths, topic: maths/roots-surds, question: "√(110 + √(110 + …)) = ?", options: ["10", "11", "110", "12"], answer: B, reason: "10 × 11, + → મોટો"}
+- {section: maths, topic: maths/percentage, question: "x ના 60% = 400 ના 30%. x = ?", options: ["240", "120", "200", "180"], answer: C, reason: "120 ÷ 0.6"}
+- {section: maths, topic: maths/number-system, question: "4¹⁰¹ નો એકમનો અંક?", options: ["6", "2", "8", "4"], answer: D, reason: "4 ની એકી ઘાત"}
+- {section: maths, topic: maths/data-interpretation, question: "ઉત્પાદન 2019 માં 40, 2020 માં 30. ઘટાડો %?", options: ["25%", "33⅓%", "10%", "20%"], answer: A, reason: "10 ÷ 40"}
+- {section: maths, topic: maths/algebra, question: "x − 1/x = 3 હોય તો x² + 1/x² = ?", options: ["7", "9", "11", "13"], answer: C, reason: "k² + 2 = 11"}
+- {section: maths, topic: maths/roots-surds, question: "√3969 = ?", options: ["67", "63", "57", "73"], answer: B, reason: "છેલ્લો 9 → 3/7; 39 → 6; 39 < 42 → 63"}
+- {section: maths, topic: maths/simplification, question: "999 × 12 = ?", options: ["11888", "12988", "11988", "11998"], answer: C, reason: "12000 − 12"}
+- {section: maths, topic: maths/number-system, question: "3★58 ને 11 વડે ભાગ જાય તો ★ = ?", options: ["1", "2", "3", "0"], answer: D, reason: "(3 + 5) − (★ + 8) = 0"}
+- {section: maths, topic: maths/simplification, question: "104 × 96 = ?", options: ["9996", "9984", "9964", "10016"], answer: B, reason: "100² − 4²"}
+- {section: english, topic: english/tenses, question: "She ___ a letter now.", options: ["writes", "wrote", "is writing", "has written"], answer: C, reason: "now → Present Continuous"}
+- {section: english, topic: english/tenses, question: "While I ___, the phone rang.", options: ["slept", "sleep", "am sleeping", "was sleeping"], answer: D, reason: "while + ભૂતકાળમાં ચાલુ → Past Continuous"}
+- {section: english, topic: english/articles, question: "He is ___ one-eyed man.", options: ["a", "an", "the", "no article"], answer: A, reason: "one નો ઉચ્ચાર 'વ' → a"}
+- {section: english, topic: english/prepositions, question: "He is angry ___ me.", options: ["at", "with", "on", "to"], answer: B, reason: "angry with (વ્યક્તિ)"}
+- {section: english, topic: english/prepositions, question: "We live ___ Ahmedabad.", options: ["at", "on", "in", "by"], answer: C, reason: "શહેર → in"}
+- {section: english, topic: english/active-passive, question: "Passive: Who wrote this book?", options: ["Who was this book written?", "By whom this book was written?", "Who has written this book?", "By whom was this book written?"], answer: D, reason: "Who → By whom + was + subject + V3?"}
+- {section: english, topic: english/direct-indirect, question: "Indirect: He said, \"I went to Delhi yesterday.\"", options: ["He said that he had gone to Delhi the previous day.", "He said that he went to Delhi yesterday.", "He said that I had gone to Delhi the previous day.", "He said that he has gone to Delhi the previous day."], answer: A, reason: "V2 → had + V3, yesterday → the previous day"}
+- {section: english, topic: english/synonyms-antonyms, question: "Synonym of 'Victory':", options: ["Defeat", "Triumph", "Loss", "Fight"], answer: B, reason: "Victory = Triumph"}
+- {section: english, topic: english/synonyms-antonyms, question: "Antonym of 'Rapid':", options: ["Fast", "Quick", "Slow", "Swift"], answer: C, reason: "Rapid ↔ Slow"}
+- {section: english, topic: english/one-word-substitution, question: "Fear of heights:", options: ["Hydrophobia", "Claustrophobia", "Xenophobia", "Acrophobia"], answer: D, reason: "acro = ઊંચાઈ"}
+- {section: english, topic: english/idioms-phrases, question: "Meaning of 'To hit the nail on the head':", options: ["To say exactly the right thing", "To hurt someone", "To work as a carpenter", "To get angry"], answer: A, reason: "બરાબર સાચું કહેવું"}
+- {section: english, topic: english/error-spotting, question: "Choose the correct sentence:", options: ["The news are true.", "The news is true.", "The news were true.", "The newses are true."], answer: B, reason: "news હંમેશા singular"}
+- {section: english, topic: english/fill-in-blanks, question: "___ you work hard, you will fail.", options: ["If", "Because", "Unless", "Although"], answer: C, reason: "unless = જો … નહીં"}
+- {section: english, topic: english/spelling, question: "Choose the correct spelling:", options: ["Tommorow", "Tomorow", "Tommorrow", "Tomorrow"], answer: D, reason: "1 M, 2 R"}
+- {section: english, topic: english/one-word-substitution, question: "Killing of a king:", options: ["Regicide", "Homicide", "Suicide", "Genocide"], answer: A, reason: "Regicide"}
+- {section: gujarati, topic: gujarati/sandhi, question: "'દેવેન્દ્ર' ની સંધિ છોડો.", options: ["દેવ + ઇન્દ્ર", "દેવે + ન્દ્ર", "દેવા + ઇન્દ્ર", "દેવ + એન્દ્ર"], answer: A, reason: "અ + ઇ = એ"}
+- {section: gujarati, topic: gujarati/sandhi, question: "'સદૈવ' ની સંધિ છોડો.", options: ["સદ + એવ", "સદા + એવ", "સદૈ + વ", "સદા + ઇવ"], answer: B, reason: "આ + એ = ઐ"}
+- {section: gujarati, topic: gujarati/samas, question: "'ચોમાસું' — કયો સમાસ?", options: ["દ્વંદ્વ", "બહુવ્રીહિ", "દ્વિગુ", "તત્પુરુષ"], answer: C, reason: "ચાર માસનો સમૂહ"}
+- {section: gujarati, topic: gujarati/samas, question: "'જલજ' — કયો સમાસ?", options: ["દ્વિગુ", "કર્મધારય", "દ્વંદ્વ", "ઉપપદ"], answer: D, reason: "જલમાં જન્મે તે"}
+- {section: gujarati, topic: gujarati/alankar, question: "'તેની આંખો કમળ સમ છે' — કયો અલંકાર?", options: ["ઉપમા", "રૂપક", "ઉત્પ્રેક્ષા", "યમક"], answer: A, reason: "સંકેત 'સમ'"}
+- {section: gujarati, topic: gujarati/alankar, question: "'વૃક્ષો ઝૂમી ઝૂમીને નાચે છે' — કયો અલંકાર?", options: ["ઉપમા", "સજીવારોપણ", "વ્યતિરેક", "અનન્વય"], answer: B, reason: "નિર્જીવ નાચે છે"}
+- {section: gujarati, topic: gujarati/chhand, question: "વસંતતિલકામાં કેટલા અક્ષર?", options: ["11", "15", "14", "17"], answer: C, reason: "ત ભ જ જ ગા ગા"}
+- {section: gujarati, topic: gujarati/chhand, question: "ચોપાઈના દરેક ચરણમાં માત્રા?", options: ["24", "28", "13", "16"], answer: D, reason: "16"}
+- {section: gujarati, topic: gujarati/jodni, question: "સાચી જોડણી પસંદ કરો.", options: ["સંન્યાસી", "સન્યાસી", "સંન્યાશી", "સન્યાશી"], answer: A, reason: "સમ્ + ન્યાસી"}
+- {section: gujarati, topic: gujarati/rudhiprayog, question: "'કાન ભંભેરવા' નો અર્થ?", options: ["કાન સાફ કરવા", "ચાડીચુગલી કરવી", "સાંભળવું", "બહેરા થવું"], answer: B, reason: "રૂઢ અર્થ"}
+- {section: gujarati, topic: gujarati/kahevat, question: "'ભસતા કૂતરા કરડે નહીં' નો અર્થ?", options: ["કૂતરાથી ડરવું", "કૂતરા શાંત હોય", "બહુ બોલનાર કંઈ કરતો નથી", "ચોકીદાર રાખો"], answer: C, reason: "બોધ"}
+- {section: gujarati, topic: gujarati/ek-shabd, question: "આકાશમાં ઊડનાર — એક શબ્દ?", options: ["જળચર", "ભૂચર", "નિશાચર", "ખેચર"], answer: D, reason: "ખ (આકાશ) + ચર"}
+- {section: gujarati, topic: gujarati/samanarthi-virodhi, question: "'ઉપકાર' નો વિરોધી શબ્દ?", options: ["અપકાર", "આભાર", "પરોપકાર", "સહકાર"], answer: A, reason: "ઉપ ↔ અપ"}
+- {section: gujarati, topic: gujarati/vibhakti, question: "'તે ગામમાંથી આવ્યો' — 'ગામમાંથી' કઈ વિભક્તિ?", options: ["અધિકરણ", "અપાદાન", "કરણ", "સંબંધ"], answer: B, reason: "ક્યાંથી → અપાદાન"}
+- {section: gujarati, topic: gujarati/krudant, question: "'તે ભણવા ગયો' — કયું કૃદંત?", options: ["સામાન્ય", "ભૂત", "હેત્વર્થ", "વિધ્યર્થ"], answer: C, reason: "-વા (હેતુ)"}
+```

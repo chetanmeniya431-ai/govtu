@@ -1,0 +1,56 @@
+@php
+    $navSections = config('tutor.sections');
+    $navTopics = \App\Models\Topic::orderBy('order')->get(['section', 'slug', 'title_gu', 'order'])->groupBy('section');
+    $currentSection = request()->route('section');
+@endphp
+<!DOCTYPE html>
+<html lang="gu">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ isset($title) ? $title.' · ' : '' }}{{ config('app.name') }}</title>
+    @vite(['resources/css/app.css', 'resources/js/app.js'])
+    @livewireStyles
+</head>
+<body class="min-h-screen bg-gray-50 text-gray-900 antialiased" x-data="{ menu: false }">
+    <header class="no-print sticky top-0 z-30 flex items-center gap-3 border-b border-gray-200 bg-white px-4 py-3 lg:hidden">
+        <button type="button" @click="menu = !menu" class="rounded-md p-1 text-gray-700 hover:bg-gray-100" aria-label="મેનુ (Menu)">
+            <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+        <a href="{{ route('home') }}" class="font-bold text-emerald-700">GSSSB પ્રિલિમ ટ્યુટર</a>
+    </header>
+
+    <div class="lg:flex">
+        <aside :class="menu ? 'block' : 'hidden'" class="no-print fixed inset-0 top-[53px] z-20 overflow-y-auto border-r border-gray-200 bg-white p-4 lg:sticky lg:top-0 lg:block lg:h-screen lg:w-72 lg:shrink-0">
+            <a href="{{ route('home') }}" class="mb-4 hidden text-lg font-bold text-emerald-700 lg:block">GSSSB પ્રિલિમ ટ્યુટર</a>
+            <nav class="space-y-1 text-sm">
+                <a href="{{ route('cheat-sheet') }}" class="block rounded-md px-2 py-1.5 font-medium hover:bg-emerald-50">📄 ચીટ શીટ (Cheat sheet)</a>
+                <a href="{{ route('mocks') }}" class="block rounded-md px-2 py-1.5 font-medium hover:bg-emerald-50">⏱ મોક ટેસ્ટ (Mock test)</a>
+                <a href="{{ route('revision') }}" class="block rounded-md px-2 py-1.5 font-medium hover:bg-emerald-50">🔁 ફરી વાંચો (Revise)</a>
+                <div class="my-3 border-t border-gray-100"></div>
+                @foreach ($navSections as $s)
+                    <div x-data="{ open: @js($currentSection === $s['slug']) }">
+                        <button type="button" @click="open = !open" class="flex w-full items-center justify-between rounded-md px-2 py-1.5 text-left font-semibold hover:bg-gray-50 {{ $currentSection === $s['slug'] ? 'text-emerald-700' : '' }}">
+                            <span>{{ $s['title_gu'] }} <span class="font-normal text-gray-400">({{ $s['title_en'] }})</span></span>
+                            <span class="text-xs text-gray-400" x-text="open ? '−' : '+'"></span>
+                        </button>
+                        <div x-show="open" class="ml-2 border-l border-gray-100 pl-2">
+                            <a href="{{ route('section', $s['slug']) }}" class="block px-2 py-1 text-gray-500 hover:text-emerald-700">બધા વિષય →</a>
+                            @foreach ($navTopics[$s['slug']] ?? [] as $t)
+                                <a href="{{ route('topic', [$t->section, $t->slug]) }}"
+                                   class="block rounded px-2 py-1 hover:bg-emerald-50 {{ request()->route('slug') === $t->slug && $currentSection === $t->section ? 'bg-emerald-50 font-medium text-emerald-800' : 'text-gray-700' }}">{{ $t->title_gu }}</a>
+                            @endforeach
+                        </div>
+                    </div>
+                @endforeach
+            </nav>
+        </aside>
+
+        <main class="mx-auto w-full max-w-3xl px-4 py-6 lg:py-10">
+            {{ $slot ?? '' }}
+            @yield('content')
+        </main>
+    </div>
+    @livewireScripts
+</body>
+</html>

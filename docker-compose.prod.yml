@@ -1,0 +1,14 @@
+# Production overrides. On the server set in .env:
+#   COMPOSE_FILE=docker-compose.yml:docker-compose.prod.yml
+#   APP_ENV=production, APP_DEBUG=false, APP_BIND=127.0.0.1, APP_URL=https://govtu.nirmantra.com
+# then: docker compose up -d --build   (scripts/deploy-server.sh does all of this)
+services:
+  app:
+    restart: always
+    logging: { driver: json-file, options: { max-size: "10m", max-file: "3" } }
+  webserver:
+    restart: always
+    logging: { driver: json-file, options: { max-size: "10m", max-file: "3" } }
+  db:
+    restart: always
+    logging: { driver: json-file, options: { max-size: "10m", max-file: "3" } }

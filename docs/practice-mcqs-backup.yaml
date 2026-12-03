@@ -1,0 +1,3697 @@
+# Practice MCQs removed from topic pages on 2026-12-01 (user asked for shorter tutorials). Kept for reuse.
+- file: content/english/01-tenses.md
+  mcqs:
+  - question: The sun ___ in the east.
+    options:
+    - rises
+    - rose
+    - is rising
+    - has risen
+    answer: A
+    reason: કાયમી હકીકત → Simple Present
+  - question: Look! The baby ___.
+    options:
+    - sleeps
+    - is sleeping
+    - slept
+    - has slept
+    answer: B
+    reason: Look! → અત્યારે ચાલુ → Present Continuous
+  - question: I ___ him yesterday.
+    options:
+    - have met
+    - meet
+    - met
+    - had meet
+    answer: C
+    reason: yesterday → Simple Past (V2)
+  - question: She ___ here since 2020.
+    options:
+    - works
+    - is working
+    - worked
+    - has been working
+    answer: D
+    reason: since + હજુ ચાલુ → Present Perfect Continuous
+  - question: By the time we reached the station, the train ___.
+    options:
+    - had left
+    - has left
+    - left
+    - leaves
+    answer: A
+    reason: ભૂતકાળની બે ઘટનામાં પહેલી → Past Perfect
+- file: content/english/02-articles.md
+  mcqs:
+  - question: He is ___ European.
+    options:
+    - a
+    - an
+    - the
+    - no article
+    answer: A
+    reason: European નો ઉચ્ચાર 'યુ' (વ્યંજન) → a
+  - question: She waited for ___ hour.
+    options:
+    - a
+    - an
+    - the
+    - no article
+    answer: B
+    reason: hour માં h મૂક → an
+  - question: ___ Himalayas are in the north of India.
+    options:
+    - A
+    - An
+    - The
+    - no article
+    answer: C
+    reason: પર્વતમાળા → the
+  - question: He speaks ___ English very well.
+    options:
+    - a
+    - an
+    - the
+    - no article
+    answer: D
+    reason: ભાષાના નામ પહેલાં article નહીં
+  - question: This is ___ best book I have read.
+    options:
+    - the
+    - a
+    - an
+    - no article
+    answer: A
+    reason: શ્રેષ્ઠતાવાચક (best) → the
+- file: content/english/03-prepositions.md
+  mcqs:
+  - question: The meeting is ___ Monday.
+    options:
+    - 'on'
+    - in
+    - at
+    - by
+    answer: A
+    reason: વાર → on
+  - question: He has lived here ___ five years.
+    options:
+    - since
+    - for
+    - from
+    - by
+    answer: B
+    reason: ગાળો (five years) → for
+  - question: Divide the sweets ___ the four children.
+    options:
+    - between
+    - in
+    - among
+    - with
+    answer: C
+    reason: બેથી વધુ → among
+  - question: She is good ___ English.
+    options:
+    - in
+    - 'on'
+    - with
+    - at
+    answer: D
+    reason: good at
+  - question: The train arrives ___ 6 p.m.
+    options:
+    - at
+    - in
+    - 'on'
+    - by
+    answer: A
+    reason: ચોક્કસ સમય → at
+- file: content/english/04-active-passive.md
+  mcqs:
+  - question: 'Passive: She sings a song.'
+    options:
+    - A song is sung by her.
+    - A song was sung by her.
+    - A song is being sung by her.
+    - A song sung by she.
+    answer: A
+    reason: Simple Present → is + V3, she → her
+  - question: 'Passive: He wrote a letter.'
+    options:
+    - A letter is written by him.
+    - A letter was written by him.
+    - A letter has been written by him.
+    - A letter was wrote by him.
+    answer: B
+    reason: Simple Past → was + V3 (written)
+  - question: 'Passive: They have completed the work.'
+    options:
+    - The work is completed by them.
+    - The work was completed by them.
+    - The work has been completed by them.
+    - The work has completed by them.
+    answer: C
+    reason: Present Perfect → has been + V3
+  - question: 'Passive: Close the door.'
+    options:
+    - The door is closed.
+    - The door was closed.
+    - Close the door by you.
+    - Let the door be closed.
+    answer: D
+    reason: આજ્ઞાર્થ → Let + object + be + V3
+  - question: 'Passive: They will help us.'
+    options:
+    - We will be helped by them.
+    - We shall help by them.
+    - We are helped by them.
+    - Us will be helped by them.
+    answer: A
+    reason: Future → will be + V3; us → We
+- file: content/english/05-direct-indirect.md
+  mcqs:
+  - question: 'Indirect: He said, "I am tired."'
+    options:
+    - He said that he was tired.
+    - He said that I am tired.
+    - He said that he is tired.
+    - He told that he was tired.
+    answer: A
+    reason: am → was, I → he
+  - question: 'Indirect: She said, "I will come tomorrow."'
+    options:
+    - She said that she will come tomorrow.
+    - She said that she would come the next day.
+    - She said that I would come tomorrow.
+    - She said she will come the next day.
+    answer: B
+    reason: will → would, tomorrow → the next day
+  - question: 'Indirect: He said to me, "Where do you live?"'
+    options:
+    - He asked me where do I live.
+    - He told me where I lived.
+    - He asked me where I lived.
+    - He asked me that where I lived.
+    answer: C
+    reason: wh-પ્રશ્ન → asked + where + વાક્ય ક્રમ, do live → lived
+  - question: 'Indirect: The teacher said to us, "Sit down."'
+    options:
+    - The teacher said us to sit down.
+    - The teacher told that we sit down.
+    - The teacher asked us that sit down.
+    - The teacher told us to sit down.
+    answer: D
+    reason: આજ્ઞા → told + to + V1
+  - question: 'Indirect: Ram said, "I saw a lion."'
+    options:
+    - Ram said that he had seen a lion.
+    - Ram said that he saw a lion.
+    - Ram said that I had seen a lion.
+    - Ram said that he has seen a lion.
+    answer: A
+    reason: V2 (saw) → had + V3 (had seen)
+- file: content/english/06-synonyms-antonyms.md
+  mcqs:
+  - question: 'Synonym of ''Brave'':'
+    options:
+    - Courageous
+    - Timid
+    - Weak
+    - Lazy
+    answer: A
+    reason: Brave = બહાદુર = Courageous
+  - question: 'Antonym of ''Ancient'':'
+    options:
+    - Old
+    - Modern
+    - Historic
+    - Antique
+    answer: B
+    reason: પ્રાચીન ↔ આધુનિક
+  - question: 'Synonym of ''Rapid'':'
+    options:
+    - Slow
+    - Steady
+    - Fast
+    - Late
+    answer: C
+    reason: Rapid = ઝડપી
+  - question: 'Antonym of ''Abundant'':'
+    options:
+    - Plenty
+    - Enough
+    - Rich
+    - Scarce
+    answer: D
+    reason: પુષ્કળ ↔ અછત
+  - question: 'Antonym of ''Humble'':'
+    options:
+    - Proud
+    - Modest
+    - Polite
+    - Simple
+    answer: A
+    reason: નમ્ર ↔ અભિમાની
+- file: content/english/07-one-word-substitution.md
+  mcqs:
+  - question: 'One who cannot read or write:'
+    options:
+    - Illiterate
+    - Ignorant
+    - Innocent
+    - Illegal
+    answer: A
+    reason: Literate = વાંચી-લખી શકે; il- = નહીં
+  - question: 'A place where birds are kept:'
+    options:
+    - Zoo
+    - Aviary
+    - Apiary
+    - Aquarium
+    answer: B
+    reason: Avi = પક્ષી; Apiary મધમાખી માટે
+  - question: 'One who does not believe in God:'
+    options:
+    - Theist
+    - Pagan
+    - Atheist
+    - Saint
+    answer: C
+    reason: a (નહીં) + theo (ઈશ્વર)
+  - question: 'Fear of water:'
+    options:
+    - Claustrophobia
+    - Acrophobia
+    - Xenophobia
+    - Hydrophobia
+    answer: D
+    reason: hydro = પાણી
+  - question: 'That which cannot be seen:'
+    options:
+    - Invisible
+    - Illegible
+    - Inaudible
+    - Indelible
+    answer: A
+    reason: visible = દેખાય; in- = નહીં
+- file: content/english/08-idioms-phrases.md
+  mcqs:
+  - question: 'Meaning of ''Once in a blue moon'':'
+    options:
+    - Rarely
+    - Every month
+    - Always
+    - At night
+    answer: A
+    reason: ભાગ્યે જ
+  - question: 'Meaning of ''To burn the midnight oil'':'
+    options:
+    - To waste oil
+    - To work late at night
+    - To light a lamp
+    - To sleep early
+    answer: B
+    reason: મોડી રાત સુધી મહેનત કરવી
+  - question: 'Meaning of ''To spill the beans'':'
+    options:
+    - To cook food
+    - To waste money
+    - To reveal a secret
+    - To work hard
+    answer: C
+    reason: રહસ્ય ખોલી દેવું
+  - question: 'Meaning of ''A white elephant'':'
+    options:
+    - A rare animal
+    - A strong man
+    - A big gift
+    - A costly but useless thing
+    answer: D
+    reason: ખર્ચાળ પણ નકામી વસ્તુ
+  - question: 'Meaning of ''To turn a deaf ear'':'
+    options:
+    - To ignore
+    - To listen carefully
+    - To become deaf
+    - To shout
+    answer: A
+    reason: ધ્યાન ન આપવું
+- file: content/english/09-error-spotting.md
+  mcqs:
+  - question: 'Choose the correct sentence:'
+    options:
+    - She don't know me.
+    - She doesn't know me.
+    - She not know me.
+    - She doesn't knows me.
+    answer: B
+    reason: She → doesn't + V1
+  - question: 'Choose the correct sentence:'
+    options:
+    - Each of the boys has a prize.
+    - Each of the boys have a prize.
+    - Each boys has a prize.
+    - Each of the boy have a prize.
+    answer: A
+    reason: Each of the + plural noun + singular verb
+  - question: 'Find the part with an error: ''He is / more better / than me.'''
+    options:
+    - He is
+    - than me
+    - more better
+    - No error
+    answer: C
+    reason: more better ✗ → better
+  - question: 'Find the part with an error: ''One of / my friend / is a doctor.'''
+    options:
+    - One of
+    - is a doctor
+    - No error
+    - my friend
+    answer: D
+    reason: One of my friends
+  - question: Neither Ram nor his friends ___ come yet.
+    options:
+    - have
+    - has
+    - is
+    - was
+    answer: A
+    reason: નજીકનો subject 'friends' (plural) → have
+- file: content/english/10-fill-in-blanks.md
+  mcqs:
+  - question: She is poor ___ honest.
+    options:
+    - but
+    - and
+    - so
+    - because
+    answer: A
+    reason: ગરીબ છતાં પ્રામાણિક → વિરોધ → but
+  - question: I could not come ___ I was ill.
+    options:
+    - but
+    - because
+    - although
+    - so
+    answer: B
+    reason: બીમાર હતો તે કારણ → because
+  - question: Please ___ your homework.
+    options:
+    - make
+    - take
+    - give
+    - do
+    answer: D
+    reason: do homework
+  - question: He ran fast ___ he could catch the bus.
+    options:
+    - but
+    - although
+    - so that
+    - unless
+    answer: C
+    reason: બસ પકડવાનો હેતુ → so that
+  - question: Let us ___ a walk.
+    options:
+    - take
+    - do
+    - make
+    - give
+    answer: A
+    reason: take a walk
+- file: content/english/11-spelling.md
+  mcqs:
+  - question: 'Choose the correct spelling:'
+    options:
+    - Necessary
+    - Neccessary
+    - Necesary
+    - Neccesary
+    answer: A
+    reason: 1 C, 2 S
+  - question: 'Choose the correct spelling:'
+    options:
+    - Acomodation
+    - Accommodation
+    - Accomodation
+    - Acommodation
+    answer: B
+    reason: 2 C, 2 M
+  - question: 'Choose the correct spelling:'
+    options:
+    - Recieve
+    - Receeve
+    - Receive
+    - Riceive
+    answer: C
+    reason: c પછી ei
+  - question: 'Choose the correct spelling:'
+    options:
+    - Comittee
+    - Commitee
+    - Comitee
+    - Committee
+    answer: D
+    reason: 2 M, 2 T, 2 E
+  - question: 'Choose the correct spelling:'
+    options:
+    - Government
+    - Goverment
+    - Govermant
+    - Governmant
+    answer: A
+    reason: govern + ment
+- file: content/english/12-pronouns-adverbs.md
+  mcqs:
+  - question: Keep this between you and ___.
+    options:
+    - I
+    - me
+    - my
+    - mine
+    answer: B
+    reason: preposition પછી object form
+  - question: This pen is not yours, it is ___.
+    options:
+    - my
+    - me
+    - mine
+    - mines
+    answer: C
+    reason: noun વગર → mine
+  - question: '''She sings beautifully.'' — ''beautifully'' is an adverb of:'
+    options:
+    - manner
+    - time
+    - place
+    - frequency
+    answer: A
+    reason: કેવી રીતે ગાય છે?
+  - question: '''He often comes late.'' — ''often'' is an adverb of:'
+    options:
+    - manner
+    - place
+    - time
+    - frequency
+    answer: D
+    reason: કેટલી વાર?
+  - question: He and ___ went to the market.
+    options:
+    - I
+    - me
+    - my
+    - mine
+    answer: A
+    reason: subject → I
+- file: content/english/13-degree-of-comparison.md
+  mcqs:
+  - question: 'Comparative of ''good'':'
+    options:
+    - better
+    - gooder
+    - best
+    - more good
+    answer: A
+    reason: good – better – best
+  - question: '''Ram is the tallest boy in the class.'' — Positive degree:'
+    options:
+    - Ram is taller than some boys.
+    - No other boy in the class is as tall as Ram.
+    - Ram is as tall as other boys.
+    - Very few boys are as tall as Ram.
+    answer: B
+    reason: the tallest → No other … as … as
+  - question: '''Very few cities are as big as Mumbai.'' — Superlative degree:'
+    options:
+    - Mumbai is the biggest city.
+    - Mumbai is bigger than all cities.
+    - Mumbai is one of the biggest cities.
+    - No city is as big as Mumbai.
+    answer: C
+    reason: Very few → one of the
+  - question: 'Superlative of ''bad'':'
+    options:
+    - baddest
+    - worse
+    - most bad
+    - worst
+    answer: D
+    reason: bad – worse – worst
+  - question: '''Gold is more precious than silver.'' — Positive degree:'
+    options:
+    - Silver is not as precious as gold.
+    - Silver is as precious as gold.
+    - Gold is as precious as silver.
+    - Gold is not as precious as silver.
+    answer: A
+    reason: more … than → B is not as … as A
+- file: content/english/14-joining-sentences.md
+  mcqs:
+  - question: 'Join: I met a man. He was a doctor.'
+    options:
+    - I met a man who was a doctor.
+    - I met a man which was a doctor.
+    - I met a man whose was a doctor.
+    - I met a man whom was a doctor.
+    answer: A
+    reason: વ્યક્તિ, subject → who
+  - question: 'Join: This is the book. I bought it yesterday.'
+    options:
+    - This is the book who I bought yesterday.
+    - This is the book which I bought yesterday.
+    - This is the book whose I bought yesterday.
+    - This is the book I bought it yesterday.
+    answer: B
+    reason: વસ્તુ → which
+  - question: '''He is too weak to walk.'' = ?'
+    options:
+    - He is weak but walks.
+    - He is so weak that he can walk.
+    - He is so weak that he cannot walk.
+    - He walks too weakly.
+    answer: C
+    reason: too … to = so … that … cannot
+  - question: 'Join: That is the boy. His father is a pilot.'
+    options:
+    - That is the boy who father is a pilot.
+    - That is the boy which father is a pilot.
+    - That is the boy whom father is a pilot.
+    - That is the boy whose father is a pilot.
+    answer: D
+    reason: માલિકી → whose
+  - question: 'Join: She is rich. She is not happy.'
+    options:
+    - Although she is rich, she is not happy.
+    - Because she is rich, she is not happy.
+    - She is rich so she is not happy.
+    - As soon as she is rich, she is not happy.
+    answer: A
+    reason: વિરોધ → Although
+- file: content/english/15-jumbled-sentences.md
+  mcqs:
+  - question: 'Arrange: is / my / this / book'
+    options:
+    - This is my book.
+    - My this is book.
+    - Book is this my.
+    - Is this my book is.
+    answer: A
+    reason: S V O
+  - question: 'Arrange: went / to / school / she / yesterday'
+    options:
+    - She yesterday went school to.
+    - She went to school yesterday.
+    - Yesterday school she went to.
+    - To school she yesterday went.
+    answer: B
+    reason: S V P T
+  - question: 'Arrange: the / plays / boy / cricket / daily'
+    options:
+    - Daily the cricket plays boy.
+    - The cricket plays boy daily.
+    - The boy plays cricket daily.
+    - Boy the plays daily cricket.
+    answer: C
+    reason: S V O T
+  - question: 'Arrange: of / the / India / capital / is / Delhi'
+    options:
+    - India is the capital of Delhi.
+    - The capital is Delhi of India.
+    - Of India Delhi is the capital.
+    - Delhi is the capital of India.
+    answer: D
+    reason: preposition noun સાથે
+  - question: 'Arrange: were / the / in / children / garden / the / playing'
+    options:
+    - The children were playing in the garden.
+    - The garden were playing in the children.
+    - In the children the garden were playing.
+    - The children in the garden playing were.
+    answer: A
+    reason: S V P
+- file: content/english/16-reading-comprehension.md
+  mcqs:
+  - question: 'According to the passage above, trees are ''the lungs of a city'' because they:'
+    options:
+    - clean the air
+    - give fruit
+    - make roads
+    - bring rain
+    answer: A
+    reason: They clean the air
+  - question: According to the passage above, why are many trees cut every year?
+    options:
+    - For wood
+    - To make wider roads
+    - For farming
+    - To build houses
+    answer: B
+    reason: third sentence
+  - question: 'The best title for the passage above is:'
+    options:
+    - Wide Roads
+    - Summer Heat
+    - Trees for a Healthy City
+    - Cutting Trees
+    answer: C
+    reason: main idea
+  - question: Which of these is NOT mentioned in the passage above?
+    options:
+    - Trees clean the air
+    - Trees give shade
+    - Trees keep the city cool
+    - Trees give fruit
+    answer: D
+    reason: fruit is not in the passage
+  - question: 'In the passage above, ''shade'' means:'
+    options:
+    - protection from sunlight
+    - a colour
+    - a tree
+    - a road
+    answer: A
+    reason: trees give shade = cover from sun
+- file: content/gujarati/01-sandhi.md
+  mcqs:
+  - question: '''વિદ્યાલય'' ની સંધિ છોડો.'
+    options:
+    - વિદ્યા + આલય
+    - વિદ્ય + આલય
+    - વિદ્યા + લય
+    - વિદ્યાલ + અય
+    answer: A
+    reason: આ + આ = આ
+  - question: '''મહેશ'' ની સંધિ છોડો.'
+    options:
+    - મહ + એશ
+    - મહા + ઈશ
+    - મહે + ઈશ
+    - મહેશ + અ
+    answer: B
+    reason: આ + ઈ = એ
+  - question: '''સ્વાગત'' ની સંધિ છોડો.'
+    options:
+    - સ્વ + આગત
+    - સ્વા + ગત
+    - સુ + આગત
+    - સુ + અગત
+    answer: C
+    reason: ઉ + આ = વા
+  - question: '''નિરાધાર'' ની સંધિ છોડો.'
+    options:
+    - નિર + આધાર
+    - નિ + રાધાર
+    - નીર + આધાર
+    - નિઃ + આધાર
+    answer: D
+    reason: 'વિસર્ગ સંધિ: ઃ + આ = રા'
+  - question: '''જગન્નાથ'' ની સંધિ છોડો.'
+    options:
+    - જગત્ + નાથ
+    - જગન્ + નાથ
+    - જગ + નાથ
+    - જગન + નાથ
+    answer: A
+    reason: 'વ્યંજન સંધિ: ત્ + ન = ન્ન'
+- file: content/gujarati/02-samas.md
+  mcqs:
+  - question: '''રાજમહેલ'' — કયો સમાસ?'
+    options:
+    - દ્વંદ્વ
+    - તત્પુરુષ
+    - દ્વિગુ
+    - બહુવ્રીહિ
+    answer: B
+    reason: રાજાનો મહેલ — 'નો' વિભક્તિ લોપ
+  - question: '''ત્રિભુવન'' — કયો સમાસ?'
+    options:
+    - દ્વિગુ
+    - કર્મધારય
+    - દ્વંદ્વ
+    - ઉપપદ
+    answer: A
+    reason: ત્રણ ભુવનનો સમૂહ — સંખ્યા + સમૂહ
+  - question: '''દશાનન'' — કયો સમાસ?'
+    options:
+    - દ્વિગુ
+    - તત્પુરુષ
+    - બહુવ્રીહિ
+    - દ્વંદ્વ
+    answer: C
+    reason: દશ છે આનન (મુખ) જેનાં તે — રાવણ
+  - question: '''ભાઈબહેન'' — કયો સમાસ?'
+    options:
+    - તત્પુરુષ
+    - કર્મધારય
+    - અવ્યયીભાવ
+    - દ્વંદ્વ
+    answer: D
+    reason: ભાઈ અને બહેન — બંને પદ સમાન
+  - question: '''યથાશક્તિ'' — કયો સમાસ?'
+    options:
+    - અવ્યયીભાવ
+    - દ્વિગુ
+    - બહુવ્રીહિ
+    - મધ્યમપદલોપી
+    answer: A
+    reason: પહેલું પદ 'યથા' અવ્યય
+- file: content/gujarati/03-alankar.md
+  mcqs:
+  - question: '''મા તે મા, બીજા વગડાના વા'' — કયો અલંકાર?'
+    options:
+    - ઉપમા
+    - રૂપક
+    - અનન્વય
+    - ઉત્પ્રેક્ષા
+    answer: C
+    reason: માની ઉપમા મા સાથે જ — અનન્વય
+  - question: '''તેનું મુખ કમળ જેવું છે'' — કયો અલંકાર?'
+    options:
+    - ઉપમા
+    - રૂપક
+    - વ્યતિરેક
+    - યમક
+    answer: A
+    reason: સંકેત 'જેવું' — ઉપમા
+  - question: '''જાણે આકાશમાં દીવા પ્રગટ્યા'' — કયો અલંકાર?'
+    options:
+    - ઉપમા
+    - ઉત્પ્રેક્ષા
+    - રૂપક
+    - યમક
+    answer: B
+    reason: સંકેત 'જાણે' — ઉત્પ્રેક્ષા
+  - question: '''પવન ગીત ગાય છે'' — કયો અલંકાર?'
+    options:
+    - ઉપમા
+    - વ્યતિરેક
+    - અનન્વય
+    - સજીવારોપણ
+    answer: D
+    reason: નિર્જીવ પવન માનવ જેવું ગાય છે
+  - question: '''તારું મુખ ચંદ્ર કરતાં પણ સુંદર છે'' — કયો અલંકાર?'
+    options:
+    - વ્યતિરેક
+    - ઉપમા
+    - રૂપક
+    - ઉત્પ્રેક્ષા
+    answer: A
+    reason: ઉપમેય ઉપમાનથી ચડિયાતું — વ્યતિરેક
+- file: content/gujarati/04-chhand.md
+  mcqs:
+  - question: શિખરિણી છંદના દરેક ચરણમાં કેટલા અક્ષર?
+    options:
+    - '14'
+    - '15'
+    - '17'
+    - '19'
+    answer: C
+    reason: ય મ ન સ ભ લ ગા = 17
+  - question: '''ય'' ગણનું સ્વરૂપ કયું?'
+    options:
+    - ISS (લઘુ ગુરુ ગુરુ)
+    - SSS
+    - SIS
+    - IIS
+    answer: A
+    reason: યમાતા → ય મા તા → લઘુ ગુરુ ગુરુ
+  - question: દોહરાની એક પંક્તિમાં કુલ કેટલી માત્રા?
+    options:
+    - '16'
+    - '24'
+    - '28'
+    - '32'
+    answer: B
+    reason: 13 + 11 = 24
+  - question: મંદાક્રાંતાનું ગણ બંધારણ કયું?
+    options:
+    - ય મ ન સ ભ લ ગા
+    - જ સ જ સ ય લ ગા
+    - ત ભ જ જ ગા ગા
+    - મ ભ ન ત ત ગા ગા
+    answer: D
+    reason: મંદાક્રાંતા = મ ભ ન ત ત ગા ગા
+  - question: 19 અક્ષરનો છંદ કયો?
+    options:
+    - શાર્દૂલવિક્રીડિત
+    - પૃથ્વી
+    - માલિની
+    - સ્રગ્ધરા
+    answer: A
+    reason: મ સ જ સ ત ત ગા = 19
+- file: content/gujarati/05-jodni.md
+  mcqs:
+  - question: સાચી જોડણી પસંદ કરો.
+    options:
+    - પરીક્ષા
+    - પરિક્ષા
+    - પરીક્શા
+    - પરિક્શા
+    answer: A
+    reason: પ + રી (દીર્ઘ) + ક્ષા
+  - question: સાચી જોડણી પસંદ કરો.
+    options:
+    - દ્રષ્ટિ
+    - દૃષ્ટિ
+    - દ્રષ્ટી
+    - દૃષ્ટી
+    answer: B
+    reason: ઋ વાળો શબ્દ, અંતે હ્રસ્વ ઇ
+  - question: સાચી જોડણી પસંદ કરો.
+    options:
+    - મહત્વ
+    - મહતત્વ
+    - મહત્ત્વ
+    - મહત્વું
+    answer: C
+    reason: મહત્ + ત્વ = બે ત
+  - question: સાચી જોડણી પસંદ કરો.
+    options:
+    - આશિર્વાદ
+    - આશીરવાદ
+    - આસીર્વાદ
+    - આશીર્વાદ
+    answer: D
+    reason: શી દીર્ઘ અને ર્વા જોડાક્ષર
+  - question: સાચી જોડણી પસંદ કરો.
+    options:
+    - ઉદ્ઘાટન
+    - ઉધ્ઘાટન
+    - ઉદ્ઘાટણ
+    - ઉદ્ગાટન
+    answer: A
+    reason: ઉદ્ + ઘાટન
+- file: content/gujarati/06-rudhiprayog.md
+  mcqs:
+  - question: '''આંખમાં ધૂળ નાખવી'' નો અર્થ?'
+    options:
+    - છેતરવું
+    - આંખ દુખવી
+    - ગુસ્સે થવું
+    - રડવું
+    answer: A
+    reason: 'રૂઢ અર્થ: છેતરવું'
+  - question: '''હાથ ધોઈ નાખવા'' નો અર્થ?'
+    options:
+    - સ્વચ્છ રહેવું
+    - આશા છોડી દેવી
+    - મહેનત કરવી
+    - દાન આપવું
+    answer: B
+    reason: કોઈ વસ્તુ મળવાની આશા છોડી દેવી
+  - question: '''પેટમાં તેલ રેડાવું'' નો અર્થ?'
+    options:
+    - પેટ દુખવું
+    - ભૂખ લાગવી
+    - ઈર્ષા થવી
+    - ખુશ થવું
+    answer: C
+    reason: બીજાનું સારું જોઈ ઈર્ષા થવી
+  - question: '''નાકે દમ આવવો'' નો અર્થ?'
+    options:
+    - શરદી થવી
+    - ગુસ્સો આવવો
+    - થાક ઊતરવો
+    - ખૂબ હેરાન થવું
+    answer: D
+    reason: 'રૂઢ અર્થ: ખૂબ હેરાન થવું'
+  - question: '''મોઢામાં પાણી આવવું'' નો અર્થ?'
+    options:
+    - લાલચ થવી
+    - તરસ લાગવી
+    - રડવું આવવું
+    - ડર લાગવો
+    answer: A
+    reason: કોઈ વસ્તુ જોઈ લાલચ થવી
+- file: content/gujarati/07-kahevat.md
+  mcqs:
+  - question: '''મન હોય તો માળવે જવાય'' નો અર્થ?'
+    options:
+    - દૃઢ ઇચ્છા હોય તો કામ થાય
+    - પ્રવાસ કરવો સારો
+    - મન ચંચળ છે
+    - દૂર જવું અઘરું
+    answer: A
+    reason: ઇચ્છાશક્તિથી અઘરું કામ પણ થાય
+  - question: '''દૂરથી ડુંગર રળિયામણા'' નો અર્થ?'
+    options:
+    - ડુંગર સુંદર હોય
+    - દૂરથી વસ્તુ સારી લાગે
+    - પ્રવાસ કરવો
+    - નજીક જવું જોખમી
+    answer: B
+    reason: નજીક જતાં ખામી દેખાય
+  - question: '''નાચવું નહીં ને આંગણું વાંકું'' નો અર્થ?'
+    options:
+    - નાચ ન આવડવો
+    - આંગણું ખરાબ હોવું
+    - પોતાની ખામી બીજા પર ઢોળવી
+    - આળસ કરવી
+    answer: C
+    reason: પોતાને ન આવડે ત્યારે બહાનું કાઢવું
+  - question: '''ખાડો ખોદે તે પડે'' નો અર્થ?'
+    options:
+    - મહેનત કરવી
+    - ખાડો જોખમી છે
+    - સાવચેત રહેવું
+    - ખરાબ ઇચ્છનારનું પોતાનું ખરાબ થાય
+    answer: D
+    reason: બીજા માટે ખાડો ખોદનાર પોતે પડે
+  - question: '''ઝાઝા હાથ રળિયામણા'' નો અર્થ?'
+    options:
+    - સંપથી કામ સહેલું થાય
+    - હાથ સુંદર હોય
+    - વધુ લોકો ઝઘડે
+    - દાન આપવું
+    answer: A
+    reason: ઘણા લોકો સાથે મળે તો કામ સહેલું
+- file: content/gujarati/08-ek-shabd.md
+  mcqs:
+  - question: ઈશ્વરમાં ન માનનાર — એક શબ્દ?
+    options:
+    - નાસ્તિક
+    - આસ્તિક
+    - ધાર્મિક
+    - સંત
+    answer: A
+    reason: ન + આસ્તિક = નાસ્તિક
+  - question: ઓછું બોલનાર — એક શબ્દ?
+    options:
+    - વાચાળ
+    - મિતભાષી
+    - મૌની
+    - વક્તા
+    answer: B
+    reason: મિત (માપસર) + ભાષી (બોલનાર)
+  - question: પાણીમાં રહેનાર — એક શબ્દ?
+    options:
+    - ખેચર
+    - ભૂચર
+    - જળચર
+    - નિશાચર
+    answer: C
+    reason: જળ + ચર
+  - question: ઉપકાર ન માનનાર — એક શબ્દ?
+    options:
+    - કૃતજ્ઞ
+    - ઉપકારી
+    - પરોપકારી
+    - કૃતઘ્ન
+    answer: D
+    reason: કૃતઘ્ન = ઉપકાર ભૂલનાર
+  - question: જે કદી ન મરે — એક શબ્દ?
+    options:
+    - અમર
+    - અજર
+    - અનંત
+    - અજાત
+    answer: A
+    reason: અ (નહીં) + મર
+- file: content/gujarati/09-samanarthi-virodhi.md
+  mcqs:
+  - question: '''સૂર્ય'' નો સમાનાર્થી શબ્દ?'
+    options:
+    - રવિ
+    - શશી
+    - ઇન્દુ
+    - સોમ
+    answer: A
+    reason: શશી, ઇન્દુ, સોમ = ચંદ્ર
+  - question: '''પ્રાચીન'' નો વિરોધી શબ્દ?'
+    options:
+    - જૂનું
+    - અર્વાચીન
+    - પુરાતન
+    - ઐતિહાસિક
+    answer: B
+    reason: પ્રાચીન ↔ અર્વાચીન
+  - question: '''પવન'' નો સમાનાર્થી શબ્દ?'
+    options:
+    - અનલ
+    - પાવક
+    - અનિલ
+    - જળ
+    answer: C
+    reason: અનલ, પાવક = અગ્નિ
+  - question: '''આયાત'' નો વિરોધી શબ્દ?'
+    options:
+    - આવક
+    - ખરીદી
+    - વેપાર
+    - નિકાસ
+    answer: D
+    reason: આયાત ↔ નિકાસ
+  - question: '''કમળ'' નો સમાનાર્થી શબ્દ?'
+    options:
+    - પંકજ
+    - પંક
+    - ભ્રમર
+    - ઉદધિ
+    answer: A
+    reason: પંક (કાદવ) માં જન્મે તે પંકજ
+- file: content/gujarati/10-vakya-prakar.md
+  mcqs:
+  - question: '''વાહ! કેવું સુંદર દૃશ્ય!'' — કયું વાક્ય?'
+    options:
+    - વિધાનવાક્ય
+    - પ્રશ્નવાક્ય
+    - આજ્ઞાર્થવાક્ય
+    - ઉદ્ગારવાક્ય
+    answer: D
+    reason: વાહ અને '!' → ઉદ્ગાર
+  - question: '''બારણું બંધ કરો.'' — કયું વાક્ય?'
+    options:
+    - વિધાનવાક્ય
+    - પ્રશ્નવાક્ય
+    - આજ્ઞાર્થવાક્ય
+    - ઉદ્ગારવાક્ય
+    answer: C
+    reason: હુકમ → આજ્ઞાર્થ
+  - question: '''હું શાળાએ ગયો, પણ શિક્ષક ન હતા.'' — રચના પ્રમાણે?'
+    options:
+    - સાદું
+    - સંયુક્ત
+    - સંકુલ
+    - પ્રશ્નવાક્ય
+    answer: B
+    reason: '''પણ'' થી બે સ્વતંત્ર વાક્ય'
+  - question: '''જ્યારે વરસાદ આવ્યો ત્યારે અમે ઘેર હતા.'' — રચના પ્રમાણે?'
+    options:
+    - સંકુલ
+    - સાદું
+    - સંયુક્ત
+    - ઉદ્ગારવાક્ય
+    answer: A
+    reason: જ્યારે…ત્યારે → સંકુલ
+  - question: '''રમેશ પુસ્તક વાંચે છે.'' — રચના પ્રમાણે?'
+    options:
+    - સાદું
+    - સંયુક્ત
+    - સંકુલ
+    - મિશ્ર
+    answer: A
+    reason: એક જ ક્રિયાપદ → સાદું
+- file: content/gujarati/11-vibhakti.md
+  mcqs:
+  - question: '''રામે રાવણને માર્યો'' — ''રાવણને'' કઈ વિભક્તિ?'
+    options:
+    - કર્તા
+    - કર્મ
+    - કરણ
+    - સંપ્રદાન
+    answer: B
+    reason: ક્રિયાની અસર રાવણ પર → કર્મ
+  - question: '''તે છરીથી શાક કાપે છે'' — ''છરીથી'' કઈ વિભક્તિ?'
+    options:
+    - અપાદાન
+    - અધિકરણ
+    - કરણ
+    - સંબંધ
+    answer: C
+    reason: છરી = સાધન → કરણ
+  - question: '''ફળ ઝાડ પરથી પડ્યું'' — ''ઝાડ પરથી'' કઈ વિભક્તિ?'
+    options:
+    - કરણ
+    - કર્મ
+    - અધિકરણ
+    - અપાદાન
+    answer: D
+    reason: છૂટું પડવું → અપાદાન
+  - question: '''રમેશનું ઘર મોટું છે'' — ''રમેશનું'' કઈ વિભક્તિ?'
+    options:
+    - સંબંધ
+    - કર્તા
+    - કર્મ
+    - અધિકરણ
+    answer: A
+    reason: નું → સંબંધ
+  - question: '''બાળકો શાળામાં ભણે છે'' — ''શાળામાં'' કઈ વિભક્તિ?'
+    options:
+    - અપાદાન
+    - અધિકરણ
+    - કરણ
+    - સંબંધ
+    answer: B
+    reason: માં (ક્યાં?) → અધિકરણ
+- file: content/gujarati/12-krudant.md
+  mcqs:
+  - question: '''લખેલો પત્ર'' — કયું કૃદંત?'
+    options:
+    - વર્તમાન
+    - ભૂત
+    - ભવિષ્ય
+    - હેત્વર્થ
+    answer: B
+    reason: -એલ → ભૂત કૃદંત
+  - question: '''આવનાર મહેમાન'' — કયું કૃદંત?'
+    options:
+    - વર્તમાન
+    - ભૂત
+    - ભવિષ્ય
+    - સામાન્ય
+    answer: C
+    reason: -નાર → ભવિષ્ય કૃદંત
+  - question: '''વહેતું પાણી'' — કયું કૃદંત?'
+    options:
+    - વર્તમાન
+    - ભૂત
+    - ભવિષ્ય
+    - વિધ્યર્થ
+    answer: A
+    reason: -તું → વર્તમાન કૃદંત
+  - question: '''તે નાહવા ગયો'' — કયું કૃદંત?'
+    options:
+    - સામાન્ય
+    - ભૂત
+    - વિધ્યર્થ
+    - હેત્વર્થ
+    answer: D
+    reason: -વા (હેતુ) → હેત્વર્થ
+  - question: '''વહેલા ઊઠવું સારું છે'' — કયું કૃદંત?'
+    options:
+    - સામાન્ય
+    - વર્તમાન
+    - હેત્વર્થ
+    - ભવિષ્ય
+    answer: A
+    reason: -વું, નામ જેવું → સામાન્ય કૃદંત
+- file: content/gujarati/13-prayog-rupantar.md
+  mcqs:
+  - question: '''સીતાએ પત્ર લખ્યો.'' — કર્મણિ રૂપ?'
+    options:
+    - સીતાથી પત્ર લખાયો.
+    - સીતા પત્ર લખે છે.
+    - સીતાએ પત્ર લખાવ્યો.
+    - સીતાથી પત્ર લખાતું નથી.
+    answer: A
+    reason: કર્તા + થી, ક્રિયાપદમાં -આ-
+  - question: '''મારાથી હવે દોડાતું નથી.'' — કયો પ્રયોગ?'
+    options:
+    - કર્તરિ
+    - ભાવે
+    - કર્મણિ
+    - પ્રેરક
+    answer: B
+    reason: અકર્મક ક્રિયા + થી → ભાવે
+  - question: '''શિક્ષક વિદ્યાર્થી પાસે પાઠ વંચાવે છે.'' — કયો પ્રયોગ?'
+    options:
+    - કર્તરિ
+    - કર્મણિ
+    - પ્રેરક
+    - ભાવે
+    answer: C
+    reason: વંચાવે = બીજા પાસે કરાવે
+  - question: '''મોહનથી કેરી ખવાઈ.'' — કર્તરિ રૂપ?'
+    options:
+    - મોહનથી કેરી ખાવાય છે.
+    - મોહન કેરી ખવડાવે છે.
+    - કેરી મોહન છે.
+    - મોહને કેરી ખાધી.
+    answer: D
+    reason: કર્તા મુખ્ય → મોહને ખાધી
+  - question: '''બાળક રમે છે.'' — કયો પ્રયોગ?'
+    options:
+    - કર્તરિ
+    - કર્મણિ
+    - ભાવે
+    - પ્રેરક
+    answer: A
+    reason: કર્તા મુખ્ય, સામાન્ય વાક્ય
+- file: content/gujarati/14-vakya-shuddhi.md
+  mcqs:
+  - question: '''છોકરી શાળાએ ગયો.'' — ભૂલવાળો શબ્દ?'
+    options:
+    - છોકરી
+    - શાળાએ
+    - ગયો
+    - ભૂલ નથી
+    answer: C
+    reason: સ્ત્રીલિંગ → ગઈ
+  - question: '''તે વર્ગમાં ___ છે.'' — યોગ્ય શબ્દ?'
+    options:
+    - સૌથી શ્રેષ્ઠતમ
+    - શ્રેષ્ઠ
+    - વધુ શ્રેષ્ઠતમ
+    - શ્રેષ્ઠતર કરતાં
+    answer: B
+    reason: બેવડો અર્થ ટાળો
+  - question: '''તે ફરીથી પુનઃ આવ્યો.'' — ભૂલ ક્યાં?'
+    options:
+    - ફરીથી પુનઃ
+    - તે
+    - આવ્યો
+    - ભૂલ નથી
+    answer: A
+    reason: ફરીથી અને પુનઃ એક જ અર્થ
+  - question: '''કામ પૂરું થયું હોય અમે ઘેર ગયા.'' — સાચું વાક્ય?'
+    options:
+    - કામ પૂરું થયું હોય તો અમે ઘેર ગયા.
+    - કામ પૂરું થાય અમે ઘેર ગયા.
+    - કામ પૂરું થયું હોય અમે ઘેર ગયા.
+    - કામ પૂરું થયું હોવાથી અમે ઘેર ગયા.
+    answer: D
+    reason: કારણ → હોવાથી
+  - question: સાચું વાક્ય પસંદ કરો.
+    options:
+    - મને આ ફળ ગમે છે.
+    - મારે આ ફળ ગમે છે.
+    - મારાથી આ ફળ ગમે છે.
+    - હું આ ફળ ગમે છે.
+    answer: A
+    reason: ગમવું → મને
+- file: content/gujarati/15-gadyarthgrahan.md
+  mcqs:
+  - question: ઉપરના ફકરા પ્રમાણે ગામલોકો વરસાદનું પાણી ક્યાં ભેગું કરે છે?
+    options:
+    - તળાવમાં
+    - કૂવામાં
+    - ટાંકીમાં
+    - નદીમાં
+    answer: A
+    reason: બીજું વાક્ય
+  - question: ઉપરના ફકરા પ્રમાણે ઉનાળામાં ભેગું કરેલું પાણી શેના માટે કામ આવે છે?
+    options:
+    - ફક્ત પીવા
+    - ખેતી અને પશુઓ માટે
+    - ઉદ્યોગ માટે
+    - શહેર માટે
+    answer: B
+    reason: ત્રીજું વાક્ય
+  - question: ઉપરના ફકરા માટે યોગ્ય શીર્ષક?
+    options:
+    - ચોમાસું
+    - ગામડાંનું જીવન
+    - પાણી બચાવો, ગામ બચાવો
+    - ઉનાળાની ગરમી
+    answer: C
+    reason: આખા ફકરાનો મુખ્ય વિચાર
+  - question: ઉપરના ફકરામાં કઈ વાત નથી?
+    options:
+    - પાણી એ જીવન છે
+    - પાણી બચાવનાર ગામ દુકાળમાં હારતું નથી
+    - ઉનાળામાં પાણી ખેતીમાં કામ આવે
+    - શહેરમાં નળથી પાણી મળે છે
+    answer: D
+    reason: શહેરની વાત ફકરામાં નથી
+  - question: ફકરામાં આવેલા 'દુકાળ' નો વિરોધી શબ્દ?
+    options:
+    - સુકાળ
+    - ઉનાળો
+    - વરસાદ
+    - તળાવ
+    answer: A
+    reason: દુકાળ ↔ સુકાળ
+- file: content/gujarati/16-paribhashik-shabdo.md
+  mcqs:
+  - question: '''પરિપત્ર'' નો અંગ્રેજી શબ્દ?'
+    options:
+    - Circular
+    - Notice
+    - Order
+    - Memo
+    answer: A
+    reason: પરિપત્ર = Circular
+  - question: '''ઠરાવ'' નો અંગ્રેજી શબ્દ?'
+    options:
+    - Order
+    - Resolution
+    - Rule
+    - Report
+    answer: B
+    reason: ઠરાવ = Resolution
+  - question: '''Affidavit'' નો ગુજરાતી શબ્દ?'
+    options:
+    - પ્રમાણપત્ર
+    - અરજી
+    - સોગંદનામું
+    - ખુલાસો
+    answer: C
+    reason: Affidavit = સોગંદનામું
+  - question: '''બઢતી'' નો અંગ્રેજી શબ્દ?'
+    options:
+    - Transfer
+    - Posting
+    - Retirement
+    - Promotion
+    answer: D
+    reason: બઢતી = Promotion
+  - question: સભાની 'Minutes' નો ગુજરાતી શબ્દ?
+    options:
+    - કાર્યવાહી નોંધ
+    - મિનિટ
+    - સમયપત્રક
+    - હાજરી
+    answer: A
+    reason: Minutes of meeting = કાર્યવાહી નોંધ
+- file: content/maths/01-number-system.md
+  mcqs:
+  - question: 1 થી 20 સુધીની પ્રાકૃતિક સંખ્યાઓનો સરવાળો = ?
+    options:
+    - '200'
+    - '210'
+    - '220'
+    - '190'
+    answer: B
+    reason: 20 × 21 ÷ 2 = 210
+  - question: પ્રથમ 15 એકી સંખ્યાઓનો સરવાળો = ?
+    options:
+    - '225'
+    - '240'
+    - '210'
+    - '256'
+    answer: A
+    reason: n² = 15² = 225
+  - question: 36 ના કુલ અવયવ કેટલા?
+    options:
+    - '8'
+    - '10'
+    - '9'
+    - '12'
+    answer: C
+    reason: 36 = 2² × 3² → 3 × 3 = 9
+  - question: (17 × 23) ને 5 વડે ભાગતાં શેષ = ?
+    options:
+    - '0'
+    - '2'
+    - '3'
+    - '1'
+    answer: D
+    reason: 17 → 2, 23 → 3; 2 × 3 = 6 → શેષ 1
+  - question: 47325 માં 7 ની સ્થાનકિંમત = ?
+    options:
+    - '7'
+    - '700'
+    - '7000'
+    - '70000'
+    answer: C
+    reason: 7 હજારના સ્થાને છે → 7000
+- file: content/maths/02-lcm-hcf.md
+  mcqs:
+  - question: બે સંખ્યાનો ગુ.સા.અ. 12 અને લ.સા.અ. 72 છે. એક સંખ્યા 24 હોય તો બીજી?
+    options:
+    - '36'
+    - '48'
+    - '18'
+    - '30'
+    answer: A
+    reason: 12 × 72 ÷ 24 = 36
+  - question: 8, 12 અને 15 નો લ.સા.અ. = ?
+    options:
+    - '60'
+    - '120'
+    - '240'
+    - '180'
+    answer: B
+    reason: 2³ × 3 × 5 = 120
+  - question: 12, 15 અને 20 વડે ભાગતાં દરેક વખતે 7 શેષ વધે તેવી નાનામાં નાની સંખ્યા?
+    options:
+    - '60'
+    - '73'
+    - '67'
+    - '127'
+    answer: C
+    reason: લ.સા.અ. 60 + 7 = 67
+  - question: 43, 91 અને 183 ને ભાગતાં સરખી શેષ વધે તેવી મોટામાં મોટી સંખ્યા?
+    options:
+    - '7'
+    - '9'
+    - '13'
+    - '4'
+    answer: D
+    reason: તફાવત 48, 92, 140 નો ગુ.સા.અ. = 4
+  - question: 2/3, 4/9 અને 8/15 નો ગુ.સા.અ. = ?
+    options:
+    - 2/45
+    - 8/3
+    - 2/3
+    - 4/45
+    answer: A
+    reason: ગુ.સા.અ.(2, 4, 8) ÷ લ.સા.અ.(3, 9, 15) = 2/45
+- file: content/maths/03-simplification.md
+  mcqs:
+  - question: 24 ÷ 4 × 3 − 2 = ?
+    options:
+    - '0'
+    - '16'
+    - '14'
+    - '18'
+    answer: B
+    reason: 6 × 3 = 18; 18 − 2 = 16
+  - question: 100 ÷ 5 of 4 = ?
+    options:
+    - '5'
+    - '80'
+    - '25'
+    - '20'
+    answer: A
+    reason: 'of પહેલાં: 5 × 4 = 20; 100 ÷ 20 = 5'
+  - question: (47² − 23²) ÷ (47 − 23) = ?
+    options:
+    - '24'
+    - '47'
+    - '70'
+    - '23'
+    answer: C
+    reason: a + b = 47 + 23 = 70
+  - question: 2/3 + 3/4 − 5/12 = ?
+    options:
+    - 5/12
+    - 7/12
+    - 11/12
+    - '1'
+    answer: D
+    reason: 8/12 + 9/12 − 5/12 = 12/12 = 1
+  - question: 0.5 × 0.5 + 0.5 ÷ 5 = ?
+    options:
+    - '0.35'
+    - '0.3'
+    - '0.15'
+    - '0.6'
+    answer: A
+    reason: 0.25 + 0.1 = 0.35
+- file: content/maths/04-roots-surds.md
+  mcqs:
+  - question: √(20 + √(20 + √(20 + …))) = ?
+    options:
+    - '4'
+    - '5'
+    - '6'
+    - '20'
+    answer: B
+    reason: 20 = 4 × 5; + છે → મોટો = 5
+  - question: √(30 − √(30 − √(30 − …))) = ?
+    options:
+    - '5'
+    - '6'
+    - '30'
+    - √30
+    answer: A
+    reason: 30 = 5 × 6; − છે → નાનો = 5
+  - question: √98 નું સાદું રૂપ = ?
+    options:
+    - 2√7
+    - 49√2
+    - 7√2
+    - 14√2
+    answer: C
+    reason: √(49 × 2) = 7√2
+  - question: √(5√(5√(5…))) = ?
+    options:
+    - √5
+    - '25'
+    - '1'
+    - '5'
+    answer: D
+    reason: √(a√(a…)) = a = 5
+  - question: √0.09 + √0.16 = ?
+    options:
+    - '0.5'
+    - '0.7'
+    - '0.25'
+    - '0.07'
+    answer: B
+    reason: 0.3 + 0.4 = 0.7
+- file: content/maths/05-percentage.md
+  mcqs:
+  - question: એક સંખ્યાના 40% = 120. સંખ્યા = ?
+    options:
+    - '300'
+    - '480'
+    - '360'
+    - '250'
+    answer: A
+    reason: 120 ÷ 40 × 100 = 300
+  - question: A એ B કરતાં 50% વધુ છે. B એ A કરતાં કેટલા % ઓછો?
+    options:
+    - 50%
+    - 33⅓%
+    - 25%
+    - 66⅔%
+    answer: B
+    reason: 50 ÷ 150 = 1/3 = 33⅓%
+  - question: ભાવ 25% વધે તો ખર્ચ સરખો રાખવા વપરાશ કેટલો ઘટાડવો?
+    options:
+    - 25%
+    - 15%
+    - 20%
+    - 16⅔%
+    answer: C
+    reason: 25 ÷ 125 = 1/5 = 20%
+  - question: એક ગામની વસ્તી 10000 છે અને દર વર્ષે 10% વધે છે. 2 વર્ષ પછી વસ્તી?
+    options:
+    - '12000'
+    - '12200'
+    - '11000'
+    - '12100'
+    answer: D
+    reason: 10000 → 11000 → 12100
+  - question: 35% ગુણ મેળવનાર 15 ગુણથી નાપાસ થાય છે. પાસ થવા 40% જોઈએ. કુલ ગુણ?
+    options:
+    - '300'
+    - '250'
+    - '350'
+    - '400'
+    answer: A
+    reason: 40% − 35% = 5% = 15 → 100% = 300
+- file: content/maths/06-profit-loss-discount.md
+  mcqs:
+  - question: CP = 500, SP = 600. નફો % = ?
+    options:
+    - 20%
+    - 25%
+    - 16⅔%
+    - 10%
+    answer: A
+    reason: 100 ÷ 500 × 100 = 20%
+  - question: છાપેલી કિંમત 800 પર 15% વળતર. વેચાણ કિંમત = ?
+    options:
+    - '700'
+    - '680'
+    - '720'
+    - '650'
+    answer: B
+    reason: 800 નો 15% = 120; 800 − 120 = 680
+  - question: 20% અને 10% ના સળંગ વળતર બરાબર એક વળતર કેટલું?
+    options:
+    - 30%
+    - 25%
+    - 28%
+    - 32%
+    answer: C
+    reason: 20 + 10 − 200/100 = 28%
+  - question: 12 વસ્તુની પડતર કિંમત = 10 વસ્તુની વેચાણ કિંમત. નફો % = ?
+    options:
+    - 16⅔%
+    - 25%
+    - 15%
+    - 20%
+    answer: D
+    reason: (12 − 10) ÷ 10 × 100 = 20%
+  - question: દુકાનદાર 1 કિલોને બદલે 900 ગ્રામ આપે છે. તેનો નફો % = ?
+    options:
+    - 10%
+    - 11 1/9%
+    - 9 1/11%
+    - 12.5%
+    answer: B
+    reason: 100 ÷ 900 × 100 = 11 1/9%
+- file: content/maths/07-simple-compound-interest.md
+  mcqs:
+  - question: 2000 પર 5% લેખે 4 વર્ષનું સાદું વ્યાજ = ?
+    options:
+    - '400'
+    - '500'
+    - '450'
+    - '300'
+    answer: A
+    reason: 2000 × 5 × 4 ÷ 100 = 400
+  - question: સાદા વ્યાજે રકમ 8 વર્ષમાં બમણી થાય છે. વ્યાજ દર = ?
+    options:
+    - 10%
+    - 12.5%
+    - 8%
+    - 15%
+    answer: B
+    reason: (2 − 1) × 100 ÷ 8 = 12.5%
+  - question: 8000 પર 5% લેખે 2 વર્ષનું ચક્રવૃદ્ધિ વ્યાજ = ?
+    options:
+    - '800'
+    - '840'
+    - '820'
+    - '810'
+    answer: C
+    reason: 2 વર્ષ દર = 10 + 0.25 = 10.25%; 8000 નું 10.25% = 820
+  - question: 5000 પર 4% લેખે 2 વર્ષ માટે CI અને SI નો તફાવત = ?
+    options:
+    - '4'
+    - '6'
+    - '10'
+    - '8'
+    answer: D
+    reason: 5000 × (4/100)² = 5000 × 16/10000 = 8
+  - question: સાદા વ્યાજે કયા દરે રકમ 20 વર્ષમાં ત્રણ ગણી થાય?
+    options:
+    - 10%
+    - 15%
+    - 20%
+    - 12%
+    answer: A
+    reason: (3 − 1) × 100 ÷ 20 = 10%
+- file: content/maths/08-ratio-proportion.md
+  mcqs:
+  - question: '900 ને 4 : 5 માં વહેંચો. મોટો ભાગ = ?'
+    options:
+    - '400'
+    - '500'
+    - '450'
+    - '540'
+    answer: B
+    reason: 1 ભાગ = 100; 5 × 100 = 500
+  - question: 4 અને 16 નું મધ્ય પ્રમાણપદ = ?
+    options:
+    - '8'
+    - '10'
+    - '12'
+    - '6'
+    answer: A
+    reason: √(4 × 16) = √64 = 8
+  - question: 3, 6, 9 નું ચતુર્થ પ્રમાણપદ = ?
+    options:
+    - '12'
+    - '15'
+    - '18'
+    - '27'
+    answer: C
+    reason: 6 × 9 ÷ 3 = 18
+  - question: a:b = 3:4 અને b:c = 6:7 હોય તો a:b:c = ?
+    options:
+    - '3:4:7'
+    - '18:24:21'
+    - '9:12:16'
+    - '9:12:14'
+    answer: D
+    reason: 'b = 12 કરો: 9:12 અને 12:14'
+  - question: 4 અને 6 નું તૃતીય પ્રમાણપદ = ?
+    options:
+    - '8'
+    - '9'
+    - '12'
+    - '10'
+    answer: B
+    reason: 6² ÷ 4 = 36 ÷ 4 = 9
+- file: content/maths/09-partnership.md
+  mcqs:
+  - question: A ના 4000 અને B ના 6000 રૂ. છે. નફો 5000 રૂ. હોય તો A નો ભાગ?
+    options:
+    - '2000'
+    - '3000'
+    - '2500'
+    - '1500'
+    answer: A
+    reason: '2 : 3 → 5 ભાગ → 1 ભાગ 1000 → A = 2000'
+  - question: A એ 6000 રૂ. 12 મહિના અને B એ 8000 રૂ. 6 મહિના રોક્યા. નફાનો ગુણોત્તર?
+    options:
+    - '3:4'
+    - '3:2'
+    - '2:3'
+    - '4:3'
+    answer: B
+    reason: '72 : 48 = 3 : 2'
+  - question: A, B, C ની મૂડી 2:3:5 માં છે. નફો 20000 હોય તો C નો ભાગ?
+    options:
+    - '8000'
+    - '6000'
+    - '10000'
+    - '12000'
+    answer: C
+    reason: 10 ભાગ → 1 ભાગ 2000 → C = 5 × 2000 = 10000
+  - question: A એ 9000 થી ધંધો શરૂ કર્યો. 4 મહિના પછી B 12000 સાથે જોડાયો. વર્ષના અંતે નફાનો ગુણોત્તર?
+    options:
+    - '3:4'
+    - '4:3'
+    - '8:9'
+    - '9:8'
+    answer: D
+    reason: '9 × 12 : 12 × 8 = 108 : 96 = 9 : 8'
+  - question: A ની મૂડી B કરતાં બમણી, પણ B નો સમય A કરતાં ત્રણ ગણો. નફાનો ગુણોત્તર A:B?
+    options:
+    - '2:3'
+    - '3:2'
+    - '1:1'
+    - '6:1'
+    answer: A
+    reason: '2 × 1 : 1 × 3 = 2 : 3'
+- file: content/maths/10-average.md
+  mcqs:
+  - question: 12, 15, 18, 21, 24 ની સરેરાશ = ?
+    options:
+    - '18'
+    - '17'
+    - '19'
+    - '20'
+    answer: A
+    reason: 'ક્રમિક: (12 + 24) ÷ 2 = 18'
+  - question: પ્રથમ 50 પ્રાકૃતિક સંખ્યાની સરેરાશ = ?
+    options:
+    - '25'
+    - '25.5'
+    - '26'
+    - '50'
+    answer: B
+    reason: (50 + 1) ÷ 2 = 25.5
+  - question: 30 વિદ્યાર્થીઓની સરેરાશ ઉંમર 15 વર્ષ. શિક્ષક ઉમેરતાં સરેરાશ 16 થાય. શિક્ષકની ઉંમર?
+    options:
+    - '31'
+    - '45'
+    - '46'
+    - '47'
+    answer: C
+    reason: 16 + 1 × 30 = 46
+  - question: 6 સંખ્યાની સરેરાશ 40, પહેલી 3 ની 35. છેલ્લી 3 ની સરેરાશ?
+    options:
+    - '40'
+    - '42'
+    - '50'
+    - '45'
+    answer: D
+    reason: 240 − 105 = 135; 135 ÷ 3 = 45
+  - question: 10 ઇનિંગમાં બેટ્સમેનની સરેરાશ 30 છે. 11મી ઇનિંગમાં કેટલા રન કરે તો સરેરાશ 32 થાય?
+    options:
+    - '52'
+    - '50'
+    - '42'
+    - '62'
+    answer: A
+    reason: 32 × 11 − 300 = 352 − 300 = 52
+- file: content/maths/11-ages.md
+  mcqs:
+  - question: 'બે ભાઈની ઉંમરનો ગુણોત્તર 4 : 5 અને સરવાળો 54 છે. મોટા ભાઈની ઉંમર?'
+    options:
+    - '24'
+    - '30'
+    - '27'
+    - '36'
+    answer: B
+    reason: 9 ભાગ = 54 → 1 ભાગ 6 → 5 × 6 = 30
+  - question: A એ B કરતાં 6 વર્ષ મોટો છે. 10 વર્ષ પછી તફાવત કેટલો?
+    options:
+    - '6'
+    - '16'
+    - '4'
+    - '10'
+    answer: A
+    reason: ઉંમરનો તફાવત બદલાતો નથી
+  - question: પિતાની ઉંમર પુત્ર કરતાં 4 ગણી છે. 20 વર્ષ પછી 2 ગણી થશે. પુત્રની હાલની ઉંમર?
+    options:
+    - '12'
+    - '15'
+    - '10'
+    - '20'
+    answer: C
+    reason: 4x + 20 = 2(x + 20) → x = 10
+  - question: 'A : B ની હાલની ઉંમર 3 : 4. 5 વર્ષ પહેલાં 2 : 3 હતી. B ની હાલની ઉંમર?'
+    options:
+    - '15'
+    - '25'
+    - '30'
+    - '20'
+    answer: D
+    reason: 'x = 5 → A = 15, B = 20; 10 : 15 = 2 : 3 ✔'
+  - question: 3-3 વર્ષના અંતરે જન્મેલાં 3 બાળકોની ઉંમરનો સરવાળો 36. સૌથી નાના બાળકની ઉંમર?
+    options:
+    - '9'
+    - '12'
+    - '6'
+    - '10'
+    answer: A
+    reason: વચ્ચેનું = 36 ÷ 3 = 12 → નાનું 9
+- file: content/maths/12-mixture-alligation.md
+  mcqs:
+  - question: 60 રૂ. અને 80 રૂ./કિલો ની ચા કયા ગુણોત્તરમાં ભેળવવી કે મિશ્રણ 65 રૂ./કિલો થાય?
+    options:
+    - '3:1'
+    - '1:3'
+    - '2:1'
+    - '3:2'
+    answer: A
+    reason: '(80 − 65) : (65 − 60) = 15 : 5 = 3 : 1'
+  - question: '15 રૂ. અને 20 રૂ./કિલો ના ઘઉં 3 : 2 માં ભેળવ્યા. મિશ્રણની કિંમત/કિલો?'
+    options:
+    - '18'
+    - '17'
+    - '17.5'
+    - '16'
+    answer: B
+    reason: (45 + 40) ÷ 5 = 17
+  - question: '60 લિટર મિશ્રણમાં દૂધ : પાણી = 2 : 1. ગુણોત્તર 1 : 1 કરવા કેટલું પાણી ઉમેરવું?'
+    options:
+    - '10'
+    - '15'
+    - '20'
+    - '40'
+    answer: C
+    reason: દૂધ 40, પાણી 20 → પાણી 40 કરવા 20 ઉમેરો
+  - question: 50 લિટર દૂધમાંથી 5 લિટર કાઢી પાણી ભર્યું, એવું 2 વાર. દૂધ કેટલું બાકી?
+    options:
+    - '40'
+    - '45'
+    - '41'
+    - '40.5'
+    answer: D
+    reason: 50 × 0.9 × 0.9 = 40.5
+  - question: '18 ગ્રામ મિશ્રધાતુમાં સોનું : તાંબું = 7 : 2. સોનું કેટલું?'
+    options:
+    - '14'
+    - '12'
+    - '16'
+    - '7'
+    answer: A
+    reason: 9 ભાગ = 18 → 1 ભાગ 2 → 7 × 2 = 14
+- file: content/maths/13-time-work.md
+  mcqs:
+  - question: A 12 દિવસમાં અને B 24 દિવસમાં કામ કરે. બંને સાથે કેટલા દિવસમાં?
+    options:
+    - '8'
+    - '9'
+    - '6'
+    - '18'
+    answer: A
+    reason: લ.સા.અ. 24 → 2 + 1 = 3 → 24 ÷ 3 = 8
+  - question: A 20, B 30, C 60 દિવસમાં કામ કરે. ત્રણે સાથે?
+    options:
+    - '12'
+    - '10'
+    - '15'
+    - '8'
+    answer: B
+    reason: લ.સા.અ. 60 → 3 + 2 + 1 = 6 → 10 દિવસ
+  - question: A ની કાર્યક્ષમતા B કરતાં બમણી છે. B એકલો 30 દિવસ લે. બંને સાથે?
+    options:
+    - '15'
+    - '20'
+    - '10'
+    - '12'
+    answer: C
+    reason: A 15 દિવસ; લ.સા.અ. 30 → 2 + 1 = 3 → 10
+  - question: 10 માણસો એક કામ 12 દિવસમાં કરે. 15 માણસો કેટલા દિવસમાં કરશે?
+    options:
+    - '6'
+    - '18'
+    - '10'
+    - '8'
+    answer: D
+    reason: 10 × 12 = 120; 120 ÷ 15 = 8
+  - question: A એક કામ 15 દિવસમાં કરે. A એ 5 દિવસ કામ કર્યું, બાકીનું B એ 20 દિવસમાં કર્યું. B એકલો?
+    options:
+    - '30'
+    - '25'
+    - '40'
+    - '20'
+    answer: A
+    reason: A નું 1/3 થયું; બાકી 2/3 = 20 દિવસ → આખું 30
+- file: content/maths/14-pipes-cisterns.md
+  mcqs:
+  - question: નળ A 20 મિનિટમાં અને B 30 મિનિટમાં ટાંકી ભરે. સાથે?
+    options:
+    - '12'
+    - '15'
+    - '10'
+    - '25'
+    answer: A
+    reason: લ.સા.અ. 60 → 3 + 2 = 5 → 12 મિનિટ
+  - question: નળ 4 કલાકમાં ટાંકી ભરે, લીકેજ 12 કલાકમાં ખાલી કરે. ટાંકી કેટલા કલાકમાં ભરાશે?
+    options:
+    - '8'
+    - '6'
+    - '5'
+    - '16'
+    answer: B
+    reason: લ.સા.અ. 12 → 3 − 1 = 2 → 6 કલાક
+  - question: ત્રણ નળ ટાંકી 10, 15 અને 30 કલાકમાં ભરે. ત્રણે સાથે?
+    options:
+    - '6'
+    - '4'
+    - '5'
+    - '10'
+    answer: C
+    reason: લ.સા.અ. 30 → 3 + 2 + 1 = 6 → 5 કલાક
+  - question: નળ 12 કલાકમાં ટાંકી ભરે, પણ લીકેજને કારણે 15 કલાક લાગે. લીકેજ એકલું ભરેલી ટાંકી કેટલા કલાકમાં ખાલી કરે?
+    options:
+    - '30'
+    - '45'
+    - '50'
+    - '60'
+    answer: D
+    reason: લ.સા.અ. 60 → નળ 5, સાથે 4 → લીકેજ 1 → 60 કલાક
+  - question: અડધી ભરેલી ટાંકી છે. નળ આખી ટાંકી 8 કલાકમાં ભરે. બાકી ભરાતાં?
+    options:
+    - '4'
+    - '8'
+    - '2'
+    - '6'
+    answer: A
+    reason: અડધું કામ → 8 ÷ 2 = 4 કલાક
+- file: content/maths/15-speed-time-distance.md
+  mcqs:
+  - question: 54 km/h = કેટલા m/s?
+    options:
+    - '15'
+    - '18'
+    - '12'
+    - '20'
+    answer: A
+    reason: 54 × 5/18 = 15
+  - question: 20 m/s = કેટલા km/h?
+    options:
+    - '60'
+    - '72'
+    - '54'
+    - '90'
+    answer: B
+    reason: 20 × 18/5 = 72
+  - question: 60 km/h ની ઝડપે 150 km કાપતાં કેટલો સમય લાગે?
+    options:
+    - 2 કલાક
+    - 3 કલાક
+    - 2.5 કલાક
+    - 2.25 કલાક
+    answer: C
+    reason: 150 ÷ 60 = 2.5
+  - question: જતાં 30 km/h અને આવતાં 20 km/h. સરેરાશ ઝડપ?
+    options:
+    - '25'
+    - '26'
+    - '22'
+    - '24'
+    answer: D
+    reason: 2 × 30 × 20 ÷ 50 = 24
+  - question: 'બે વ્યક્તિની ઝડપનો ગુણોત્તર 3 : 4 છે. બીજી વ્યક્તિ અંતર 30 મિનિટમાં કાપે. પહેલી?'
+    options:
+    - 40 મિનિટ
+    - 22.5 મિનિટ
+    - 35 મિનિટ
+    - 45 મિનિટ
+    answer: A
+    reason: 'સમયનો ગુણોત્તર 4 : 3 → 30 × 4/3 = 40'
+- file: content/maths/16-trains.md
+  mcqs:
+  - question: 120 m લાંબી ટ્રેન 36 km/h ની ઝડપે થાંભલો કેટલી સેકન્ડમાં પસાર કરે?
+    options:
+    - '12'
+    - '10'
+    - '15'
+    - '8'
+    answer: A
+    reason: 36 km/h = 10 m/s; 120 ÷ 10 = 12
+  - question: 250 m લાંબી ટ્રેન 90 km/h ની ઝડપે 250 m લાંબો પુલ કેટલી સેકન્ડમાં પસાર કરે?
+    options:
+    - '10'
+    - '20'
+    - '25'
+    - '30'
+    answer: B
+    reason: 25 m/s; 500 ÷ 25 = 20
+  - question: 72 km/h ની ઝડપે દોડતી ટ્રેન થાંભલો 15 સેકન્ડમાં પસાર કરે. ટ્રેનની લંબાઈ?
+    options:
+    - 250 m
+    - 200 m
+    - 300 m
+    - 350 m
+    answer: C
+    reason: 20 m/s × 15 = 300 m
+  - question: 100 m અને 150 m ની બે ટ્રેન સામસામી દિશામાં 40 અને 50 km/h ની ઝડપે દોડે છે. એકબીજાને કેટલી સેકન્ડમાં પસાર કરે?
+    options:
+    - '25'
+    - '15'
+    - '20'
+    - '10'
+    answer: D
+    reason: 90 km/h = 25 m/s; 250 ÷ 25 = 10
+  - question: 150 m ની બે ટ્રેન એક જ દિશામાં 60 અને 42 km/h ની ઝડપે દોડે છે. ઝડપી ટ્રેન ધીમીને કેટલી સેકન્ડમાં પસાર કરે?
+    options:
+    - '60'
+    - '30'
+    - '50'
+    - '20'
+    answer: A
+    reason: 18 km/h = 5 m/s; 300 ÷ 5 = 60
+- file: content/maths/17-boats-streams.md
+  mcqs:
+  - question: હોડી 12 km/h, પ્રવાહ 3 km/h. પ્રવાહની દિશામાં ઝડપ?
+    options:
+    - '15'
+    - '9'
+    - '12'
+    - '18'
+    answer: A
+    reason: 12 + 3 = 15
+  - question: Downstream 20 km/h, upstream 14 km/h. પ્રવાહની ઝડપ?
+    options:
+    - '6'
+    - '3'
+    - '17'
+    - '4'
+    answer: B
+    reason: (20 − 14) ÷ 2 = 3
+  - question: Downstream 16 km/h, upstream 10 km/h. શાંત પાણીમાં હોડીની ઝડપ?
+    options:
+    - '3'
+    - '26'
+    - '13'
+    - '16'
+    answer: C
+    reason: (16 + 10) ÷ 2 = 13
+  - question: શાંત પાણીમાં હોડી 9 km/h, પ્રવાહ 3 km/h. 24 km પ્રવાહની વિરુદ્ધ જતાં કેટલા કલાક?
+    options:
+    - '2'
+    - '3'
+    - '8'
+    - '4'
+    answer: D
+    reason: u = 6; 24 ÷ 6 = 4
+  - question: હોડી 2 કલાકમાં 30 km downstream અને 2 કલાકમાં 18 km upstream જાય. શાંત પાણીમાં ઝડપ?
+    options:
+    - '12'
+    - '3'
+    - '15'
+    - '9'
+    answer: A
+    reason: d = 15, u = 9 → (15 + 9) ÷ 2 = 12
+- file: content/maths/18-mensuration-2d.md
+  mcqs:
+  - question: 12 m × 8 m ના લંબચોરસનું ક્ષેત્રફળ = ?
+    options:
+    - 96 m²
+    - 40 m²
+    - 80 m²
+    - 100 m²
+    answer: A
+    reason: 12 × 8 = 96
+  - question: ત્રિજ્યા 14 cm ના વર્તુળનું ક્ષેત્રફળ = ?
+    options:
+    - 308 cm²
+    - 616 cm²
+    - 88 cm²
+    - 154 cm²
+    answer: B
+    reason: 22/7 × 196 = 22 × 28 = 616
+  - question: ચોરસનો વિકર્ણ 10√2 cm છે. ક્ષેત્રફળ = ?
+    options:
+    - '200'
+    - '50'
+    - '100'
+    - '141'
+    answer: C
+    reason: બાજુ = 10 → 10² = 100 (અથવા 200 ÷ 2)
+  - question: પાયો 10 cm અને ઊંચાઈ 8 cm ના ત્રિકોણનું ક્ષેત્રફળ = ?
+    options:
+    - '80'
+    - '18'
+    - '20'
+    - '40'
+    answer: D
+    reason: ½ × 10 × 8 = 40
+  - question: વર્તુળની ત્રિજ્યા 20% વધે તો ક્ષેત્રફળ કેટલું વધે?
+    options:
+    - 44%
+    - 40%
+    - 20%
+    - 24%
+    answer: A
+    reason: 2 × 20 + 400/100 = 44%
+- file: content/maths/19-mensuration-3d.md
+  mcqs:
+  - question: 5 cm બાજુવાળા સમઘનનું ઘનફળ = ?
+    options:
+    - 125 cm³
+    - 150 cm³
+    - 25 cm³
+    - 75 cm³
+    answer: A
+    reason: 5³ = 125
+  - question: 10 × 8 × 5 cm ના લંબઘનનું ઘનફળ = ?
+    options:
+    - '340'
+    - '400'
+    - '230'
+    - '800'
+    answer: B
+    reason: 10 × 8 × 5 = 400
+  - question: શંકુની ત્રિજ્યા 6 cm અને ઊંચાઈ 8 cm. ત્રાંસી ઊંચાઈ = ?
+    options:
+    - '14'
+    - '12'
+    - '10'
+    - '8'
+    answer: C
+    reason: √(36 + 64) = 10
+  - question: ત્રિજ્યા 3 cm ના ગોળાનું ઘનફળ = ?
+    options:
+    - 27π
+    - 12π
+    - 108π
+    - 36π
+    answer: D
+    reason: 4/3 × π × 27 = 36π
+  - question: સમઘનની બાજુ બમણી કરીએ તો ઘનફળ કેટલા ગણું થાય?
+    options:
+    - '8'
+    - '2'
+    - '4'
+    - '6'
+    answer: A
+    reason: 2³ = 8
+- file: content/maths/20-data-interpretation.md
+  mcqs:
+  - question: પાઇ ચાર્ટમાં 72° નો ભાગ કેટલા ટકા દર્શાવે?
+    options:
+    - 20%
+    - 25%
+    - 72%
+    - 18%
+    answer: A
+    reason: 72 ÷ 3.6 = 20%
+  - question: કુલ બજેટ 60000 રૂ. છે, તેમાં શિક્ષણનો ભાગ 15% છે. શિક્ષણ પાછળ ખર્ચ?
+    options:
+    - '6000'
+    - '9000'
+    - '15000'
+    - '12000'
+    answer: B
+    reason: 60000 × 15 ÷ 100 = 9000
+  - question: વેચાણ 2021 માં 250 અને 2022 માં 300 એકમ. વધારો %?
+    options:
+    - 50%
+    - 25%
+    - 20%
+    - 16⅔%
+    answer: C
+    reason: 50 ÷ 250 = 1/5 = 20%
+  - question: બાર ચાર્ટમાં 5 વર્ષનું ઉત્પાદન 40, 50, 60, 70, 80 (હજાર ટન). સરેરાશ ઉત્પાદન?
+    options:
+    - '50'
+    - '55'
+    - '65'
+    - '60'
+    answer: D
+    reason: 'ક્રમિક: (40 + 80) ÷ 2 = 60'
+  - question: 'કોષ્ટક: ગણિત 80, વિજ્ઞાન 70, અંગ્રેજી 60 (દરેક 100 માંથી). કુલ ટકા?'
+    options:
+    - 70%
+    - 75%
+    - 65%
+    - 210%
+    answer: A
+    reason: 210 ÷ 300 × 100 = 70%
+- file: content/maths/21-algebra.md
+  mcqs:
+  - question: 2x + 7 = 19 → x = ?
+    options:
+    - '6'
+    - '13'
+    - '5'
+    - '7'
+    answer: A
+    reason: 2x = 12 → x = 6
+  - question: x + 1/x = 4 હોય તો x² + 1/x² = ?
+    options:
+    - '16'
+    - '14'
+    - '18'
+    - '12'
+    answer: B
+    reason: 4² − 2 = 14
+  - question: a + b = 7 અને ab = 12 હોય તો a² + b² = ?
+    options:
+    - '37'
+    - '49'
+    - '25'
+    - '24'
+    answer: C
+    reason: 49 − 24 = 25
+  - question: x + 1/x = 2 હોય તો x³ + 1/x³ = ?
+    options:
+    - '8'
+    - '6'
+    - '4'
+    - '2'
+    answer: D
+    reason: k³ − 3k = 8 − 6 = 2 (x = 1)
+  - question: a − b = 3 અને a² − b² = 33 હોય તો a + b = ?
+    options:
+    - '11'
+    - '30'
+    - '36'
+    - '10'
+    answer: A
+    reason: 33 ÷ 3 = 11
+- file: content/maths/22-arithmetic-progression.md
+  mcqs:
+  - question: 3, 7, 11, … નું 15 મું પદ?
+    options:
+    - '59'
+    - '63'
+    - '55'
+    - '60'
+    answer: A
+    reason: 3 + 14 × 4 = 59
+  - question: 7, 10, 13, …, 97 માં કેટલાં પદ?
+    options:
+    - '30'
+    - '31'
+    - '32'
+    - '29'
+    answer: B
+    reason: (97 − 7) ÷ 3 + 1 = 31
+  - question: 2 + 4 + 6 + … + 40 = ?
+    options:
+    - '400'
+    - '440'
+    - '420'
+    - '210'
+    answer: C
+    reason: 20 પદ × (2 + 40) ÷ 2 = 420
+  - question: પહેલું પદ 10, તફાવત −2. 6 ઠ્ઠું પદ?
+    options:
+    - '2'
+    - −2
+    - '1'
+    - '0'
+    answer: D
+    reason: 10 + 5 × (−2) = 0
+  - question: 5, 10, 15, … ના પહેલાં 20 પદનો સરવાળો?
+    options:
+    - '1050'
+    - '1000'
+    - '1100'
+    - '2100'
+    answer: A
+    reason: છેલ્લું 100 → 20 ÷ 2 × 105
+- file: content/reasoning/01-number-series.md
+  mcqs:
+  - question: 3, 8, 15, 24, 35, ?
+    options:
+    - '46'
+    - '48'
+    - '49'
+    - '50'
+    answer: B
+    reason: 'n² − 1 (n = 2…): 7² − 1 = 48'
+  - question: 1, 4, 13, 40, ?
+    options:
+    - '121'
+    - '120'
+    - '160'
+    - '81'
+    answer: A
+    reason: × 3 + 1 → 40 × 3 + 1 = 121
+  - question: 6, 12, 21, 33, 48, ?
+    options:
+    - '63'
+    - '64'
+    - '66'
+    - '69'
+    answer: C
+    reason: ફરક 6, 9, 12, 15 → 18; 48 + 18 = 66
+  - question: 'ખોટું પદ શોધો: 4, 8, 16, 32, 62, 128'
+    options:
+    - '8'
+    - '16'
+    - '32'
+    - '62'
+    answer: D
+    reason: '× 2 શ્રેણી: 32 × 2 = 64, 62 નહીં'
+  - question: 2, 9, 28, 65, ?
+    options:
+    - '126'
+    - '125'
+    - '127'
+    - '124'
+    answer: A
+    reason: n³ + 1 → 5³ + 1 = 126
+- file: content/reasoning/02-letter-series.md
+  mcqs:
+  - question: B, D, G, K, P, ?
+    options:
+    - U
+    - V
+    - W
+    - T
+    answer: B
+    reason: ફરક 2, 3, 4, 5 → 6; P(16) + 6 = 22 = V
+  - question: Z, W, T, Q, ?
+    options:
+    - N
+    - M
+    - O
+    - P
+    answer: A
+    reason: − 3 → Q(17) − 3 = 14 = N
+  - question: AZ, BY, CX, ?
+    options:
+    - DV
+    - EW
+    - DW
+    - CW
+    answer: C
+    reason: પહેલો અક્ષર + 1, બીજો − 1 (સામસામી જોડ)
+  - question: ACE, BDF, CEG, ?
+    options:
+    - DEF
+    - DFG
+    - EFH
+    - DFH
+    answer: D
+    reason: 'દરેક સ્થાન + 1: C→D, E→F, G→H'
+  - question: a b c _ a b c d _ b c d — ખાલી જગ્યામાં ક્રમશઃ?
+    options:
+    - da
+    - ad
+    - dc
+    - ab
+    answer: A
+    reason: 'જૂથ abcd પુનરાવર્તિત: abc(d) abcd (a)bcd'
+- file: content/reasoning/03-analogy.md
+  mcqs:
+  - question: 'કલમ : લખવું :: છરી : ?'
+    options:
+    - કાપવું
+    - ધાર
+    - રસોડું
+    - લોખંડ
+    answer: A
+    reason: 'વસ્તુ : તેનો ઉપયોગ'
+  - question: '3 : 27 :: 5 : ?'
+    options:
+    - '25'
+    - '125'
+    - '15'
+    - '75'
+    answer: B
+    reason: 'ઘન: 3³ = 27, 5³ = 125'
+  - question: 'ડૉક્ટર : હોસ્પિટલ :: શિક્ષક : ?'
+    options:
+    - પુસ્તક
+    - વિદ્યાર્થી
+    - શાળા
+    - ચોક
+    answer: C
+    reason: 'વ્યક્તિ : કામનું સ્થળ'
+  - question: 'BCD : EFG :: KLM : ?'
+    options:
+    - LMN
+    - OPQ
+    - MNO
+    - NOP
+    answer: D
+    reason: 'દરેક અક્ષર + 3: K→N, L→O, M→P'
+  - question: '8 : 64 :: 11 : ?'
+    options:
+    - '121'
+    - '132'
+    - '111'
+    - '144'
+    answer: A
+    reason: 'વર્ગ: 11² = 121'
+- file: content/reasoning/04-odd-one-out.md
+  mcqs:
+  - question: 'જુદું પડતું શોધો: 27, 64, 125, 150'
+    options:
+    - '27'
+    - '64'
+    - '125'
+    - '150'
+    answer: D
+    reason: 3³, 4³, 5³ ઘન; 150 નહીં
+  - question: 'જુદું પડતું શોધો: 13, 17, 21, 23'
+    options:
+    - '13'
+    - '17'
+    - '21'
+    - '23'
+    answer: C
+    reason: 21 = 3 × 7, બાકી અવિભાજ્ય
+  - question: 'જુદું પડતું શોધો: સફરજન, કેરી, બટાકા, કેળું'
+    options:
+    - બટાકા
+    - કેરી
+    - સફરજન
+    - કેળું
+    answer: A
+    reason: બટાકા શાકભાજી, બાકી ફળ
+  - question: 'જુદું પડતું શોધો: AC, MP, EG, IK'
+    options:
+    - AC
+    - MP
+    - EG
+    - IK
+    answer: B
+    reason: બાકીમાં વચ્ચે 1 અક્ષર છોડ્યો (+2); MP માં +3
+  - question: 'જુદું પડતું શોધો: 168, 121, 144, 196'
+    options:
+    - '168'
+    - '121'
+    - '144'
+    - '196'
+    answer: A
+    reason: 11², 12², 14² વર્ગ; 168 નહીં
+- file: content/reasoning/05-coding-decoding.md
+  mcqs:
+  - question: BOOK = CPPL હોય તો PEN = ?
+    options:
+    - QFO
+    - QEO
+    - OFM
+    - QFN
+    answer: A
+    reason: દરેક અક્ષર + 1
+  - question: MANGO = OGNAM હોય તો APPLE = ?
+    options:
+    - EPLPA
+    - ELPPA
+    - ELPAP
+    - APPLE
+    answer: B
+    reason: શબ્દ ઊંધો લખ્યો છે
+  - question: A = 1, B = 2 … હોય અને CAB = 6, તો BED = ?
+    options:
+    - '9'
+    - '10'
+    - '11'
+    - '12'
+    answer: C
+    reason: 2 + 5 + 4 = 11
+  - question: '''red ball'' = ''pi ka'', ''big red car'' = ''ka mo ti''. ''red'' નો સંકેત?'
+    options:
+    - pi
+    - mo
+    - ti
+    - ka
+    answer: D
+    reason: બંનેમાં સામાન્ય શબ્દ red, સામાન્ય સંકેત ka
+  - question: દરેક અક્ષરને 2 અક્ષર પાછળના અક્ષરથી બદલો. FISH = ?
+    options:
+    - DGQF
+    - HKUJ
+    - DGRF
+    - EHRG
+    answer: A
+    reason: F→D, I→G, S→Q, H→F
+- file: content/reasoning/06-blood-relations.md
+  mcqs:
+  - question: 'રમેશ કહે છે: ''તે મારા પિતાના એકમાત્ર પુત્રનો પુત્ર છે.'' તે રમેશનો કોણ?'
+    options:
+    - ભાઈ
+    - પુત્ર
+    - ભત્રીજો
+    - પોતે
+    answer: B
+    reason: પિતાનો એકમાત્ર પુત્ર = રમેશ; તેનો પુત્ર = રમેશનો પુત્ર
+  - question: P એ Q ના પિતા છે. Q એ R ની બહેન છે. R એ P નો કોણ?
+    options:
+    - પુત્ર કે પુત્રી
+    - ભાઈ
+    - પિતા
+    - ભત્રીજો
+    answer: A
+    reason: Q અને R ભાઈ-બહેન; P બંનેના પિતા. R નું લિંગ આપ્યું નથી
+  - question: મારી માતાના પિતાનો એકમાત્ર પુત્ર મારો કોણ?
+    options:
+    - કાકા
+    - દાદા
+    - મામા
+    - ભાઈ
+    answer: C
+    reason: માતાના પિતાનો પુત્ર = માતાનો ભાઈ = મામા
+  - question: A ની બહેન B છે. B નો પતિ C છે. C એ A નો કોણ?
+    options:
+    - ભાઈ
+    - કાકા
+    - સાળો
+    - બનેવી
+    answer: D
+    reason: બહેનનો પતિ = બનેવી
+  - question: 'ફોટો બતાવી સીમા કહે છે: ''આ મારા દાદાના એકમાત્ર પુત્રની પુત્રી છે.'' સીમાને કોઈ બહેન નથી. ફોટામાં કોણ?'
+    options:
+    - સીમા પોતે
+    - સીમાની બહેન
+    - સીમાની ફોઈ
+    - સીમાની માતા
+    answer: A
+    reason: દાદાનો એકમાત્ર પુત્ર = સીમાના પિતા; તેમની પુત્રી અને બહેન નથી → સીમા પોતે
+- file: content/reasoning/07-direction-sense.md
+  mcqs:
+  - question: એક વ્યક્તિ પૂર્વમાં 6 km, પછી ઉત્તરમાં 8 km ચાલ્યો. શરૂઆતથી સીધું અંતર?
+    options:
+    - 14 km
+    - 10 km
+    - 12 km
+    - 2 km
+    answer: B
+    reason: 6-8-10 ત્રિકોણ
+  - question: પશ્ચિમ તરફ મુખ રાખી ઊભા છો. ડાબે વળો. હવે મુખ કઈ દિશામાં?
+    options:
+    - દક્ષિણ
+    - ઉત્તર
+    - પૂર્વ
+    - પશ્ચિમ
+    answer: A
+    reason: પશ્ચિમથી ઊંધી ઘડિયાળ દિશામાં 90° = દક્ષિણ
+  - question: સવારે સૂર્યોદય સમયે તમારો પડછાયો તમારી જમણી બાજુ પડે છે. તમારું મુખ કઈ દિશામાં?
+    options:
+    - પૂર્વ
+    - પશ્ચિમ
+    - દક્ષિણ
+    - ઉત્તર
+    answer: C
+    reason: પડછાયો પશ્ચિમમાં = જમણી બાજુ → મુખ દક્ષિણ
+  - question: A ઉત્તરમાં 5 km, પછી જમણે 3 km, પછી જમણે 5 km ગયો. શરૂઆતથી કેટલો દૂર અને કઈ દિશામાં?
+    options:
+    - 5 km ઉત્તર
+    - 3 km પશ્ચિમ
+    - 8 km પૂર્વ
+    - 3 km પૂર્વ
+    answer: D
+    reason: ઉત્તર 5, પૂર્વ 3, દક્ષિણ 5 → 3 km પૂર્વમાં
+  - question: ઉત્તર-પૂર્વ (NE) ની બરાબર વિરુદ્ધ દિશા કઈ?
+    options:
+    - દક્ષિણ-પશ્ચિમ
+    - દક્ષિણ-પૂર્વ
+    - ઉત્તર-પશ્ચિમ
+    - પશ્ચિમ
+    answer: A
+    reason: NE ની સામે SW
+- file: content/reasoning/08-ranking-order.md
+  mcqs:
+  - question: હારમાં સોહન ડાબેથી 10મો અને જમણેથી 15મો છે. હારમાં કુલ કેટલા?
+    options:
+    - '25'
+    - '24'
+    - '26'
+    - '23'
+    answer: B
+    reason: 10 + 15 − 1 = 24
+  - question: 35 વિદ્યાર્થીમાં રીનાનો ક્રમ ઉપરથી 11મો છે. નીચેથી ક્રમ?
+    options:
+    - '25'
+    - '24'
+    - '26'
+    - '23'
+    answer: A
+    reason: 35 − 11 + 1 = 25
+  - question: A ની ઊંચાઈ B કરતાં વધુ, C ની A કરતાં વધુ, D ની B કરતાં ઓછી. સૌથી નીચું કોણ?
+    options:
+    - A
+    - B
+    - D
+    - C
+    answer: C
+    reason: C > A > B > D
+  - question: હારમાં P ડાબેથી 7મો અને Q ડાબેથી 18મો છે. બંનેની વચ્ચે કેટલા?
+    options:
+    - '11'
+    - '12'
+    - '9'
+    - '10'
+    answer: D
+    reason: 18 − 7 − 1 = 10
+  - question: 50 વ્યક્તિની હારમાં X ડાબેથી 20મો. જમણેથી?
+    options:
+    - '31'
+    - '30'
+    - '29'
+    - '32'
+    answer: A
+    reason: 50 − 20 + 1 = 31
+- file: content/reasoning/09-seating-arrangement.md
+  mcqs:
+  - question: A, B, C, D, E ઉત્તર તરફ મુખ રાખી હારમાં બેઠા છે. C વચ્ચે છે, A ડાબા છેડે, B એ C ની ડાબી બાજુ તરત છે. E જમણા છેડે નથી. E ક્યાં?
+    options:
+    - બીજા સ્થાને
+    - ચોથા સ્થાને
+    - પાંચમા સ્થાને
+    - પહેલા સ્થાને
+    answer: B
+    reason: A B C _ _ ; E છેડે નથી → E ચોથા, D પાંચમા
+  - question: 5 જણ દક્ષિણ તરફ મુખ રાખી હારમાં બેઠા છે. ઉપરથી જોતાં (આપણી ડાબેથી) ક્રમ A B C D E છે. B ની જમણી બાજુ તરત કોણ?
+    options:
+    - C
+    - A
+    - D
+    - E
+    answer: B
+    reason: 'દક્ષિણ મુખ: તેમની જમણી = આપણી ડાબી → B ની ડાબી (આપણી) બાજુ A'
+  - question: 6 વ્યક્તિ વર્તુળમાં કેન્દ્ર તરફ મુખ રાખી બેઠા છે. કોઈની બરાબર સામે બેઠેલા વ્યક્તિ સુધી કેટલા સ્થાન દૂર?
+    options:
+    - '2'
+    - '4'
+    - '3'
+    - '6'
+    answer: C
+    reason: 6 ÷ 2 = 3 સ્થાન
+  - question: P, Q, R, S વર્તુળમાં કેન્દ્ર તરફ મુખ રાખી બેઠા છે. R ની ડાબી બાજુ S છે, Q ની ડાબી બાજુ R છે. P ની સામે કોણ?
+    options:
+    - Q
+    - S
+    - P
+    - R
+    answer: D
+    reason: 'ડાબી = ઘડિયાળ દિશા: Q → R → S → P; 4 માં સામે = 2 સ્થાન દૂર → P ની સામે R'
+  - question: હારમાં 7 જણ ઉત્તર તરફ મુખ રાખી બેઠા છે. M ડાબેથી 3જો છે. M ની જમણી બાજુ 2 સ્થાન દૂર કોણ? (ડાબેથી ક્રમ)
+    options:
+    - 5મો
+    - 1લો
+    - 4થો
+    - 6ઠ્ઠો
+    answer: A
+    reason: 'ઉત્તર મુખ: જમણી = આપણી જમણી → 3 + 2 = 5'
+- file: content/reasoning/10-puzzles.md
+  mcqs:
+  - question: A, B, C પાસે લાલ, વાદળી, લીલો રંગ છે (એક-એક). A પાસે લાલ કે વાદળી નથી. B પાસે લાલ નથી. C પાસે કયો રંગ?
+    options:
+    - લાલ
+    - વાદળી
+    - લીલો
+    - કહી શકાય નહીં
+    answer: A
+    reason: A = લીલો; B = વાદળી; C = લાલ
+  - question: '5 પેટી એકની ઉપર એક: T સૌથી ઉપર, R સૌથી નીચે, S એ R ની તરત ઉપર, P એ Q ની ઉપર. વચ્ચેની (3જી) પેટી?'
+    options:
+    - P
+    - Q
+    - S
+    - T
+    answer: B
+    reason: T, P, Q, S, R
+  - question: A એ B કરતાં મોટો, C એ B કરતાં નાનો, D એ A કરતાં મોટો. સૌથી નાનો કોણ?
+    options:
+    - A
+    - B
+    - C
+    - D
+    answer: C
+    reason: D > A > B > C
+  - question: રાહુલ, મીના, કિરણ, સોનલ અમદાવાદ, સુરત, વડોદરા, રાજકોટમાં (એક-એક) રહે છે. રાહુલ સુરત કે રાજકોટમાં નથી. મીના વડોદરામાં, કિરણ રાજકોટમાં. સોનલ ક્યાં?
+    options:
+    - અમદાવાદ
+    - વડોદરા
+    - રાજકોટ
+    - સુરત
+    answer: D
+    reason: રાહુલ = અમદાવાદ → બાકી સુરત = સોનલ
+  - question: સોમથી શુક્ર 5 વિષયના વર્ગ છે. ગણિત બુધવારે, અંગ્રેજી ગણિત પછીના દિવસે, વિજ્ઞાન ગણિત પહેલાં પણ સોમવારે નહીં. વિજ્ઞાન કયા દિવસે?
+    options:
+    - મંગળવાર
+    - સોમવાર
+    - ગુરુવાર
+    - શુક્રવાર
+    answer: A
+    reason: બુધ પહેલાં અને સોમ નહીં → મંગળવાર
+- file: content/reasoning/11-syllogism.md
+  mcqs:
+  - question: 'વિધાન: બધાં ગુલાબ ફૂલ છે. બધાં ફૂલ છોડ છે. નિષ્કર્ષ: I. બધાં ગુલાબ છોડ છે. II. કેટલાક છોડ ગુલાબ છે.'
+    options:
+    - માત્ર I
+    - માત્ર II
+    - I અને II બંને
+    - એકેય નહીં
+    answer: C
+    reason: ગુલાબ ⊂ ફૂલ ⊂ છોડ → બંને સાચા
+  - question: 'વિધાન: કેટલાક શિક્ષકો ગાયક છે. કોઈ ગાયક નૃત્યકાર નથી. નિષ્કર્ષ: I. કેટલાક શિક્ષકો નૃત્યકાર નથી. II. કોઈ શિક્ષક નૃત્યકાર નથી.'
+    options:
+    - માત્ર I
+    - માત્ર II
+    - I અને II બંને
+    - એકેય નહીં
+    answer: A
+    reason: ગાયક શિક્ષકો નૃત્યકાર નથી → I ✔; બાકીના શિક્ષક નૃત્યકાર હોઈ શકે → II ✗
+  - question: 'વિધાન: બધી પેન પેન્સિલ છે. કેટલીક પેન્સિલ રબર છે. નિષ્કર્ષ: I. કેટલીક પેન રબર છે. II. બધી પેન્સિલ પેન છે.'
+    options:
+    - માત્ર I
+    - માત્ર II
+    - I અને II બંને
+    - એકેય નહીં
+    answer: D
+    reason: રબર પેનની બહારની પેન્સિલમાં હોઈ શકે → I ✗; II ઊંધું → ✗
+  - question: 'વિધાન: કોઈ સફરજન કેળું નથી. બધાં કેળાં ફળ છે. નિષ્કર્ષ: I. કેટલાંક ફળ સફરજન નથી. II. કોઈ ફળ સફરજન નથી.'
+    options:
+    - માત્ર II
+    - માત્ર I
+    - I અને II બંને
+    - એકેય નહીં
+    answer: B
+    reason: કેળાં રૂપી ફળ સફરજન નથી → I ✔; બીજાં ફળ સફરજન હોઈ શકે → II ✗
+  - question: 'વિધાન: કેટલીક ખુરશી ટેબલ છે. બધાં ટેબલ પલંગ છે. નિષ્કર્ષ: I. કેટલીક ખુરશી પલંગ છે. II. કેટલાક પલંગ ખુરશી છે.'
+    options:
+    - I અને II બંને
+    - માત્ર I
+    - માત્ર II
+    - એકેય નહીં
+    answer: A
+    reason: ટેબલ રૂપી ખુરશી પલંગ પણ છે → I ✔, તેનું ઊંધું II ✔
+- file: content/reasoning/12-statement-conclusion.md
+  mcqs:
+  - question: 'વિધાન: ''સ્વચ્છતા જાળવો, રોગથી બચો.'' ધારણા: I. સ્વચ્છતાથી રોગ ઓછા થાય છે. II. બધા રોગ ફક્ત ગંદકીથી જ થાય છે.'
+    options:
+    - માત્ર I
+    - માત્ર II
+    - I અને II બંને
+    - એકેય નહીં
+    answer: A
+    reason: I વિના આ સલાહ ન અપાય; II માં 'બધા, ફક્ત' ભારે શબ્દ
+  - question: 'વિધાન: ''આ શહેરમાં ટ્રાફિક ખૂબ વધ્યો છે.'' નિષ્કર્ષ: I. શહેરના બધા લોકો પાસે વાહન છે. II. શહેરમાં ક્યારેય ટ્રાફિક ઓછો નહીં થાય.'
+    options:
+    - માત્ર I
+    - માત્ર II
+    - I અને II બંને
+    - એકેય નહીં
+    answer: D
+    reason: '''બધા'' અને ''ક્યારેય'' — બંને ભારે અને વિધાન બહારના'
+  - question: 'સૂચના: ''પરીક્ષામાં માત્ર કાળી બૉલપેન વાપરવી.'' ધારણા: I. ઉમેદવારો પાસે કાળી બૉલપેન મળી શકે છે. II. ઉમેદવારો ક્યારેય પેન્સિલ વાપરતા નથી.'
+    options:
+    - માત્ર II
+    - માત્ર I
+    - I અને II બંને
+    - એકેય નહીં
+    answer: B
+    reason: કાળી પેન મળી ન શકે તો સૂચના નકામી → I ✔; II ભારે શબ્દ
+  - question: નીચેનામાંથી કયા શબ્દવાળા નિષ્કર્ષ મોટેભાગે અનુસરતા નથી?
+    options:
+    - કદાચ
+    - કેટલાક
+    - હંમેશા / ફક્ત
+    - શક્ય છે
+    answer: C
+    reason: હંમેશા / ફક્ત જેવા ભારે શબ્દ વિધાનથી આગળ જાય છે
+  - question: 'વિધાન: ''A શાળાનું ધોરણ 10 નું પરિણામ 100% આવ્યું.'' નિષ્કર્ષ: I. A શાળાના ધોરણ 10 ના બધા વિદ્યાર્થી પાસ થયા. II. A શાળા રાજ્યની શ્રેષ્ઠ શાળા છે.'
+    options:
+    - I અને II બંને
+    - માત્ર II
+    - એકેય નહીં
+    - માત્ર I
+    answer: D
+    reason: 100% = બધા પાસ → I ✔; 'શ્રેષ્ઠ' માટે સરખામણી નથી → II ✗
+- file: content/reasoning/13-venn-diagram.md
+  mcqs:
+  - question: ફળ, કેરી, સફરજન — સંબંધ દર્શાવતી આકૃતિ?
+    options:
+    - ત્રણ વર્તુળ એક અંદર એક
+    - મોટા વર્તુળમાં બે અલગ નાનાં વર્તુળ
+    - ત્રણ અલગ વર્તુળ
+    - ત્રણે એકબીજાને છેદે
+    answer: B
+    reason: કેરી અને સફરજન બંને ફળ, પણ એકબીજાથી અલગ
+  - question: ભારત, ગુજરાત, સુરત — સંબંધ દર્શાવતી આકૃતિ?
+    options:
+    - ત્રણ વર્તુળ એક અંદર એક
+    - મોટા વર્તુળમાં બે અલગ નાનાં વર્તુળ
+    - ત્રણ અલગ વર્તુળ
+    - ત્રણે એકબીજાને છેદે
+    answer: A
+    reason: સુરત ⊂ ગુજરાત ⊂ ભારત
+  - question: ડૉક્ટર, સ્ત્રી, માતા — સંબંધ દર્શાવતી આકૃતિ?
+    options:
+    - ત્રણ અલગ વર્તુળ
+    - ત્રણ વર્તુળ એક અંદર એક
+    - માતા સ્ત્રીની અંદર, ડૉક્ટર બંનેને છેદે
+    - મોટા વર્તુળમાં બે અલગ નાનાં વર્તુળ
+    answer: C
+    reason: બધી માતા સ્ત્રી છે; કેટલીક સ્ત્રી/માતા ડૉક્ટર હોય
+  - question: 50 વિદ્યાર્થીમાં 30 ગુજરાતી, 25 અંગ્રેજી અને 10 બંને ભાષા જાણે. ફક્ત ગુજરાતી જાણનાર?
+    options:
+    - '30'
+    - '10'
+    - '15'
+    - '20'
+    answer: D
+    reason: 30 − 10 = 20
+  - question: 60 વ્યક્તિમાં 35 ચા, 30 કોફી અને 15 બંને પીએ. કેટલા એકેય નથી પીતા?
+    options:
+    - '10'
+    - '5'
+    - '15'
+    - '20'
+    answer: A
+    reason: 35 + 30 − 15 = 50; 60 − 50 = 10
+- file: content/reasoning/14-calendar.md
+  mcqs:
+  - question: 5 જાન્યુઆરી સોમવાર હોય તો 5 ફેબ્રુઆરી કયો વાર?
+    options:
+    - બુધવાર
+    - ગુરુવાર
+    - શુક્રવાર
+    - મંગળવાર
+    answer: B
+    reason: જાન્યુઆરીના 31 દિવસ → 3 → સોમ + 3 = ગુરુ
+  - question: 100 વર્ષમાં કેટલા વધારાના દિવસ (Odd days) હોય?
+    options:
+    - '5'
+    - '1'
+    - '3'
+    - '0'
+    answer: A
+    reason: 100 વર્ષ = 76 × 1 + 24 × 2 = 124 → ÷ 7 શેષ 5
+  - question: 2026 જેવું જ કેલેન્ડર કયા વર્ષમાં આવશે?
+    options:
+    - '2032'
+    - '2034'
+    - '2037'
+    - '2036'
+    answer: C
+    reason: 2026 ÷ 4 શેષ 2 → +11 = 2037
+  - question: 2 ઑક્ટોબર 2026 શુક્રવાર છે. 2 ઑક્ટોબર 2027 કયો વાર?
+    options:
+    - શુક્રવાર
+    - રવિવાર
+    - ગુરુવાર
+    - શનિવાર
+    answer: D
+    reason: વચ્ચે 29 ફેબ્રુ નથી (2027 લીપ નથી) → +1 = શનિવાર
+  - question: 2028 ના વર્ષમાં કુલ કેટલા દિવસ?
+    options:
+    - '365'
+    - '366'
+    - '364'
+    - '367'
+    answer: B
+    reason: 2028 ÷ 4 = 507 → લીપ વર્ષ → 366
+- file: content/reasoning/15-clock.md
+  mcqs:
+  - question: 6:30 વાગ્યે બે કાંટા વચ્ચેનો ખૂણો?
+    options:
+    - 0°
+    - 15°
+    - 30°
+    - 7.5°
+    answer: B
+    reason: '|180 − 165| = 15°'
+  - question: 2:20 વાગ્યે બે કાંટા વચ્ચેનો ખૂણો?
+    options:
+    - 50°
+    - 40°
+    - 60°
+    - 70°
+    answer: A
+    reason: '|60 − 110| = 50°'
+  - question: 20 મિનિટમાં કલાક કાંટો કેટલા અંશ ફરે?
+    options:
+    - 20°
+    - 120°
+    - 10°
+    - 5°
+    answer: C
+    reason: 0.5 × 20 = 10°
+  - question: 9 અને 10 વાગ્યા વચ્ચે બે કાંટા ક્યારે ભેગા થાય?
+    options:
+    - '9:45'
+    - '9:50'
+    - 9:48 1/11
+    - 9:49 1/11
+    answer: D
+    reason: M = (2/11) × 270 = 540/11 = 49 1/11
+  - question: ઘડિયાળમાં 4:30 છે. અરીસામાં કેટલા વાગ્યા દેખાય?
+    options:
+    - '7:30'
+    - '8:30'
+    - '7:25'
+    - '6:30'
+    answer: A
+    reason: 11:60 − 4:30 = 7:30
+- file: content/reasoning/16-dice-cube.md
+  mcqs:
+  - question: સામાન્ય પાસામાં 2 ની સામે કયો અંક?
+    options:
+    - '5'
+    - '3'
+    - '4'
+    - '6'
+    answer: A
+    reason: 7 − 2 = 5
+  - question: 3 × 3 × 3 ના રંગેલા ઘનને 27 નાના ઘનમાં કાપ્યો. રંગ વગરના ઘન કેટલા?
+    options:
+    - '0'
+    - '1'
+    - '8'
+    - '6'
+    answer: B
+    reason: (3 − 2)³ = 1
+  - question: 3 × 3 × 3 ના રંગેલા ઘનને 27 નાના ઘનમાં કાપ્યો. ફક્ત એક બાજુ રંગવાળા ઘન?
+    options:
+    - '12'
+    - '8'
+    - '6'
+    - '1'
+    answer: C
+    reason: 6 × (3 − 2)² = 6
+  - question: પાસાના બે ચિત્રમાં ઉપર 1 છે; પહેલામાં બાજુએ 2, 3 અને બીજામાં 4, 5 દેખાય છે. 1 ની સામે?
+    options:
+    - '2'
+    - '4'
+    - '5'
+    - '6'
+    answer: D
+    reason: 1 ની સાથે 2, 3, 4, 5 દેખાયા → સામે 6
+  - question: 4 × 4 × 4 ના રંગેલા ઘનને કાપતાં ત્રણ બાજુ રંગવાળા ઘન કેટલા?
+    options:
+    - '8'
+    - '4'
+    - '12'
+    - '24'
+    answer: A
+    reason: ખૂણાના ઘન હંમેશા 8
+- file: content/reasoning/17-maths-operations.md
+  mcqs:
+  - question: × એટલે + અને + એટલે × હોય તો 6 × 4 + 2 = ?
+    options:
+    - '20'
+    - '14'
+    - '12'
+    - '16'
+    answer: B
+    reason: 6 + 4 × 2 = 6 + 8 = 14
+  - question: − એટલે ÷ અને ÷ એટલે − હોય તો 20 − 5 ÷ 2 = ?
+    options:
+    - '2'
+    - '4'
+    - '1'
+    - '3'
+    answer: A
+    reason: 20 ÷ 5 − 2 = 4 − 2 = 2
+  - question: A = +, B = −, C = ×, D = ÷ હોય તો 18 D 3 C 2 A 4 B 1 = ?
+    options:
+    - '12'
+    - '13'
+    - '15'
+    - '17'
+    answer: C
+    reason: 18 ÷ 3 × 2 + 4 − 1 = 12 + 4 − 1 = 15
+  - question: + અને × ની અદલાબદલી કરતાં કયું સમીકરણ સાચું થાય?
+    options:
+    - 2 × 5 + 3 = 13
+    - 4 + 2 × 3 = 10
+    - 6 × 2 + 1 = 13
+    - 3 + 4 × 2 = 14
+    answer: D
+    reason: 3 × 4 + 2 = 14 ✔
+  - question: 'a # b એટલે a² + b. તો 5 # 2 = ?'
+    options:
+    - '27'
+    - '29'
+    - '25'
+    - '49'
+    answer: A
+    reason: 25 + 2 = 27
+- file: content/reasoning/18-missing-number.md
+  mcqs:
+  - question: 'હાર: 3, 4, 12 · 5, 6, 30 · 7, 2, ?'
+    options:
+    - '9'
+    - '14'
+    - '12'
+    - '16'
+    answer: B
+    reason: 'ગુણાકાર: 7 × 2 = 14'
+  - question: 'હાર: 8, 2, 6 · 15, 5, 10 · 20, 7, ?'
+    options:
+    - '13'
+    - '27'
+    - '12'
+    - '14'
+    answer: A
+    reason: 'તફાવત: 20 − 7 = 13'
+  - question: 2 → 5, 3 → 10, 4 → 17, 5 → ?
+    options:
+    - '25'
+    - '24'
+    - '26'
+    - '27'
+    answer: C
+    reason: n² + 1 → 25 + 1 = 26
+  - question: બહારના ખાનામાં 4, 9, 16 અને અંદરના ખાનામાં અનુક્રમે 2, 3, ? છે.
+    options:
+    - '8'
+    - '12'
+    - '2'
+    - '4'
+    answer: D
+    reason: 'વર્ગમૂળ: √16 = 4'
+  - question: 1, 2, 3 → 6 · 2, 3, 4 → 9 · 3, 4, 5 → ?
+    options:
+    - '12'
+    - '15'
+    - '60'
+    - '10'
+    answer: A
+    reason: 'સરવાળો: 3 + 4 + 5 = 12'
+- file: content/reasoning/19-mirror-water-image.md
+  mcqs:
+  - question: ઊભા અરીસામાં કયો કૅપિટલ અક્ષર એ જ દેખાય?
+    options:
+    - B
+    - A
+    - R
+    - D
+    answer: B
+    reason: A ડાબે-જમણે સમમિત છે
+  - question: પાણીના પ્રતિબિંબમાં કયો અક્ષર એ જ દેખાય?
+    options:
+    - E
+    - A
+    - M
+    - V
+    answer: A
+    reason: E ઉપર-નીચે સમમિત છે
+  - question: ઘડિયાળમાં 9:15 છે. અરીસામાં કેટલા વાગ્યા દેખાય?
+    options:
+    - '3:45'
+    - '2:15'
+    - '2:45'
+    - '3:15'
+    answer: C
+    reason: 11:60 − 9:15 = 2:45
+  - question: ઊભા અરીસામાં કયો શબ્દ એ જ દેખાય?
+    options:
+    - BOOK
+    - DAD
+    - TOP
+    - MOM
+    answer: D
+    reason: M, O, M સમમિત અને ક્રમ ઊંધો કરતાં પણ MOM
+  - question: પાણીના પ્રતિબિંબમાં શું બદલાય છે?
+    options:
+    - ઉપર-નીચે
+    - ડાબું-જમણું
+    - બંને
+    - કંઈ નહીં
+    answer: A
+    reason: પાણી નીચે હોય છે → ઉપર-નીચે ઊંધું
+- file: content/reasoning/20-paper-folding.md
+  mcqs:
+  - question: કાગળ એક વાર વાળી 2 કાણાં પાડ્યાં. ખોલતાં કેટલાં કાણાં?
+    options:
+    - '2'
+    - '4'
+    - '6'
+    - '8'
+    answer: B
+    reason: 2 × 2 = 4
+  - question: કાગળ 3 વાર વાળી 1 કાણું પાડ્યું. ખોલતાં કેટલાં કાણાં?
+    options:
+    - '8'
+    - '6'
+    - '3'
+    - '4'
+    answer: A
+    reason: 1 × 2³ = 8
+  - question: ચોરસ કાગળ બે વાર વાળી (ચોથા ભાગમાં) 1 કાણું પાડ્યું. ખોલતાં?
+    options:
+    - '2'
+    - '8'
+    - '4'
+    - '1'
+    answer: C
+    reason: 1 × 2² = 4
+  - question: ચોરસ કાગળ વિકર્ણ પર વાળી, વિકર્ણથી દૂર 1 કાણું પાડ્યું. ખોલતાં કાણાં ક્યાં?
+    options:
+    - એક જ કાણું
+    - 4 કાણાં ખૂણે
+    - વચ્ચે એક કાણું
+    - વિકર્ણની બંને બાજુ સમમિત 2 કાણાં
+    answer: D
+    reason: વાળની રેખા (વિકર્ણ) પર અરીસા જેવું
+  - question: વાળેલા કાગળની વાળની રેખા પર અર્ધવર્તુળ કાપ્યું. ખોલતાં કયો આકાર?
+    options:
+    - અર્ધવર્તુળ
+    - વર્તુળ
+    - ચોરસ
+    - ત્રિકોણ
+    answer: B
+    reason: રેખા પરનો અડધો આકાર ખોલતાં આખો બને
+- file: content/reasoning/21-counting-figures.md
+  mcqs:
+  - question: 2 × 2 ખાનાંની જાળીમાં કુલ ચોરસ કેટલા?
+    options:
+    - '4'
+    - '5'
+    - '6'
+    - '8'
+    answer: B
+    reason: 4 નાના + 1 મોટો = 5
+  - question: 4 × 4 ખાનાંની જાળીમાં કુલ ચોરસ કેટલા?
+    options:
+    - '30'
+    - '16'
+    - '25'
+    - '20'
+    answer: A
+    reason: 16 + 9 + 4 + 1 = 30
+  - question: ત્રિકોણના શિરોબિંદુથી 2 રેખા પાયા પર દોરી (પાયો 3 ભાગ). કુલ ત્રિકોણ?
+    options:
+    - '3'
+    - '5'
+    - '6'
+    - '4'
+    answer: C
+    reason: 3 × 4 ÷ 2 = 6
+  - question: 2 હાર અને 3 કૉલમના ખાનાંમાં કુલ લંબચોરસ (ચોરસ સહિત) કેટલા?
+    options:
+    - '6'
+    - '12'
+    - '9'
+    - '18'
+    answer: D
+    reason: (2×3/2) × (3×4/2) = 3 × 6 = 18
+  - question: ચોરસમાં બંને વિકર્ણ દોર્યા. કુલ ત્રિકોણ કેટલા?
+    options:
+    - '8'
+    - '4'
+    - '6'
+    - '10'
+    answer: A
+    reason: 4 નાના + 4 મોટા (અડધા ચોરસ) = 8
+- file: content/reasoning/22-embedded-figures.md
+  mcqs:
+  - question: '''E'' અક્ષરમાં કયો અક્ષર છુપાયેલો છે?'
+    options:
+    - F
+    - H
+    - A
+    - K
+    answer: A
+    reason: E માંથી નીચેની રેખા છોડતાં F
+  - question: '''B'' અક્ષરમાં કયો અક્ષર છુપાયેલો છે?'
+    options:
+    - R
+    - P
+    - Q
+    - K
+    answer: B
+    reason: B નો ઉપરનો ગોળ + ઊભી રેખા = P
+  - question: એક વિકર્ણ દોરેલા ચોરસમાં કઈ આકૃતિ છુપાયેલી છે?
+    options:
+    - વર્તુળ
+    - પંચકોણ
+    - કાટકોણ ત્રિકોણ
+    - સમબાજુ ત્રિકોણ
+    answer: C
+    reason: વિકર્ણ ચોરસને બે કાટકોણ ત્રિકોણમાં વહેંચે
+  - question: છુપાયેલી આકૃતિ શોધતી વખતે આકૃતિ ફેરવી (Rotate) શકાય?
+    options:
+    - હા, કોઈ પણ દિશામાં
+    - હા, ફક્ત 90°
+    - હા, માપ બદલી શકાય
+    - ના, દિશા અને માપ એ જ રહેવા જોઈએ
+    answer: D
+    reason: છુપાયેલી આકૃતિ એ જ દિશા અને માપમાં હોવી જોઈએ
+  - question: કયા અક્ષરમાં 'L' છુપાયેલો છે?
+    options:
+    - E
+    - T
+    - V
+    - O
+    answer: A
+    reason: E ની ઊભી રેખા + નીચેની રેખા = L
+- file: content/reasoning/23-data-sufficiency.md
+  mcqs:
+  - question: 'A નો જન્મદિવસ કયા વારે? I: સોમવાર પછી અને બુધવાર પહેલાં. II: શનિ-રવિમાં નથી.'
+    options:
+    - માત્ર I પૂરતું
+    - માત્ર II પૂરતું
+    - I અને II બંને સાથે જરૂરી
+    - બંને સાથે પણ પૂરતાં નથી
+    answer: A
+    reason: I થી મંગળવાર નક્કી; II થી પાંચ વાર શક્ય
+  - question: 'રવિની ઉંમર? I: રવિ સીતાથી 5 વર્ષ મોટો. II: સીતા 20 વર્ષની.'
+    options:
+    - માત્ર I પૂરતું
+    - માત્ર II પૂરતું
+    - I અને II બંને સાથે જરૂરી
+    - બંને સાથે પણ પૂરતાં નથી
+    answer: C
+    reason: બંને સાથે → 25
+  - question: 'x બેકી છે? I: x અવિભાજ્ય છે. II: x એ 6 વડે ભાગ જાય.'
+    options:
+    - માત્ર I પૂરતું
+    - માત્ર II પૂરતું
+    - I અને II બંને સાથે જરૂરી
+    - બંને સાથે પણ પૂરતાં નથી
+    answer: B
+    reason: 6 ના ગુણક હંમેશા બેકી; અવિભાજ્ય 2 કે એકી
+  - question: 'એક પેનની કિંમત? I: 2 પેન અને 3 પેન્સિલ 30 રૂ. II: પેન પેન્સિલથી મોંઘી.'
+    options:
+    - માત્ર I પૂરતું
+    - માત્ર II પૂરતું
+    - I અને II બંને સાથે જરૂરી
+    - બંને સાથે પણ પૂરતાં નથી
+    answer: D
+    reason: બે અજ્ઞાત માટે એક જ સમીકરણ
+  - question: 'x = ? I: x + y = 10. II: x − y = 4.'
+    options:
+    - માત્ર I પૂરતું
+    - માત્ર II પૂરતું
+    - I અને II બંને સાથે જરૂરી
+    - બંને સાથે પણ પૂરતાં નથી
+    answer: C
+    reason: સાથે ઉમેરતાં 2x = 14 → x = 7
+- file: content/speed/01-squares-cubes.md
+  mcqs:
+  - question: 85² = ?
+    options:
+    - '7225'
+    - '7025'
+    - '7245'
+    - '7325'
+    answer: A
+    reason: 8 × 9 = 72, પાછળ 25 → 7225
+  - question: 56² = ?
+    options:
+    - '3036'
+    - '3136'
+    - '3166'
+    - '3236'
+    answer: B
+    reason: '50 ની નજીક: 25 + 6 = 31 | 6² = 36 → 3136'
+  - question: 96² = ?
+    options:
+    - '9216'
+    - '9116'
+    - '9416'
+    - '9206'
+    answer: A
+    reason: '100 ની નજીક: 96 − 4 = 92 | 4² = 16 → 9216'
+  - question: √5329 = ?
+    options:
+    - '67'
+    - '73'
+    - '77'
+    - '83'
+    answer: B
+    reason: છેલ્લો 9 → 3 કે 7; 53 એ 49 અને 64 વચ્ચે → 7; 53 < 7×8=56 → નાનો → 73
+  - question: ∛274625 = ?
+    options:
+    - '55'
+    - '65'
+    - '75'
+    - '85'
+    answer: B
+    reason: છેલ્લો 5 → 5; 274 એ 216 (6³) અને 343 (7³) વચ્ચે → 6 → 65
+- file: content/speed/02-multiplication-tricks.md
+  mcqs:
+  - question: 64 × 5 = ?
+    options:
+    - '320'
+    - '330'
+    - '310'
+    - '340'
+    answer: A
+    reason: 64 × 10 = 640, ÷ 2 = 320
+  - question: 76 × 99 = ?
+    options:
+    - '7424'
+    - '7524'
+    - '7624'
+    - '7534'
+    answer: B
+    reason: 7600 − 76 = 7524
+  - question: 93 × 96 = ?
+    options:
+    - '8828'
+    - '8938'
+    - '8928'
+    - '9028'
+    answer: C
+    reason: (−7, −4) → 93 − 4 = 89 | 7 × 4 = 28 → 8928
+  - question: 59 × 61 = ?
+    options:
+    - '3601'
+    - '3589'
+    - '3499'
+    - '3599'
+    answer: D
+    reason: 60² − 1² = 3600 − 1 = 3599
+  - question: 348 × 11 = ?
+    options:
+    - '3728'
+    - '3828'
+    - '3818'
+    - '3838'
+    answer: B
+    reason: 3 | 3+4=7 | 4+8=12 | 8 → 3 7 12 8 → 1 આગળ → 3828
+- file: content/speed/03-fraction-percent.md
+  mcqs:
+  - question: 87.5% ને અપૂર્ણાંકમાં લખો.
+    options:
+    - 5/8
+    - 7/8
+    - 3/4
+    - 6/7
+    answer: B
+    reason: 1/8 = 12.5%, 7 × 12.5 = 87.5 → 7/8
+  - question: 729 ના 33⅓% = ?
+    options:
+    - '243'
+    - '233'
+    - '253'
+    - '263'
+    answer: A
+    reason: 33⅓% = 1/3, 729 ÷ 3 = 243
+  - question: 75 ના 4% = ?
+    options:
+    - '4'
+    - '2.5'
+    - '3'
+    - '30'
+    answer: C
+    reason: 4 ના 75% = 3/4 × 4 = 3
+  - question: કિંમત 20% વધી, પછી ફરી 10% વધી. કુલ વધારો કેટલા ટકા?
+    options:
+    - 30%
+    - 32%
+    - 31%
+    - 33%
+    answer: B
+    reason: 20 + 10 + (20×10)/100 = 32%
+  - question: 350 ના 14 2/7% = ?
+    options:
+    - '45'
+    - '55'
+    - '70'
+    - '50'
+    answer: D
+    reason: 14 2/7% = 1/7, 350 ÷ 7 = 50
+- file: content/speed/04-divisibility.md
+  mcqs:
+  - question: નીચેનામાંથી કઈ સંખ્યા 8 વડે ભાગ જાય?
+    options:
+    - '1124'
+    - '2136'
+    - '3148'
+    - '4250'
+    answer: B
+    reason: છેલ્લા 3 અંક 136 = 8 × 17
+  - question: નીચેનામાંથી કઈ સંખ્યા 11 વડે ભાગ જાય?
+    options:
+    - '4578'
+    - '5487'
+    - '4857'
+    - '4587'
+    answer: D
+    reason: (4 + 8) − (5 + 7) = 0
+  - question: નીચેનામાંથી કઈ સંખ્યા 7 વડે ભાગ જાય?
+    options:
+    - '571'
+    - '581'
+    - '583'
+    - '591'
+    answer: B
+    reason: 58 − (1×2) = 56 = 7 × 8
+  - question: 52★4 ને 3 વડે ભાગ જાય તે માટે ★ નો નાનામાં નાનો અંક કયો?
+    options:
+    - '2'
+    - '3'
+    - '1'
+    - '0'
+    answer: C
+    reason: 5 + 2 + 4 = 11; 11 + 1 = 12 → ★ = 1
+  - question: નીચેનામાંથી કઈ સંખ્યા 6 વડે ભાગ જાય?
+    options:
+    - '3426'
+    - '3425'
+    - '3428'
+    - '3422'
+    answer: A
+    reason: બેકી છે અને 3+4+2+6 = 15 → 2 અને 3 બંને
+- file: content/speed/05-unit-digit.md
+  mcqs:
+  - question: 2⁵⁰ નો એકમનો અંક = ?
+    options:
+    - '2'
+    - '4'
+    - '6'
+    - '8'
+    answer: B
+    reason: 50 ÷ 4 શેષ 2 → 2, 4, 8, 6 માં બીજો = 4
+  - question: 3¹⁰⁰ નો એકમનો અંક = ?
+    options:
+    - '1'
+    - '3'
+    - '7'
+    - '9'
+    answer: A
+    reason: 100 ÷ 4 શેષ 0 → ચોથો = 1
+  - question: 8³³ નો એકમનો અંક = ?
+    options:
+    - '2'
+    - '4'
+    - '6'
+    - '8'
+    answer: D
+    reason: 33 ÷ 4 શેષ 1 → પહેલો = 8
+  - question: 9⁴⁷ નો એકમનો અંક = ?
+    options:
+    - '1'
+    - '3'
+    - '9'
+    - '7'
+    answer: C
+    reason: 9 ની એકી ઘાત → 9
+  - question: 34 × 57 × 89 નો એકમનો અંક = ?
+    options:
+    - '2'
+    - '4'
+    - '6'
+    - '8'
+    answer: A
+    reason: 4 × 7 = 28 → 8; 8 × 9 = 72 → 2
+- file: content/speed/06-digit-sum-approximation.md
+  mcqs:
+  - question: 68 × 23 = ?
+    options:
+    - '1554'
+    - '1564'
+    - '1574'
+    - '1584'
+    answer: B
+    reason: અંક-સરવાળો 5 × 5 = 25 → 7; ફક્ત 1564 → 7
+  - question: 347 × 26 = ?
+    options:
+    - '9012'
+    - '9032'
+    - '9022'
+    - '9042'
+    answer: C
+    reason: 347 → 5, 26 → 8, 5 × 8 = 40 → 4; ફક્ત 9022 → 4
+  - question: 199.9 × 5.01 ≈ ?
+    options:
+    - '800'
+    - '1000'
+    - '1200'
+    - '1500'
+    answer: B
+    reason: 200 × 5 = 1000
+  - question: 7.98 × 12.03 + 4.1 ≈ ?
+    options:
+    - '120'
+    - '90'
+    - '110'
+    - '100'
+    answer: D
+    reason: 8 × 12 + 4 = 96 + 4 = 100
+  - question: 3998 ÷ 19.97 ≈ ?
+    options:
+    - '150'
+    - '180'
+    - '200'
+    - '250'
+    answer: C
+    reason: 4000 ÷ 20 = 200
+- file: content/speed/07-alphabet-positions.md
+  mcqs:
+  - question: અંગ્રેજી મૂળાક્ષરમાં R નો ડાબેથી ક્રમ કયો?
+    options:
+    - '17'
+    - '18'
+    - '19'
+    - '16'
+    answer: B
+    reason: T = 20, R = 20 − 2 = 18
+  - question: G નો સામસામો અક્ષર કયો?
+    options:
+    - U
+    - S
+    - T
+    - R
+    answer: C
+    reason: G = 7, 27 − 7 = 20 = T
+  - question: જો BAD = 7, તો BED = ?
+    options:
+    - '11'
+    - '10'
+    - '12'
+    - '9'
+    answer: A
+    reason: 2 + 5 + 4 = 11
+  - question: મૂળાક્ષરમાં જમણેથી 8મો અક્ષર કયો?
+    options:
+    - Q
+    - R
+    - T
+    - S
+    answer: D
+    reason: ડાબેથી 27 − 8 = 19 = S
+  - question: એક કોડમાં CAT ને XZG લખાય છે. તો DOG ને કેવી રીતે લખાય?
+    options:
+    - WLT
+    - WMT
+    - VLT
+    - WLS
+    answer: A
+    reason: 'સામસામા અક્ષર: D→W, O→L, G→T'
+- file: content/speed/08-number-series-primes.md
+  mcqs:
+  - question: 4, 9, 16, 25, 36, ?
+    options:
+    - '45'
+    - '47'
+    - '49'
+    - '51'
+    answer: C
+    reason: 2², 3², 4²… → 7² = 49
+  - question: 2, 6, 12, 20, 30, ?
+    options:
+    - '40'
+    - '42'
+    - '44'
+    - '36'
+    answer: B
+    reason: ફરક 4, 6, 8, 10 → 12; 30 + 12 = 42
+  - question: 1, 8, 27, 64, ?
+    options:
+    - '125'
+    - '100'
+    - '121'
+    - '216'
+    answer: A
+    reason: 1³, 2³, 3³, 4³ → 5³ = 125
+  - question: 2, 3, 5, 7, 11, 13, ?
+    options:
+    - '15'
+    - '19'
+    - '16'
+    - '17'
+    answer: D
+    reason: અવિભાજ્ય સંખ્યા → 13 પછી 17
+  - question: 5, 11, 23, 47, ?
+    options:
+    - '94'
+    - '95'
+    - '96'
+    - '97'
+    answer: B
+    reason: × 2 + 1 → 47 × 2 + 1 = 95
+- file: content/speed/09-clock-calendar.md
+  mcqs:
+  - question: 2:30 વાગ્યે કલાક અને મિનિટ કાંટા વચ્ચેનો ખૂણો = ?
+    options:
+    - 95°
+    - 105°
+    - 115°
+    - 120°
+    answer: B
+    reason: '|60 − 165| = 105°'
+  - question: 9:00 વાગ્યે બે કાંટા વચ્ચેનો નાનો ખૂણો = ?
+    options:
+    - 90°
+    - 270°
+    - 45°
+    - 180°
+    answer: A
+    reason: '|270 − 0| = 270 > 180 → 360 − 270 = 90°'
+  - question: નીચેનામાંથી કયું લીપ વર્ષ છે?
+    options:
+    - '1900'
+    - '2100'
+    - '2000'
+    - '2026'
+    answer: C
+    reason: 'સદી વર્ષ 400 વડે ભાગ જાય તો જ લીપ: 2000 ÷ 400 = 5'
+  - question: 10 માર્ચ 2027 બુધવાર છે. તો 10 માર્ચ 2028 કયો વાર?
+    options:
+    - ગુરુવાર
+    - શનિવાર
+    - મંગળવાર
+    - શુક્રવાર
+    answer: D
+    reason: વચ્ચે 29 ફેબ્રુઆરી 2028 આવે → 2 દિવસ આગળ → શુક્રવાર
+  - question: 6:15 વાગ્યે બે કાંટા વચ્ચેનો ખૂણો = ?
+    options:
+    - 90°
+    - 97.5°
+    - 82.5°
+    - 105°
+    answer: B
+    reason: '|180 − 82.5| = 97.5°'
+- file: content/strategy/01-time-plan.md
+  mcqs:
+  - question: 150 પ્રશ્ન 120 મિનિટમાં. પ્રશ્ન દીઠ સરેરાશ સમય?
+    options:
+    - 48 સેકન્ડ
+    - 60 સેકન્ડ
+    - 45 સેકન્ડ
+    - 50 સેકન્ડ
+    answer: A
+    reason: 7200 ÷ 150 = 48
+  - question: આ સાઇટની યોજના પ્રમાણે સૌથી પહેલાં કયો વિભાગ કરવો?
+    options:
+    - ગણિત
+    - ગુજરાતી
+    - તાર્કિક કસોટી
+    - સામાન્ય જ્ઞાન
+    answer: B
+    reason: ઝડપી અને ખાતરીવાળો વિભાગ પહેલાં
+  - question: 150 ગુણમાંથી 40% એટલે કેટલા ગુણ?
+    options:
+    - '50'
+    - '40'
+    - '60'
+    - '75'
+    answer: C
+    reason: 150 × 40 ÷ 100 = 60
+  - question: પહેલા રાઉન્ડમાં કોઈ પ્રશ્ન પર કેટલો સમય થાય તો છોડી દેવો?
+    options:
+    - 10 સેકન્ડ
+    - 30 સેકન્ડ
+    - 5 મિનિટ
+    - 90 સેકન્ડથી વધુ
+    answer: D
+    reason: 90 સેકન્ડથી વધુ → નિશાની કરી આગળ
+  - question: તર્ક વિભાગના 60 પ્રશ્ન 50 મિનિટમાં. પ્રશ્ન દીઠ?
+    options:
+    - 50 સેકન્ડ
+    - 60 સેકન્ડ
+    - 40 સેકન્ડ
+    - 30 સેકન્ડ
+    answer: A
+    reason: 3000 ÷ 60 = 50
+- file: content/strategy/02-negative-marking.md
+  mcqs:
+  - question: 90 સાચા, 16 ખોટા અને બાકી ખાલી. કુલ ગુણ?
+    options:
+    - '86'
+    - '90'
+    - '74'
+    - '82'
+    answer: A
+    reason: 90 − 16 ÷ 4 = 90 − 4 = 86
+  - question: કેટલા ખોટા જવાબ 1 સાચા જવાબના ગુણ ભૂંસી નાખે?
+    options:
+    - '2'
+    - '4'
+    - '3'
+    - '5'
+    answer: B
+    reason: 4 × 0.25 = 1
+  - question: આ સાઇટના નિયમ પ્રમાણે અનુમાન ક્યારે કરવું?
+    options:
+    - દરેક પ્રશ્નમાં
+    - ક્યારેય નહીં
+    - ઓછામાં ઓછો 1 વિકલ્પ ખાતરીથી કાઢી શકો ત્યારે
+    - છેલ્લી 5 મિનિટમાં બધા
+    answer: C
+    reason: 1 વિકલ્પ કાઢો તો સરેરાશ +0.17 ફાયદો
+  - question: 2 વિકલ્પ ખાતરીથી કાઢ્યા પછી અનુમાનનો સરેરાશ ફાયદો?
+    options:
+    - '0.25'
+    - '0.5'
+    - '0.125'
+    - '0.375'
+    answer: D
+    reason: 1/2 − 1/2 × 0.25 = 0.375
+  - question: 100 પ્રશ્ન કર્યા અને ગુણ 85 આવ્યા. કેટલા સાચા?
+    options:
+    - '88'
+    - '85'
+    - '90'
+    - '92'
+    answer: A
+    reason: 88 − 12 ÷ 4 = 88 − 3 = 85

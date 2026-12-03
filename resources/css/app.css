@@ -1,0 +1,52 @@
+/* Self-hosted fonts (OFL licence, via @fontsource) — bundled by Vite, no external requests */
+@import '@fontsource/inter/latin-400.css';
+@import '@fontsource/inter/latin-600.css';
+@import '@fontsource/inter/latin-700.css';
+@import '@fontsource/noto-sans-gujarati/gujarati-400.css';
+@import '@fontsource/noto-sans-gujarati/gujarati-500.css';
+@import '@fontsource/noto-sans-gujarati/gujarati-600.css';
+@import '@fontsource/noto-sans-gujarati/gujarati-700.css';
+@import 'tailwindcss';
+
+@source '../../storage/framework/views/*.php';
+
+@theme {
+    --font-sans: 'Inter', 'Noto Sans Gujarati', ui-sans-serif, system-ui, sans-serif;
+}
+
+/* Gujarati script needs a slightly larger size and taller lines to read cleanly on phones */
+html { font-size: 17px; -webkit-text-size-adjust: 100%; }
+@media (min-width: 1024px) { html { font-size: 17.5px; } }
+body { line-height: 1.75; font-feature-settings: 'tnum' 0; text-rendering: optimizeLegibility; }
+h1, h2, h3 { line-height: 1.4; letter-spacing: 0; }
+button { line-height: 1.6; }
+
+/* Rendered Markdown content */
+.content { @apply text-gray-800; line-height: 1.85; overflow-wrap: break-word; }
+.content h2 { @apply mt-8 mb-3 text-lg font-semibold text-emerald-800 border-b border-emerald-100 pb-2; }
+.content h2:first-child { @apply mt-0; }
+.content h3 { @apply mt-5 mb-2 font-semibold text-gray-900; }
+.content p { @apply my-2; }
+.content ul { @apply my-3 list-disc pl-5 space-y-1.5 marker:text-emerald-500; }
+.content ol { @apply my-2 list-decimal pl-5 space-y-1; }
+.content strong { @apply font-semibold text-emerald-900; }
+.content table { @apply my-4 block w-full overflow-x-auto border-collapse text-[0.92rem]; }
+.content th { @apply bg-emerald-50 px-3 py-1.5 text-left font-semibold text-emerald-900 border border-emerald-100 whitespace-nowrap; }
+.content td { @apply px-3 py-1.5 border border-gray-200 whitespace-nowrap; }
+.content code { @apply rounded bg-gray-100 px-1 text-sm; }
+.content svg { @apply my-3 text-gray-700; }
+
+/* Cheat sheet: dense, A4 print */
+.cheat .content h2 { @apply mt-4 mb-1 text-base; }
+.cheat .content table { @apply text-xs; }
+.cheat .content td, .cheat .content th { @apply px-1 py-0.5; }
+
+@media print {
+    @page { size: A4; margin: 10mm; }
+    .no-print { display: none !important; }
+    body { background: white !important; font-size: 10pt; }
+    .cheat .content { columns: 2; column-gap: 8mm; }
+    .cheat .content h2 { break-after: avoid; }
+    .cheat .content table, .cheat .content ul { break-inside: avoid; }
+    .cheat .content table { display: table; }
+}
