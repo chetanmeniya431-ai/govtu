@@ -44,13 +44,13 @@ All questions are original (written for this site).
   answer: B
   reason: "25 × 4 = 100; દશાંશ પછી કુલ 4 અંક → 0.0100 = 0.01"
 - section: maths
-  topic: maths/unit-digit
+  topic: maths/number-system
   question: "13²⁷ × 17¹⁴ નો એકમનો અંક = ?"
   options: ["1", "3", "7", "9"]
   answer: B
   reason: "3²⁷ → 7; 7¹⁴ → 9; 7 × 9 = 63 → 3"
 - section: maths
-  topic: maths/divisibility
+  topic: maths/number-system
   question: "નીચેનામાંથી કઈ સંખ્યા 72 વડે ભાગ જાય?"
   options: ["31204", "31140", "31104", "32104"]
   answer: C

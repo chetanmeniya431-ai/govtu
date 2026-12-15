@@ -44,13 +44,13 @@ All questions are original (written for this site).
   answer: A
   reason: "25 × 16 = 400; 400 × 25 = 10000"
 - section: maths
-  topic: maths/unit-digit
+  topic: maths/number-system
   question: "2¹⁰⁰ ને 10 વડે ભાગતાં શેષ = ?"
   options: ["2", "4", "6", "8"]
   answer: C
   reason: "100 ÷ 4 શેષ 0 → ચોથો = 6"
 - section: maths
-  topic: maths/divisibility
+  topic: maths/number-system
   question: "નીચેનામાંથી કઈ સંખ્યા 11 વડે ભાગ જાય?"
   options: ["918082", "918028", "981082", "918802"]
   answer: A

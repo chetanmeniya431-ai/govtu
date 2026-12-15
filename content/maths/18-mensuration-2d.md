@@ -2,7 +2,7 @@
 title_gu: ક્ષેત્રમિતિ – સપાટ આકાર (ક્ષેત્રફળ, પરિમિતિ)
 title_en: Mensuration 2D (Area, Perimeter)
 section: maths
-order: 20
+order: 18
 marks_weight: 2
 ---
 

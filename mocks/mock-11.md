@@ -86,11 +86,11 @@ All questions are original (written for this site). Reasoning 60 · Maths 30 · 
 - {section: maths, topic: maths/mixture-alligation, question: "દૂધ 20 રૂ./લિટર, પાણી મફત. કયા ગુણોત્તરમાં ભેળવવું કે મિશ્રણ 16 રૂ./લિટર થાય?", options: ["4:1", "1:4", "5:1", "3:1"], answer: A, reason: "(16 − 0) : (20 − 16) = 16 : 4"}
 - {section: maths, topic: maths/ages, question: "પિતા પુત્ર કરતાં 30 વર્ષ મોટા છે. 5 વર્ષ પછી પિતા પુત્ર કરતાં 3 ગણા થશે. પુત્રની હાલની ઉંમર?", options: ["15", "12", "10", "5"], answer: C, reason: "s + 35 = 3(s + 5) → s = 10"}
 - {section: maths, topic: maths/partnership, question: "A ના 3000 રૂ. 12 મહિના, B ના 4500 રૂ. 8 મહિના. નફાનો ગુણોત્તર?", options: ["1:1", "2:3", "3:2", "3:4"], answer: A, reason: "36 : 36"}
-- {section: maths, topic: maths/unit-digit, question: "60 ના કુલ અવયવ?", options: ["10", "12", "8", "6"], answer: B, reason: "2² × 3 × 5 → 3 × 2 × 2"}
+- {section: maths, topic: maths/number-system, question: "60 ના કુલ અવયવ?", options: ["10", "12", "8", "6"], answer: B, reason: "2² × 3 × 5 → 3 × 2 × 2"}
 - {section: maths, topic: maths/simplification, question: "7 + 21 ÷ 3 × 2 − 5 = ?", options: ["16", "13", "9", "20"], answer: A, reason: "7 + 14 − 5"}
 - {section: maths, topic: maths/roots-surds, question: "√(56 + √(56 + …)) = ?", options: ["7", "8", "56", "9"], answer: B, reason: "7 × 8, + → મોટો"}
 - {section: maths, topic: maths/percentage, question: "ભાવ 10% વધ્યો. ખર્ચ સરખો રાખવા વપરાશ કેટલો ઘટાડવો?", options: ["10%", "9 1/11%", "11%", "9%"], answer: B, reason: "10 ÷ 110 = 1/11"}
-- {section: maths, topic: maths/unit-digit, question: "3⁴³ નો એકમનો અંક?", options: ["3", "9", "7", "1"], answer: C, reason: "43 ÷ 4 શેષ 3 → 7"}
+- {section: maths, topic: maths/number-system, question: "3⁴³ નો એકમનો અંક?", options: ["3", "9", "7", "1"], answer: C, reason: "43 ÷ 4 શેષ 3 → 7"}
 - {section: maths, topic: maths/data-interpretation, question: "વેચાણ 2023 માં 240, 2024 માં 300. વધારો %?", options: ["20%", "25%", "60%", "30%"], answer: B, reason: "60 ÷ 240"}
 - {section: maths, topic: maths/algebra, question: "a + b = 10, a − b = 4 હોય તો ab = ?", options: ["21", "24", "16", "40"], answer: A, reason: "a = 7, b = 3"}
 - {section: maths, topic: maths/roots-surds, question: "√9216 = ?", options: ["94", "96", "86", "104"], answer: B, reason: "છેલ્લો 6 → 4/6; 92 → 9; 92 ≥ 90 → 96"}

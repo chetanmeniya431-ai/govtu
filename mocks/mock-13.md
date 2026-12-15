@@ -86,16 +86,16 @@ All questions are original (written for this site). Reasoning 60 · Maths 30 · 
 - {section: maths, topic: maths/mixture-alligation, question: "120 અને 180 રૂ./કિલો ની ચા; મિશ્રણ 160 રૂ. → ગુણોત્તર?", options: ["2:1", "3:2", "1:3", "1:2"], answer: D, reason: "(180 − 160) : (160 − 120) = 20 : 40"}
 - {section: maths, topic: maths/ages, question: "5 વર્ષ પહેલાં A ની ઉંમર B કરતાં 3 ગણી હતી. A હાલ 35. B હાલ?", options: ["15", "10", "20", "12"], answer: A, reason: "5 વર્ષ પહેલાં A 30 → B 10 → હાલ 15"}
 - {section: maths, topic: maths/partnership, question: "A ના 6000, B ના 4000. B કામ કરનાર ભાગીદાર, નફાના 10% પગાર. નફો 10000. B ને કુલ?", options: ["4000", "4600", "3600", "5000"], answer: B, reason: "પગાર 1000; બાકી 9000 નો 2/5 = 3600"}
-- {section: maths, topic: maths/divisibility, question: "4 આંકડાની સૌથી નાની સંખ્યા જે 12 વડે ભાગ જાય?", options: ["1012", "1004", "1008", "1020"], answer: C, reason: "1000 ÷ 12 શેષ 4 → 1000 + 8"}
+- {section: maths, topic: maths/number-system, question: "4 આંકડાની સૌથી નાની સંખ્યા જે 12 વડે ભાગ જાય?", options: ["1012", "1004", "1008", "1020"], answer: C, reason: "1000 ÷ 12 શેષ 4 → 1000 + 8"}
 - {section: maths, topic: maths/simplification, question: "(8² − 6²) ÷ (8 − 6) = ?", options: ["28", "7", "10", "14"], answer: D, reason: "a + b"}
 - {section: maths, topic: maths/roots-surds, question: "√(110 + √(110 + …)) = ?", options: ["10", "11", "110", "12"], answer: B, reason: "10 × 11, + → મોટો"}
 - {section: maths, topic: maths/percentage, question: "x ના 60% = 400 ના 30%. x = ?", options: ["240", "120", "200", "180"], answer: C, reason: "120 ÷ 0.6"}
-- {section: maths, topic: maths/unit-digit, question: "4¹⁰¹ નો એકમનો અંક?", options: ["6", "2", "8", "4"], answer: D, reason: "4 ની એકી ઘાત"}
+- {section: maths, topic: maths/number-system, question: "4¹⁰¹ નો એકમનો અંક?", options: ["6", "2", "8", "4"], answer: D, reason: "4 ની એકી ઘાત"}
 - {section: maths, topic: maths/data-interpretation, question: "ઉત્પાદન 2019 માં 40, 2020 માં 30. ઘટાડો %?", options: ["25%", "33⅓%", "10%", "20%"], answer: A, reason: "10 ÷ 40"}
 - {section: maths, topic: maths/algebra, question: "x − 1/x = 3 હોય તો x² + 1/x² = ?", options: ["7", "9", "11", "13"], answer: C, reason: "k² + 2 = 11"}
 - {section: maths, topic: maths/roots-surds, question: "√3969 = ?", options: ["67", "63", "57", "73"], answer: B, reason: "છેલ્લો 9 → 3/7; 39 → 6; 39 < 42 → 63"}
 - {section: maths, topic: maths/simplification, question: "999 × 12 = ?", options: ["11888", "12988", "11988", "11998"], answer: C, reason: "12000 − 12"}
-- {section: maths, topic: maths/divisibility, question: "3★58 ને 11 વડે ભાગ જાય તો ★ = ?", options: ["1", "2", "3", "0"], answer: D, reason: "(3 + 5) − (★ + 8) = 0"}
+- {section: maths, topic: maths/number-system, question: "3★58 ને 11 વડે ભાગ જાય તો ★ = ?", options: ["1", "2", "3", "0"], answer: D, reason: "(3 + 5) − (★ + 8) = 0"}
 - {section: maths, topic: maths/simplification, question: "104 × 96 = ?", options: ["9996", "9984", "9964", "10016"], answer: B, reason: "100² − 4²"}
 - {section: english, topic: english/tenses, question: "She ___ a letter now.", options: ["writes", "wrote", "is writing", "has written"], answer: C, reason: "now → Present Continuous"}
 - {section: english, topic: english/tenses, question: "While I ___, the phone rang.", options: ["slept", "sleep", "am sleeping", "was sleeping"], answer: D, reason: "while + ભૂતકાળમાં ચાલુ → Past Continuous"}

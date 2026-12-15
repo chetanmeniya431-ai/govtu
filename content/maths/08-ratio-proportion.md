@@ -2,7 +2,7 @@
 title_gu: ગુણોત્તર અને પ્રમાણ
 title_en: Ratio and Proportion
 section: maths
-order: 10
+order: 8
 marks_weight: 2
 ---
 

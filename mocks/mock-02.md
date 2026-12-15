@@ -38,7 +38,7 @@ All questions are original (written for this site).
   answer: B
   reason: "4 | 4+6=10 | 6 → 1 આગળ → 506"
 - section: maths
-  topic: maths/unit-digit
+  topic: maths/number-system
   question: "2⁴³ × 3²² નો એકમનો અંક = ?"
   options: ["2", "4", "6", "8"]
   answer: A
@@ -68,7 +68,7 @@ All questions are original (written for this site).
   answer: A
   reason: "20² − 1² = 399"
 - section: maths
-  topic: maths/divisibility
+  topic: maths/number-system
   question: "નીચેનામાંથી કઈ સંખ્યા 13 વડે ભાગ જાય?"
   options: ["223", "221", "227", "229"]
   answer: B

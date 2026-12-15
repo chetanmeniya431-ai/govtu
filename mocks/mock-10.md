@@ -91,12 +91,12 @@ Time = 120 × 48 s (GA section not included).
 - {section: maths, topic: maths/simplification, question: "15 + 3 × 4 − 8 ÷ 2 = ?", options: ["32", "19", "27", "23"], answer: D, reason: "15 + 12 − 4"}
 - {section: maths, topic: maths/roots-surds, question: "√(42 + √(42 + …)) = ?", options: ["7", "6", "42", "8"], answer: A, reason: "6 × 7, + → મોટો"}
 - {section: maths, topic: maths/percentage, question: "A ની આવક B કરતાં 20% ઓછી છે. B ની આવક A કરતાં કેટલા % વધુ?", options: ["20%", "25%", "30%", "15%"], answer: B, reason: "20 ÷ 80 = 25%"}
-- {section: maths, topic: maths/unit-digit, question: "7³⁴ નો એકમનો અંક?", options: ["1", "3", "9", "7"], answer: C, reason: "34 ÷ 4 શેષ 2 → 9"}
+- {section: maths, topic: maths/number-system, question: "7³⁴ નો એકમનો અંક?", options: ["1", "3", "9", "7"], answer: C, reason: "34 ÷ 4 શેષ 2 → 9"}
 - {section: maths, topic: maths/data-interpretation, question: "પાઇ ચાર્ટમાં 54° નો ભાગ કેટલા ટકા?", options: ["18%", "12%", "20%", "15%"], answer: D, reason: "54 ÷ 3.6 = 15"}
 - {section: maths, topic: maths/algebra, question: "x + 1/x = 5 હોય તો x² + 1/x² = ?", options: ["23", "25", "27", "21"], answer: A, reason: "25 − 2"}
 - {section: maths, topic: maths/roots-surds, question: "√7744 = ?", options: ["78", "88", "84", "92"], answer: B, reason: "છેલ્લો 4 → 2/8; 77 → 8; 77 ≥ 72 → 88"}
 - {section: maths, topic: maths/simplification, question: "1.5 × 0.04 = ?", options: ["0.6", "0.006", "0.06", "6"], answer: C, reason: "15 × 4 = 60; 3 દશાંશ → 0.060"}
-- {section: maths, topic: maths/divisibility, question: "કઈ સંખ્યા 24 વડે ભાગ જાય?", options: ["3456", "3446", "3466", "3436"], answer: A, reason: "24 = 3 × 8: 456 ÷ 8 ✔, સરવાળો 18 ✔"}
+- {section: maths, topic: maths/number-system, question: "કઈ સંખ્યા 24 વડે ભાગ જાય?", options: ["3456", "3446", "3466", "3436"], answer: A, reason: "24 = 3 × 8: 456 ÷ 8 ✔, સરવાળો 18 ✔"}
 - {section: maths, topic: maths/profit-loss-discount, question: "સરખી વેચાણ કિંમતે બે વસ્તુ વેચી: એકમાં 20% નફો, બીજીમાં 20% ખોટ. કુલ?", options: ["નફો-ખોટ નહીં", "4% ખોટ", "4% નફો", "2% ખોટ"], answer: B, reason: "r²/100 = 4% ખોટ"}
 - {section: english, topic: english/tenses, question: "She ___ to music every evening.", options: ["listens", "listened", "is listening", "has listened"], answer: A, reason: "every evening → Simple Present"}
 - {section: english, topic: english/tenses, question: "They ___ football when it started raining.", options: ["played", "were playing", "are playing", "have played"], answer: B, reason: "ભૂતકાળમાં ચાલુ ક્રિયા વચ્ચે બીજી ઘટના → Past Continuous"}

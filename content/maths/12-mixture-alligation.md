@@ -2,7 +2,7 @@
 title_gu: મિશ્રણ અને સરાસરી (Alligation)
 title_en: Mixture and Alligation
 section: maths
-order: 14
+order: 12
 marks_weight: 1
 ---
 

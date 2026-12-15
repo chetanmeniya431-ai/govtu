@@ -2,7 +2,7 @@
 title_gu: હોડી અને પ્રવાહ
 title_en: Boats and Streams
 section: maths
-order: 19
+order: 17
 marks_weight: 1
 ---
 

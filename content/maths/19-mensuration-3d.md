@@ -2,7 +2,7 @@
 title_gu: ક્ષેત્રમિતિ – ઘન આકાર (ઘનફળ)
 title_en: Mensuration 3D (Volume, Surface Area)
 section: maths
-order: 21
+order: 19
 marks_weight: 2
 ---
 

@@ -44,13 +44,13 @@ All questions are original (written for this site).
   answer: B
   reason: "∛8 = 2; 3 દશાંશ અંક → 1 અંક"
 - section: maths
-  topic: maths/unit-digit
+  topic: maths/number-system
   question: "3⁵⁰ ને 5 વડે ભાગતાં શેષ = ?"
   options: ["1", "2", "3", "4"]
   answer: D
   reason: "3⁵⁰ નો એકમનો અંક 9 → 9 ÷ 5 શેષ 4"
 - section: maths
-  topic: maths/divisibility
+  topic: maths/number-system
   question: "નીચેનામાંથી કઈ સંખ્યા 36 વડે ભાગ જાય?"
   options: ["7326", "7263", "7236", "7362"]
   answer: C

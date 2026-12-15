@@ -2,7 +2,7 @@
 title_gu: વર્ગ, વર્ગમૂળ, ઘન અને ઘનમૂળ
 title_en: Squares, Square Roots, Cubes and Cube Roots
 section: maths
-order: 6
+order: 4
 marks_weight: 2
 ---
 
