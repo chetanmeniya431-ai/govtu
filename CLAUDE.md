@@ -45,7 +45,11 @@ Quick start:
 ## Content rules (most important)
 - **Language:** Gujarati first. Put the English term in brackets the first time,
   e.g. "ટકાવારી (Percentage)". English grammar pages explain in Gujarati, examples in English.
-- **Short.** Every topic page has exactly this shape:
+- **Beginner level (user decision 2026-12-15):** the reader may not know any basic word (અપૂર્ણાંક, પ્રાકૃતિક સંખ્યા, n, %).
+  Every page starts with "આ શું છે?" that explains, in everyday Gujarati with a daily-life example, every term the
+  page uses — before any formula. Each formula is shown first with a tiny example the reader can check by hand.
+  `maths/00-basics` ("શરૂઆત — ગણિતના મૂળ શબ્દો") is the glossary of basic maths words.
+- **Short.** Every topic page has exactly this shape (after "આ શું છે?"):
   1. નિયમ / સૂત્ર (Rule / formula) — 2 to 5 lines.
   2. ટ્રિક (Trick) — the shortcut. Add a small diagram (inline SVG) when it helps:
      direction, blood relation, Venn, seating, clock, dice.
