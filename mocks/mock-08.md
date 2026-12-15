@@ -44,13 +44,13 @@ All questions are original (written for this site).
   answer: C
   reason: "√121 = 11; 2 દશાંશ અંક → 1 અંક"
 - section: maths
-  topic: maths/number-system
+  topic: maths/unit-digit
   question: "9⁹⁹ × 4⁹⁸ નો એકમનો અંક = ?"
   options: ["4", "6", "1", "9"]
   answer: A
   reason: "9 એકી ઘાત → 9; 4 બેકી ઘાત → 6; 9 × 6 = 54 → 4"
 - section: maths
-  topic: maths/number-system
+  topic: maths/divisibility
   question: "નીચેનામાંથી કઈ સંખ્યા 15 વડે ભાગ જાય?"
   options: ["3415", "3425", "3445", "3405"]
   answer: D

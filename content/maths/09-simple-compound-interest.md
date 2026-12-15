@@ -2,7 +2,7 @@
 title_gu: સાદું અને ચક્રવૃદ્ધિ વ્યાજ
 title_en: Simple and Compound Interest
 section: maths
-order: 7
+order: 9
 marks_weight: 2
 ---
 

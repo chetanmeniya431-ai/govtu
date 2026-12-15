@@ -44,7 +44,7 @@ All questions are original (written for this site).
   answer: C
   reason: "16⅔% = 1/6; 726 ÷ 6 = 121"
 - section: maths
-  topic: maths/number-system
+  topic: maths/unit-digit
   question: "3⁶⁵ નો એકમનો અંક = ?"
   options: ["9", "3", "7", "1"]
   answer: B
@@ -56,7 +56,7 @@ All questions are original (written for this site).
   answer: A
   reason: "છેલ્લો 4 → 4; 85 એ 64 અને 125 વચ્ચે → 4 → 44"
 - section: maths
-  topic: maths/number-system
+  topic: maths/divisibility
   question: "નીચેનામાંથી કઈ સંખ્યા 36 વડે ભાગ જાય?"
   options: ["2430", "2346", "2350", "2340"]
   answer: D

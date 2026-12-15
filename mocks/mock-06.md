@@ -50,7 +50,7 @@ All questions are original (written for this site).
   answer: C
   reason: "25 − 20 + (25 × −20)/100 = 0"
 - section: maths
-  topic: maths/number-system
+  topic: maths/unit-digit
   question: "12³⁴ + 13³⁴ નો એકમનો અંક = ?"
   options: ["3", "5", "7", "1"]
   answer: A

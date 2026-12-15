@@ -2,7 +2,7 @@
 title_gu: ભાગીદારી
 title_en: Partnership
 section: maths
-order: 9
+order: 11
 marks_weight: 1
 ---
 

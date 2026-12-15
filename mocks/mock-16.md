@@ -86,11 +86,11 @@ All questions are original (written for this site). Reasoning 60 · Maths 30 · 
 - {section: maths, topic: maths/mixture-alligation, question: "10 રૂ. અને 14 રૂ.ની વસ્તુ કયા ગુણોત્તરમાં કે મિશ્રણ 11 રૂ. થાય?", options: ["3:1", "1:3", "2:1", "1:2"], answer: A, reason: "(14 − 11) : (11 − 10)"}
 - {section: maths, topic: maths/ages, question: "ઉંમર 5 : 4; 6 વર્ષ પછી 6 : 5. મોટાની હાલની ઉંમર?", options: ["30", "24", "36", "25"], answer: A, reason: "x = 6"}
 - {section: maths, topic: maths/partnership, question: "A, B, C ની મૂડી 1 : 2 : 3; નફો 6000. C?", options: ["2000", "1000", "3000", "1500"], answer: C, reason: "6000 × 3/6"}
-- {section: maths, topic: maths/number-system, question: "3 આંકડાની સૌથી નાની સંખ્યા જે 13 વડે ભાગ જાય?", options: ["104", "117", "100", "108"], answer: A, reason: "100 ÷ 13 શેષ 9 → 100 + 4"}
+- {section: maths, topic: maths/divisibility, question: "3 આંકડાની સૌથી નાની સંખ્યા જે 13 વડે ભાગ જાય?", options: ["104", "117", "100", "108"], answer: A, reason: "100 ÷ 13 શેષ 9 → 100 + 4"}
 - {section: maths, topic: maths/simplification, question: "48 ÷ 12 × 2 + 3 − 1 = ?", options: ["4", "10", "12", "6"], answer: B, reason: "8 + 3 − 1"}
 - {section: maths, topic: maths/roots-surds, question: "√(20 − √(20 − …)) = ?", options: ["4", "5", "20", "2"], answer: A, reason: "4 × 5, − → નાનો"}
 - {section: maths, topic: maths/percentage, question: "એક સંખ્યામાં 20% વધારો કરતાં 72 મળે. સંખ્યા?", options: ["57.6", "86.4", "60", "50"], answer: C, reason: "72 × 100 ÷ 120"}
-- {section: maths, topic: maths/number-system, question: "8³⁵ નો એકમનો અંક?", options: ["8", "4", "2", "6"], answer: C, reason: "35 ÷ 4 શેષ 3"}
+- {section: maths, topic: maths/unit-digit, question: "8³⁵ નો એકમનો અંક?", options: ["8", "4", "2", "6"], answer: C, reason: "35 ÷ 4 શેષ 3"}
 - {section: maths, topic: maths/data-interpretation, question: "કોષ્ટક: છોકરા 60, છોકરી 40. છોકરી કુલના કેટલા %?", options: ["40%", "60%", "66⅔%", "33⅓%"], answer: A, reason: "40 ÷ 100"}
 - {section: maths, topic: maths/algebra, question: "x + 1/x = 3 હોય તો x³ + 1/x³ = ?", options: ["27", "24", "21", "18"], answer: D, reason: "27 − 9"}
 - {section: maths, topic: maths/roots-surds, question: "√1764 = ?", options: ["42", "48", "38", "52"], answer: A, reason: "છેલ્લો 4 → 2/8; 17 → 4; 17 < 20 → 42"}

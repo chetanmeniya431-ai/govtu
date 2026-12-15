@@ -82,7 +82,7 @@ Quick start:
 ### Speed tricks (no separate section)
 Decision 2026-12-01: there is no separate speed section. Each calculation / reasoning trick sits at the end of the
 "ટ્રિક" part of the chapter it helps, under "ઝડપી ગણતરી ટ્રિક" / "ઝડપી ટ્રિક":
-divisibility + unit digit → maths/number-system · multiplication, decimals, 9-check, approximation → maths/simplification ·
+divisibility → maths/divisibility · unit digit → maths/unit-digit (own beginner pages) · multiplication, decimals, 9-check, approximation → maths/simplification ·
 squares, square/cube roots → maths/roots-surds · fraction ↔ percent → maths/percentage ·
 series patterns + primes → reasoning/number-series · alphabet positions → reasoning/letter-series (+ coding) ·
 clock / calendar shortcuts → reasoning/clock, reasoning/calendar. The printable `content/cheat-sheet.md` stays.

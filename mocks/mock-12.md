@@ -86,16 +86,16 @@ All questions are original (written for this site). Reasoning 60 · Maths 30 · 
 - {section: maths, topic: maths/mixture-alligation, question: "12 રૂ. અને 18 રૂ./કિલો ની વસ્તુ 1 : 1 માં ભેળવી. મિશ્રણની કિંમત?", options: ["15", "14", "16", "30"], answer: A, reason: "સરખા ભાગ → સાદી સરેરાશ"}
 - {section: maths, topic: maths/ages, question: "A અને B ની ઉંમરનો સરવાળો 60, A 10 વર્ષ મોટો. A?", options: ["30", "35", "25", "40"], answer: B, reason: "(60 + 10) ÷ 2"}
 - {section: maths, topic: maths/partnership, question: "A : B નફો 3 : 5, કુલ 16000. B?", options: ["6000", "10000", "8000", "12000"], answer: B, reason: "2000 × 5"}
-- {section: maths, topic: maths/number-system, question: "ત્રણ આંકડાની સૌથી મોટી સંખ્યા જે 7 વડે ભાગ જાય?", options: ["994", "997", "991", "999"], answer: A, reason: "999 ÷ 7 શેષ 5 → 999 − 5"}
+- {section: maths, topic: maths/divisibility, question: "ત્રણ આંકડાની સૌથી મોટી સંખ્યા જે 7 વડે ભાગ જાય?", options: ["994", "997", "991", "999"], answer: A, reason: "999 ÷ 7 શેષ 5 → 999 − 5"}
 - {section: maths, topic: maths/simplification, question: "450 ના 2/3 ના 3/5 = ?", options: ["180", "200", "150", "270"], answer: A, reason: "300 × 3/5"}
 - {section: maths, topic: maths/roots-surds, question: "√(72 − √(72 − …)) = ?", options: ["9", "8", "72", "6"], answer: B, reason: "8 × 9, − → નાનો"}
 - {section: maths, topic: maths/percentage, question: "25 એ 125 ના કેટલા ટકા?", options: ["20%", "25%", "5%", "80%"], answer: A, reason: "1/5"}
-- {section: maths, topic: maths/number-system, question: "2⁹⁹ નો એકમનો અંક?", options: ["2", "4", "8", "6"], answer: C, reason: "99 ÷ 4 શેષ 3 → 8"}
+- {section: maths, topic: maths/unit-digit, question: "2⁹⁹ નો એકમનો અંક?", options: ["2", "4", "8", "6"], answer: C, reason: "99 ÷ 4 શેષ 3 → 8"}
 - {section: maths, topic: maths/data-interpretation, question: "માસિક બજેટ 25000; પાઇ ચાર્ટમાં ભાડું 30%. ભાડું?", options: ["7500", "7000", "8000", "7250"], answer: A, reason: "25000 × 0.3"}
 - {section: maths, topic: maths/algebra, question: "3x + 2 = 2x + 9 → x = ?", options: ["7", "11", "9", "5"], answer: A, reason: "x = 9 − 2"}
 - {section: maths, topic: maths/roots-surds, question: "√5184 = ?", options: ["72", "78", "68", "82"], answer: A, reason: "છેલ્લો 4 → 2/8; 51 → 7; 51 < 56 → 72"}
 - {section: maths, topic: maths/simplification, question: "0.9 × 0.09 = ?", options: ["0.81", "0.081", "0.0081", "8.1"], answer: B, reason: "81, 3 દશાંશ"}
-- {section: maths, topic: maths/number-system, question: "7★42 ને 9 વડે ભાગ જાય તો ★ = ?", options: ["4", "5", "6", "3"], answer: B, reason: "7 + 4 + 2 = 13 → 18 માટે 5"}
+- {section: maths, topic: maths/divisibility, question: "7★42 ને 9 વડે ભાગ જાય તો ★ = ?", options: ["4", "5", "6", "3"], answer: B, reason: "7 + 4 + 2 = 13 → 18 માટે 5"}
 - {section: maths, topic: maths/roots-surds, question: "95² = ?", options: ["9025", "9125", "9015", "8925"], answer: A, reason: "9 × 10 = 90 | 25"}
 - {section: english, topic: english/tenses, question: "Every morning she ___ for a walk.", options: ["goes", "went", "is going", "has gone"], answer: A, reason: "Every morning → Simple Present"}
 - {section: english, topic: english/tenses, question: "He ___ in Mumbai for ten years and still lives there.", options: ["lived", "has lived", "lives", "had lived"], answer: B, reason: "for + હજુ ચાલુ → Present Perfect"}

@@ -90,7 +90,7 @@ All questions are original (written for this site). Reasoning 60 · Maths 30 · 
 - {section: maths, topic: maths/simplification, question: "1/2 + 1/3 + 1/6 = ?", options: ["1/11", "3/11", "1", "5/6"], answer: C, reason: "3/6 + 2/6 + 1/6"}
 - {section: maths, topic: maths/roots-surds, question: "√0.0049 = ?", options: ["0.7", "0.007", "7", "0.07"], answer: D, reason: "√49 = 7; 4 → 2 દશાંશ"}
 - {section: maths, topic: maths/percentage, question: "ચૂંટણીમાં વિજેતાને 60% મત મળ્યા અને 400 મતે જીત્યો. કુલ મત?", options: ["2000", "1000", "2400", "4000"], answer: A, reason: "60 − 40 = 20% = 400"}
-- {section: maths, topic: maths/number-system, question: "9⁶² નો એકમનો અંક?", options: ["9", "1", "3", "7"], answer: B, reason: "બેકી ઘાત → 1"}
+- {section: maths, topic: maths/unit-digit, question: "9⁶² નો એકમનો અંક?", options: ["9", "1", "3", "7"], answer: B, reason: "બેકી ઘાત → 1"}
 - {section: maths, topic: maths/data-interpretation, question: "બાર ચાર્ટ: A = 120, B = 80. A એ B કરતાં કેટલા % વધુ?", options: ["40%", "33⅓%", "50%", "60%"], answer: C, reason: "40 ÷ 80"}
 - {section: maths, topic: maths/simplification, question: "ab = 6 હોય તો (a + b)² − (a − b)² = ?", options: ["12", "36", "6", "24"], answer: D, reason: "4ab"}
 - {section: maths, topic: maths/roots-surds, question: "√6084 = ?", options: ["72", "78", "82", "68"], answer: B, reason: "છેલ્લો 4 → 2/8; 60 → 7; 60 ≥ 56 → 78"}

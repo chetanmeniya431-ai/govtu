@@ -2,7 +2,7 @@
 title_gu: લ.સા.અ. અને ગુ.સા.અ.
 title_en: LCM and HCF
 section: maths
-order: 2
+order: 4
 marks_weight: 2
 ---
 

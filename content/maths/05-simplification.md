@@ -2,7 +2,7 @@
 title_gu: સાદુંરૂપ (BODMAS) અને ઝડપી ગણતરી
 title_en: Simplification (BODMAS) and Fast Calculation
 section: maths
-order: 3
+order: 5
 marks_weight: 2
 ---
 

@@ -86,17 +86,17 @@ All questions are original (written for this site). Reasoning 60 · Maths 30 · 
 - {section: maths, topic: maths/mixture-alligation, question: "30 રૂ./લિટરના 40 લિટર દૂધમાં કેટલું પાણી ઉમેરવું કે મિશ્રણ 24 રૂ./લિટર થાય?", options: ["8", "5", "16", "10"], answer: D, reason: "દૂધ : પાણી = 24 : 6 = 4 : 1 → 10"}
 - {section: maths, topic: maths/ages, question: "પિતા અને પુત્રની હાલની ઉંમરનો સરવાળો 50. 5 વર્ષ પહેલાં પિતા પુત્ર કરતાં 4 ગણા. પુત્ર હાલ?", options: ["13", "10", "15", "12"], answer: A, reason: "45 − s = 4(s − 5) → s = 13"}
 - {section: maths, topic: maths/partnership, question: "A 5000 આખું વર્ષ; B 3 મહિના પછી 8000 સાથે જોડાયો. ગુણોત્તર?", options: ["6:5", "5:6", "5:8", "3:4"], answer: B, reason: "60 : 72"}
-- {section: maths, topic: maths/number-system, question: "પ્રથમ 25 એકી સંખ્યાનો સરવાળો?", options: ["650", "600", "625", "576"], answer: C, reason: "25²"}
+- {section: maths, topic: maths/unit-digit, question: "પ્રથમ 25 એકી સંખ્યાનો સરવાળો?", options: ["650", "600", "625", "576"], answer: C, reason: "25²"}
 - {section: maths, topic: maths/simplification, question: "2.5 × 4 ÷ 0.5 = ?", options: ["5", "2", "50", "20"], answer: D, reason: "10 ÷ 0.5"}
 - {section: maths, topic: maths/roots-surds, question: "√50 × √2 = ?", options: ["10", "25", "100", "5√2"], answer: A, reason: "√100"}
 - {section: maths, topic: maths/percentage, question: "x એ y ના 25% અને y એ z ના 20%. x એ z ના કેટલા %?", options: ["45%", "5%", "50%", "4%"], answer: B, reason: "1/4 × 1/5 = 1/20"}
-- {section: maths, topic: maths/number-system, question: "6⁹⁹ + 5⁹⁹ નો એકમનો અંક?", options: ["0", "6", "1", "5"], answer: C, reason: "6 + 5 = 11"}
+- {section: maths, topic: maths/unit-digit, question: "6⁹⁹ + 5⁹⁹ નો એકમનો અંક?", options: ["0", "6", "1", "5"], answer: C, reason: "6 + 5 = 11"}
 - {section: maths, topic: maths/data-interpretation, question: "બજેટ 3600; પાઇ ચાર્ટમાં 120° નો ભાગ?", options: ["1000", "1080", "1320", "1200"], answer: D, reason: "120/360 = 1/3"}
 - {section: maths, topic: maths/algebra, question: "a = 2, b = 3 હોય તો a² + b² + 2ab = ?", options: ["25", "13", "36", "19"], answer: A, reason: "(a + b)²"}
 - {section: maths, topic: maths/roots-surds, question: "53² = ?", options: ["2709", "2809", "2909", "2819"], answer: B, reason: "25 + 3 = 28 | 09"}
 - {section: maths, topic: maths/percentage, question: "6.25 × 16 = ?", options: ["1000", "10", "100", "106"], answer: C, reason: "6.25 = 100/16"}
-- {section: maths, topic: maths/number-system, question: "કઈ સંખ્યા 4 વડે ભાગ જાય?", options: ["1342", "1346", "1350", "1348"], answer: D, reason: "છેલ્લા 2 અંક 48"}
-- {section: maths, topic: maths/number-system, question: "12 × 13 × 14 × 15 નો એકમનો અંક?", options: ["0", "2", "4", "6"], answer: A, reason: "5 × બેકી = 0"}
+- {section: maths, topic: maths/divisibility, question: "કઈ સંખ્યા 4 વડે ભાગ જાય?", options: ["1342", "1346", "1350", "1348"], answer: D, reason: "છેલ્લા 2 અંક 48"}
+- {section: maths, topic: maths/unit-digit, question: "12 × 13 × 14 × 15 નો એકમનો અંક?", options: ["0", "2", "4", "6"], answer: A, reason: "5 × બેકી = 0"}
 - {section: english, topic: english/tenses, question: "Water ___ at 100 °C.", options: ["boils", "boiled", "is boiling", "has boiled"], answer: A, reason: "કાયમી હકીકત"}
 - {section: english, topic: english/tenses, question: "They ___ dinner when the guests arrived.", options: ["had", "were having", "are having", "have had"], answer: B, reason: "Past Continuous"}
 - {section: english, topic: english/articles, question: "He is ___ university professor.", options: ["an", "a", "the", "no article"], answer: B, reason: "'યુ' ઉચ્ચાર"}

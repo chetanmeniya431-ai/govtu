@@ -2,7 +2,7 @@
 title_gu: સમય અને કામ
 title_en: Time and Work
 section: maths
-order: 13
+order: 15
 marks_weight: 2
 ---
 

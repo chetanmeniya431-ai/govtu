@@ -44,13 +44,13 @@ All questions are original (written for this site).
   answer: A
   reason: "7 × 8 = 56, પાછળ 25"
 - section: maths
-  topic: maths/number-system
+  topic: maths/unit-digit
   question: "4⁹⁹ + 6⁹⁹ નો એકમનો અંક = ?"
   options: ["4", "6", "0", "2"]
   answer: C
   reason: "4 ની એકી ઘાત → 4; 6 → 6; 4 + 6 = 10 → 0"
 - section: maths
-  topic: maths/number-system
+  topic: maths/divisibility
   question: "123456 નીચેનામાંથી કઈ સંખ્યા વડે ભાગ જાય?"
   options: ["9", "24", "11", "7"]
   answer: B

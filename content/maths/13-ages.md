@@ -2,7 +2,7 @@
 title_gu: ઉંમરના દાખલા
 title_en: Problems on Ages
 section: maths
-order: 11
+order: 13
 marks_weight: 1
 ---
 

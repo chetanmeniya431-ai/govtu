@@ -2,7 +2,7 @@
 title_gu: સમાંતર શ્રેણી
 title_en: Arithmetic Progression
 section: maths
-order: 22
+order: 24
 marks_weight: 1
 ---
 

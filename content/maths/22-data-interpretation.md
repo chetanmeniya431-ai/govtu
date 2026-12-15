@@ -2,7 +2,7 @@
 title_gu: માહિતીનું અર્થઘટન (કોષ્ટક, આલેખ)
 title_en: Data Interpretation (Table, Bar, Pie)
 section: maths
-order: 20
+order: 22
 marks_weight: 2
 ---
 

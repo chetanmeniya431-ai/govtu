@@ -32,7 +32,7 @@ All questions are original (written for this site).
   answer: A
   reason: "1000 આધાર: 999 − 1 = 998 | 001 (3 અંક) → 998001"
 - section: maths
-  topic: maths/number-system
+  topic: maths/unit-digit
   question: "7¹⁰⁰ ને 5 વડે ભાગતાં શેષ કેટલી વધે?"
   options: ["0", "1", "2", "4"]
   answer: B
@@ -50,7 +50,7 @@ All questions are original (written for this site).
   answer: A
   reason: "a² − b² = (85 − 15)(85 + 15) = 70 × 100"
 - section: maths
-  topic: maths/number-system
+  topic: maths/divisibility
   question: "1001 કઈ સંખ્યાઓ વડે ભાગ જાય?"
   options: ["ફક્ત 7", "ફક્ત 11", "7, 11 અને 13", "ફક્ત 13"]
   answer: C

@@ -2,7 +2,7 @@
 title_gu: સરેરાશ
 title_en: Average
 section: maths
-order: 10
+order: 12
 marks_weight: 2
 ---
 

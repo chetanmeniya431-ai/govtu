@@ -2,7 +2,7 @@
 title_gu: નફો, ખોટ અને વળતર
 title_en: Profit, Loss and Discount
 section: maths
-order: 6
+order: 8
 marks_weight: 3
 ---
 

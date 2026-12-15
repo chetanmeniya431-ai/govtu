@@ -2,7 +2,7 @@
 title_gu: ઝડપ, સમય અને અંતર
 title_en: Speed, Time and Distance
 section: maths
-order: 15
+order: 17
 marks_weight: 2
 ---
 

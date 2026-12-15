@@ -2,7 +2,7 @@
 title_gu: બીજગણિત (અક્ષરવાળું ગણિત)
 title_en: Basic Algebra
 section: maths
-order: 21
+order: 23
 marks_weight: 2
 ---
 
