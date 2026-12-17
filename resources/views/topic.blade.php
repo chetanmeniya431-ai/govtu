@@ -4,7 +4,6 @@
     <div class="mt-2 flex flex-wrap items-start justify-between gap-3">
         <h1 class="text-2xl font-bold">{{ $topic->title_gu }}
             <span class="block text-base font-normal text-gray-500">{{ $topic->title_en }}</span></h1>
-        <livewire:revision-toggle :topic-id="$topic->id" />
     </div>
 
     <article class="content mt-6 rounded-lg border border-gray-200 bg-white p-4 shadow-sm sm:p-6">

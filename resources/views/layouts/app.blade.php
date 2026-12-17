@@ -26,7 +26,7 @@
             <nav class="space-y-1 text-sm">
                 <a href="{{ route('cheat-sheet') }}" class="block rounded-md px-2 py-1.5 font-medium hover:bg-emerald-50">📄 ચીટ શીટ (Cheat sheet)</a>
                 <a href="{{ route('mocks') }}" class="block rounded-md px-2 py-1.5 font-medium hover:bg-emerald-50">⏱ મોક ટેસ્ટ (Mock test)</a>
-                <a href="{{ route('revision') }}" class="block rounded-md px-2 py-1.5 font-medium hover:bg-emerald-50">🔁 ફરી વાંચો (Revise)</a>
+                <a href="{{ route('revision') }}" class="block rounded-md px-2 py-1.5 font-medium hover:bg-emerald-50">🔁 છેલ્લી રિવિઝન (Revision)</a>
                 <div class="my-3 border-t border-gray-100"></div>
                 @foreach ($navSections as $s)
                     <div x-data="{ open: @js($currentSection === $s['slug']) }">

@@ -6,45 +6,55 @@ order: 6
 marks_weight: 2
 ---
 
+## આ શું છે?
+- **Synonym (સમાનાર્થી)** = **સરખા અર્થવાળો** શબ્દ. Big = Large (બંનેનો અર્થ "મોટું").
+- **Antonym (વિરુદ્ધાર્થી)** = **ઊંધા અર્થવાળો** શબ્દ. Big ↔ Small.
+- **Prefix (ઉપસર્ગ)** = શબ્દની **આગળ** જોડાતો નાનો ટુકડો, જે અર્થ બદલે: **un**happy = ખુશ નહીં.
+
 ## નિયમ / સૂત્ર
-- **Synonym** = સમાન અર્થ · **Antonym** = વિરુદ્ધ અર્થ
-- ઉપસર્ગ (Prefix) થી વિરુદ્ધ શબ્દ: **un-** (happy → unhappy), **in-/im-** (possible → impossible), **dis-** (honest → dishonest)
+- પ્રશ્નમાં "Synonym" લખ્યું હોય → **સરખો** અર્થ શોધો · "Antonym" → **ઊંધો** અર્થ.
+- **Prefix થી ઊંધો શબ્દ બને:**
+  - **un-:** happy → unhappy, kind → unkind
+  - **in- / im-:** possible → impossible, correct → incorrect
+  - **dis-:** honest → dishonest, agree → disagree
 
 ## ટ્રિક
-| શબ્દ | Synonym | Antonym |
+**સામાન્ય શબ્દો:**
+
+| શબ્દ (અર્થ) | Synonym | Antonym |
 |---|---|---|
-| Brave | Courageous | Cowardly |
-| Ancient | Old | Modern |
-| Abundant | Plenty | Scarce |
-| Begin | Commence | End |
-| Huge | Enormous | Tiny |
-| Rapid | Fast | Slow |
-| Victory | Triumph | Defeat |
-| Generous | Kind | Mean |
-| Permanent | Lasting | Temporary |
-| Humble | Modest | Proud |
+| Brave (બહાદુર) | Courageous | Cowardly |
+| Ancient (પ્રાચીન) | Old | Modern |
+| Abundant (પુષ્કળ) | Plenty | Scarce |
+| Begin (શરૂ કરવું) | Commence | End |
+| Huge (વિશાળ) | Enormous | Tiny |
+| Rapid (ઝડપી) | Fast | Slow |
+| Victory (જીત) | Triumph | Defeat |
+| Generous (ઉદાર) | Kind | Mean |
+| Permanent (કાયમી) | Lasting | Temporary |
+| Humble (નમ્ર) | Modest | Proud |
 
 **અઘરા શબ્દો (Harder words):**
 
-| Word | Meaning / Synonym | Antonym |
+| શબ્દ | અર્થ / Synonym | Antonym |
 |---|---|---|
-| Altruistic | Selfless, generous | Selfish |
-| Sagacious | Wise | Foolish |
-| Intrepid | Fearless | Timid |
-| Inquisitive | Curious | Indifferent |
-| Benevolent | Kind | Cruel |
-| Candid | Frank | Secretive |
-| Frugal | Thrifty | Wasteful |
-| Obstinate | Stubborn | Flexible |
-| Opposite | Contrary | **Analogous** (similar) |
+| Altruistic | નિઃસ્વાર્થ (Selfless, generous) | Selfish |
+| Sagacious | બુદ્ધિશાળી (Wise) | Foolish |
+| Intrepid | નિડર (Fearless) | Timid |
+| Inquisitive | જિજ્ઞાસુ (Curious) | Indifferent |
+| Benevolent | દયાળુ (Kind) | Cruel |
+| Candid | સ્પષ્ટવક્તા (Frank) | Secretive |
+| Frugal | કરકસરિયું (Thrifty) | Wasteful |
+| Obstinate | જિદ્દી (Stubborn) | Flexible |
+| Opposite | વિરુદ્ધ (Contrary) | **Analogous** (સરખું) |
 
-**દૂર કરવાની રીત:** Synonym પૂછ્યો હોય તો પહેલાં વિરુદ્ધ અર્થવાળો વિકલ્પ કાઢો (અને ઊલટું).
+**દૂર કરવાની રીત:** Synonym પૂછ્યો હોય તો પહેલાં **ઊંધા અર્થવાળો** વિકલ્પ કાઢો (Antonym માં ઊલટું). પરીક્ષક ઘણી વાર ઊંધો શબ્દ વિકલ્પમાં મૂકીને છેતરે છે.
 
 ## ઉદાહરણ
 **ઉદાહરણ 1:** Synonym of "Huge"?
-- Huge = ખૂબ મોટું
+- Huge = ખૂબ મોટું → સરખો અર્થ
 - **Enormous**
 
 **ઉદાહરણ 2:** Antonym of "Permanent"?
-- Permanent = કાયમી → વિરુદ્ધ કામચલાઉ
+- Permanent = કાયમી → ઊંધું = કામચલાઉ
 - **Temporary**

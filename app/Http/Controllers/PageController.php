@@ -4,7 +4,6 @@ namespace App\Http\Controllers;
 
 use App\Models\Mock;
 use App\Models\MockAttempt;
-use App\Models\Revision;
 use App\Models\Topic;
 use App\Services\ContentParser;
 use App\Support\CurrentUser;
@@ -50,12 +49,18 @@ class PageController extends Controller
         return view('cheat-sheet', ['html' => $html]);
     }
 
-    public function revision()
+    public function revision(ContentParser $parser, ?string $section = null)
     {
-        $items = Revision::with('topic')->where('user_id', CurrentUser::get()->id)->latest()->get()
-            ->filter(fn ($r) => $r->topic);
+        $sections = collect(config('tutor.sections'))->where('marks', '>', 0)->values();
+        $meta = $section ? $sections->firstWhere('slug', $section) : null;
+        abort_if($section && ! $meta, 404);
+        $html = null;
+        if ($meta) {
+            $path = config('tutor.content_path')."/revision-{$section}.md";
+            $html = Cache::remember("revision:{$section}:".filemtime($path), 3600, fn () => $parser->parseFile($path)['html']);
+        }
 
-        return view('revision', ['items' => $items, 'sections' => collect(config('tutor.sections'))->keyBy('slug')]);
+        return view('revision', compact('sections', 'meta', 'html'));
     }
 
     public function mocks()

@@ -3,7 +3,6 @@
 namespace Tests\Feature;
 
 use App\Livewire\MockTest;
-use App\Livewire\RevisionToggle;
 use App\Models\Mock;
 use App\Models\MockAttempt;
 use App\Models\Topic;
@@ -44,14 +43,16 @@ class TutorTest extends TestCase
         $this->get('/maths/does-not-exist')->assertNotFound();
     }
 
-    public function test_revision_toggle_lists_topic(): void
+    public function test_revision_pages_cover_every_topic(): void
     {
-        $topic = Topic::where('slug', 'syllogism')->firstOrFail();
-        Livewire::test(RevisionToggle::class, ['topicId' => $topic->id])->call('toggle')->assertSet('marked', true);
-        $this->get('/revision')->assertSee($topic->title_gu);
-        Livewire::test(RevisionToggle::class, ['topicId' => $topic->id])->call('toggle')->assertSet('marked', false);
-        $this->assertSame(0, \App\Models\Revision::count());
-        $this->get('/revision')->assertSee('હજુ કોઈ વિષય માર્ક નથી');
+        $this->get('/revision')->assertOk();
+        foreach (['maths', 'reasoning', 'english', 'gujarati'] as $section) {
+            $res = $this->get('/revision/'.$section)->assertOk();
+            foreach (Topic::where('section', $section)->where('order', '>', 0)->get() as $t) {
+                $res->assertSee('href="/'.$t->section.'/'.$t->slug.'"', false);
+            }
+        }
+        $this->get('/revision/strategy')->assertNotFound();
     }
 
     public function test_mock_scoring_uses_negative_marking_and_links_wrong_answers(): void

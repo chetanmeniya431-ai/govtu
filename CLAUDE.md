@@ -48,7 +48,8 @@ Quick start:
 - **Beginner level (user decision 2026-12-15):** the reader may not know any basic word (અપૂર્ણાંક, પ્રાકૃતિક સંખ્યા, n, %).
   Every page starts with "આ શું છે?" that explains, in everyday Gujarati with a daily-life example, every term the
   page uses — before any formula. Each formula is shown first with a tiny example the reader can check by hand.
-  `maths/00-basics` ("શરૂઆત — ગણિતના મૂળ શબ્દો") is the glossary of basic maths words.
+  Each section has a `00-basics` glossary page ("શરૂઆત — … મૂળ શબ્દો"): maths, reasoning, english, gujarati
+  (applied to all four sections on 2026-12-16).
 - **Short.** Every topic page has exactly this shape (after "આ શું છે?"):
   1. નિયમ / સૂત્ર (Rule / formula) — 2 to 5 lines.
   2. ટ્રિક (Trick) — the shortcut. Add a small diagram (inline SVG) when it helps:
@@ -75,7 +76,9 @@ Quick start:
 3. ~~Practice MCQs on topic pages~~ — removed on user request (2026-12-01); mocks only.
 4. **Mock test mode** — timed 120-question test from `mocks/`, −0.25 marking,
    result per section, and a link from each wrong answer to its topic page.
-5. **Revision list** — the user marks topics as "revise again"; one page lists them.
+5. **Last-minute revision** (user decision 2026-12-17, replaced the "mark for revision" list) — `/revision/{section}`
+   renders `content/revision-{maths,reasoning,english,gujarati}.md`: every topic of the section in a few lines
+   (key formulas, rules, tricks), each heading linking to its topic page. Update it when a topic page changes.
 
 ## Topic list
 
