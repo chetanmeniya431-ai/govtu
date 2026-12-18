@@ -4,7 +4,8 @@
 A short tutorial website in Gujarati for the GSSSB Class-3 Combined Prelim exam
 (Notice 468/2026-27, copy in `docs/source/GSSSB_202627_468.pdf`).
 It covers only the fixed-syllabus sections: Reasoning, Maths, English and Gujarati.
-That is 120 of the 150 marks. General Awareness is skipped on purpose.
+That is 120 of the 150 marks. General Awareness was skipped at first; a short GK section (`content/gk/`)
+was added on user request on 2026-12-18 (see section 7 of the topic list).
 Each topic should take 10–15 minutes to read. No calculator is allowed in the exam,
 so mental-maths tricks are a core part of the site.
 
@@ -16,7 +17,7 @@ It is tracked in Nirmantra as opportunity/project slug `gsssb-prelim-tutor`.
 |---|---|
 | Reasoning | 60 |
 | Quantitative Aptitude (Maths) | 30 |
-| General Awareness & Current Affairs | 30 (NOT covered) |
+| General Awareness & Current Affairs | 30 (short GK section) |
 | English | 15 |
 | Gujarati | 15 |
 
@@ -77,7 +78,7 @@ Quick start:
 4. **Mock test mode** — timed 120-question test from `mocks/`, −0.25 marking,
    result per section, and a link from each wrong answer to its topic page.
 5. **Last-minute revision** (user decision 2026-12-17, replaced the "mark for revision" list) — `/revision/{section}`
-   renders `content/revision-{maths,reasoning,english,gujarati}.md`: every topic of the section in a few lines
+   renders `content/revision-{maths,reasoning,english,gujarati,gk}.md`: every topic of the section in a few lines
    (key formulas, rules, tricks), each heading linking to its topic page. Update it when a topic page changes.
 
 ## Topic list
@@ -114,6 +115,12 @@ jumbled sentences, reading comprehension. (Added after the real-paper check, see
 સંધિ, સમાસ, અલંકાર, છંદ, જોડણી, રૂઢિપ્રયોગ, કહેવત, શબ્દસમૂહ માટે એક શબ્દ,
 સમાનાર્થી / વિરોધી શબ્દ, વાક્યના પ્રકાર, વિભક્તિ, કૃદંત,
 કર્તરિ-કર્મણિ-ભાવે-પ્રેરક પ્રયોગ, વાક્યશુદ્ધિ, ગદ્યાર્થગ્રહણ, વહીવટી પારિભાષિક શબ્દો (ગુજરાતી ↔ English).
+
+### 7. સામાન્ય જ્ઞાન (GK — 30 marks, added 2026-12-18)
+Only the most-asked facts, as short tables: Gujarat history, culture, geography; Indian history,
+constitution, geography; economy and schemes; general science and space; computer basics;
+sports / awards / important days; current affairs (`11-vartaman-pravaho`, state as of Dec 2026 —
+refresh it before each exam, verify every fact from 2+ sources). Mock papers have no GK questions yet.
 
 ### 6. પરીક્ષા વ્યૂહરચના (Exam strategy)
 Time plan per section, order to attack sections, when to guess under −0.25

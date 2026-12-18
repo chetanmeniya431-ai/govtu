@@ -46,7 +46,7 @@ class TutorTest extends TestCase
     public function test_revision_pages_cover_every_topic(): void
     {
         $this->get('/revision')->assertOk();
-        foreach (['maths', 'reasoning', 'english', 'gujarati'] as $section) {
+        foreach (['maths', 'reasoning', 'english', 'gujarati', 'gk'] as $section) {
             $res = $this->get('/revision/'.$section)->assertOk();
             foreach (Topic::where('section', $section)->where('order', '>', 0)->get() as $t) {
                 $res->assertSee('href="/'.$t->section.'/'.$t->slug.'"', false);
