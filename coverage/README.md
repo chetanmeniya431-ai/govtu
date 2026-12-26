@@ -19,6 +19,21 @@
 | 15 | Full Prelim | 120 | 120 | 100% |
 | 16 | Full Prelim | 120 | 120 | 100% ✔ (stop rule met) |
 
+## Technical Assistant (Advt 456/2026-27) — full papers, Part A 90 + Part B 120
+
+| Mock | Questions | Covered on first pass | Result |
+|---|---|---|---|
+| TA 01 | 210 | 209 | 99.5% → fixed |
+| TA 02 | 210 | 208 | 99.0% → fixed |
+| TA 03 | 210 | 206 | 98.1% → fixed |
+| TA 04 | 210 | 206 | 98.1% → fixed |
+| TA 05 | 210 | 204 | 97.1% → fixed |
+
+- **Stop rule not met:** no two TA papers in a row were 100% on the first pass. Every gap found was fixed afterwards.
+- The gaps in papers 04 and 05 were mostly question types in Reasoning and Maths, not missing syllabus lines.
+- Every line of Annexure-I has a page (`content/ta-syllabus.yaml`, checked by `tests/Feature/TaSyllabusTest.php`).
+- No real old paper for this post was found, so there is no independent check yet.
+
 Real paper checks:
 - real-01 (GSSSB Junior Clerk, Advt. 996/2021-22): 43% in scope before fixes → 97% after (not independent).
 

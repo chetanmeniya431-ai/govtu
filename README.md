@@ -1,7 +1,8 @@
 # GSSSB Prelim Tutor (govtu.nirmantra.com)
 
 Short Gujarati tutorials for the GSSSB Class-3 Combined Prelim (Reasoning, Maths, English, Gujarati)
-with timed mock tests (−0.25 marking). Laravel 13 · Livewire · Tailwind · MySQL · Docker.
+with timed mock tests (−0.25 marking), plus a full course for the Technical Assistant, Class-3 exam
+(Advt 456/2026-27) at `/exam/ta`. Laravel 13 · Livewire · Tailwind · MySQL · Docker.
 
 ## Run locally
     cp .env.example .env && docker compose up -d      # → http://localhost:8014

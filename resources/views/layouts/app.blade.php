@@ -1,6 +1,10 @@
 @php
-    $navSections = config('tutor.sections');
-    $navTopics = \App\Models\Topic::orderBy('order')->get(['section', 'slug', 'title_gu', 'order'])->groupBy('section');
+    use App\Support\Exams;
+    $navExam = Exams::current();
+    $navExamMeta = Exams::get($navExam);
+    $navSections = Exams::sections($navExam);
+    $navTopics = \App\Models\Topic::whereIn('section', $navSections->pluck('slug'))->orderBy('order')
+        ->get(['section', 'slug', 'title_gu', 'order'])->groupBy('section');
     $currentSection = request()->route('section');
 @endphp
 <!DOCTYPE html>
@@ -17,18 +21,37 @@
         <button type="button" @click="menu = !menu" class="rounded-md p-1 text-gray-700 hover:bg-gray-100" aria-label="મેનુ (Menu)">
             <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
         </button>
-        <a href="{{ route('home') }}" class="font-bold text-emerald-700">GSSSB પ્રિલિમ ટ્યુટર</a>
+        <a href="{{ route('home') }}" class="font-bold text-emerald-700">GSSSB ટ્યુટર</a>
+        <a href="{{ route('exam', $navExam) }}" class="ml-auto truncate text-xs text-gray-500">{{ $navExamMeta['title_gu'] }}</a>
     </header>
 
     <div class="lg:flex">
         <aside :class="menu ? 'block' : 'hidden'" class="no-print fixed inset-0 top-[53px] z-20 overflow-y-auto border-r border-gray-200 bg-white p-4 lg:sticky lg:top-0 lg:block lg:h-screen lg:w-72 lg:shrink-0">
-            <a href="{{ route('home') }}" class="mb-4 hidden text-lg font-bold text-emerald-700 lg:block">GSSSB પ્રિલિમ ટ્યુટર</a>
+            <a href="{{ route('home') }}" class="mb-3 hidden text-lg font-bold text-emerald-700 lg:block">GSSSB ટ્યુટર</a>
+            {{-- Exam switcher --}}
+            <div class="mb-4 grid grid-cols-2 gap-1 rounded-lg bg-gray-100 p-1 text-xs">
+                @foreach (Exams::all() as $exSlug => $ex)
+                    <a href="{{ route('exam', $exSlug) }}" title="{{ $ex['title_en'] }}"
+                       class="rounded-md px-2 py-1.5 text-center leading-snug {{ $navExam === $exSlug ? 'bg-white font-semibold text-emerald-700 shadow-sm' : 'text-gray-600 hover:text-emerald-700' }}">{{ $exSlug === 'ta' ? 'ટેક્નિકલ આસિસ્ટન્ટ' : 'પ્રિલિમ' }}</a>
+                @endforeach
+            </div>
             <nav class="space-y-1 text-sm">
+                <a href="{{ route('exam', $navExam) }}" class="block rounded-md px-2 py-1.5 font-medium hover:bg-emerald-50">🏠 પરીક્ષા વિશે (Overview)</a>
+                @if ($navExamMeta['syllabus'])
+                    <a href="{{ route('syllabus', $navExam) }}" class="block rounded-md px-2 py-1.5 font-medium hover:bg-emerald-50">✅ અભ્યાસક્રમ ચેકલિસ્ટ (Syllabus)</a>
+                @endif
                 <a href="{{ route('cheat-sheet') }}" class="block rounded-md px-2 py-1.5 font-medium hover:bg-emerald-50">📄 ચીટ શીટ (Cheat sheet)</a>
                 <a href="{{ route('mocks') }}" class="block rounded-md px-2 py-1.5 font-medium hover:bg-emerald-50">⏱ મોક ટેસ્ટ (Mock test)</a>
                 <a href="{{ route('revision') }}" class="block rounded-md px-2 py-1.5 font-medium hover:bg-emerald-50">🔁 છેલ્લી રિવિઝન (Revision)</a>
                 <div class="my-3 border-t border-gray-100"></div>
+                @php($lastPart = null)
                 @foreach ($navSections as $s)
+                    @if (($s['part'] ?? null) !== $lastPart)
+                        @php($lastPart = $s['part'] ?? null)
+                        @if ($lastPart)
+                            <div class="px-2 pt-3 pb-1 text-xs font-bold tracking-wide text-gray-400">{{ $navExamMeta['parts'][$lastPart]['title_gu'] }} · {{ $navExamMeta['parts'][$lastPart]['marks'] }} ગુણ</div>
+                        @endif
+                    @endif
                     <div x-data="{ open: @js($currentSection === $s['slug']) }">
                         <button type="button" @click="open = !open" class="flex w-full items-center justify-between rounded-md px-2 py-1.5 text-left font-semibold hover:bg-gray-50 {{ $currentSection === $s['slug'] ? 'text-emerald-700' : '' }}">
                             <span>{{ $s['title_gu'] }} <span class="font-normal text-gray-400">({{ $s['title_en'] }})</span></span>

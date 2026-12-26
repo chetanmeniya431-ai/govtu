@@ -35,6 +35,20 @@ button { line-height: 1.6; }
 .content td { @apply px-3 py-1.5 border border-gray-200 whitespace-nowrap; }
 .content code { @apply rounded bg-gray-100 px-1 text-sm; }
 .content svg { @apply my-3 text-gray-700; }
+.content h4 { @apply mt-4 mb-1 font-semibold text-gray-800; }
+.content blockquote { @apply my-3 border-l-4 border-emerald-300 bg-emerald-50/60 px-3 py-1 text-gray-800; }
+.content pre { @apply my-3 overflow-x-auto rounded-md bg-gray-900 p-3 text-[0.85rem] leading-relaxed text-gray-100; }
+.content pre code { @apply bg-transparent p-0 text-inherit; font-size: inherit; }
+
+/* Detailed pages (Technical Assistant): long table cells wrap instead of scrolling sideways */
+.content-wrap table { @apply table; }
+.content-wrap th { @apply whitespace-normal; }
+.content-wrap td { @apply whitespace-normal align-top; min-width: 3rem; }
+@media (max-width: 640px) {
+    .content pre { @apply p-2; font-size: 0.74rem; }
+    .content-wrap table { @apply block; }
+    .content-wrap th, .content-wrap td { @apply px-2; min-width: 2.75rem; }
+}
 
 /* Cheat sheet: dense, A4 print */
 .cheat .content h2 { @apply mt-4 mb-1 text-base; }
@@ -49,4 +63,5 @@ button { line-height: 1.6; }
     .cheat .content h2 { break-after: avoid; }
     .cheat .content table, .cheat .content ul { break-inside: avoid; }
     .cheat .content table { display: table; }
+    .content pre { background: white !important; color: black !important; border: 1px solid #ddd; }
 }

@@ -6,7 +6,7 @@
             <span class="block text-base font-normal text-gray-500">{{ $topic->title_en }}</span></h1>
     </div>
 
-    <article class="content mt-6 rounded-lg border border-gray-200 bg-white p-4 shadow-sm sm:p-6">
+    <article class="content {{ ($wide ?? false) ? 'content-wrap ' : '' }}mt-6 rounded-lg border border-gray-200 bg-white p-4 shadow-sm sm:p-6">
         {!! $topic->body_html !!}
     </article>
 

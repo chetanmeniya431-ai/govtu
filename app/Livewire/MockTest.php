@@ -7,6 +7,7 @@ use App\Models\MockAttempt;
 use App\Support\CurrentUser;
 use Livewire\Attributes\Layout;
 use Livewire\Attributes\Locked;
+use Livewire\Attributes\Renderless;
 use Livewire\Component;
 
 #[Layout('layouts.app')]
@@ -28,6 +29,8 @@ class MockTest extends Component
         $this->answers = $attempt->answers;
     }
 
+    /** Saves one answer. Renderless: the page shows the choice itself (a 210-question re-render per tap is slow). */
+    #[Renderless]
     public function choose(int $index, string $letter): void
     {
         $attempt = $this->attempt();
@@ -88,7 +91,7 @@ class MockTest extends Component
 
         return view('livewire.mock-test', [
             'mock' => $attempt->mock,
-            'secondsLeft' => max(0, now()->diffInSeconds($deadline, false)),
+            'secondsLeft' => max(0, (int) ceil(now()->diffInSeconds($deadline, false))),
             'sections' => collect(config('tutor.sections'))->keyBy('slug'),
         ])->title($attempt->mock->title);
     }

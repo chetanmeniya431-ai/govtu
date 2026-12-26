@@ -4,6 +4,7 @@ namespace App\Services;
 
 use App\Models\Mock;
 use App\Models\Topic;
+use App\Support\Exams;
 use Illuminate\Support\Str;
 use RuntimeException;
 
@@ -52,14 +53,23 @@ class ContentImporter
         $seen = [];
         foreach (glob(config('tutor.mocks_path').'/mock-*.md') as $file) {
             $parsed = $this->parser->parseFile($file);
+            $exam = $parsed['meta']['exam'] ?? array_key_first(config('tutor.exams'));
+            $examSections = Exams::sections($exam)->pluck('slug');
+            if (! Exams::get($exam)) {
+                throw new RuntimeException("Unknown exam '{$exam}' in {$file}");
+            }
             foreach ($parsed['mcqs'] as $i => $q) {
                 if (empty($q['section'])) {
                     throw new RuntimeException("Mock question ".($i + 1)." in {$file} needs a 'section'");
+                }
+                if (! $examSections->contains($q['section'])) {
+                    throw new RuntimeException("Mock question ".($i + 1)." in {$file}: section '{$q['section']}' is not in exam '{$exam}'");
                 }
             }
             $mock = Mock::updateOrCreate(
                 ['slug' => basename($file, '.md')],
                 [
+                    'exam' => $exam,
                     'title' => $parsed['meta']['title'] ?? basename($file, '.md'),
                     'minutes' => (int) ($parsed['meta']['minutes'] ?? 120),
                     'questions' => $parsed['mcqs'],

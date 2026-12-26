@@ -1,0 +1,261 @@
+# Official syllabus, Annexure-I of notice GSSSB/202627/456 (Technical Assistant, Class-3).
+# Every line of the notice is listed. `en` = text of the English syllabus (the English version prevails),
+# `gu` = the Gujarati version, `pages` = section/slug of the pages that cover it,
+# `must` = words that must appear in those pages (checked by tests/Feature/TaSyllabusTest.php).
+groups:
+  - part: A
+    section: ta-reasoning
+    title_en: Reasoning & Data Interpretation
+    title_gu: તર્ક અને ડેટા અર્થઘટન
+    items:
+      - {no: 1, en: Coding-Decoding, gu: કોડિંગ-ડીકોડિંગ, pages: [ta-reasoning/coding-decoding], must: [Coding, સંકેત]}
+      - {no: 2, en: Blood Relation, gu: લોહીના સંબંધ, pages: [ta-reasoning/blood-relations], must: [Blood Relation]}
+      - {no: 3, en: Problem on Age and Height, gu: ઉંમર અને ઊંચાઈ, pages: [ta-reasoning/age-height], must: [ઉંમર, ઊંચાઈ]}
+      - {no: 4, en: Direction Knowledge, gu: દિશા જ્ઞાન, pages: [ta-reasoning/direction-sense], must: [દિશા]}
+      - {no: 5, en: Clock and Calendar, gu: ઘડિયાળ અને કેલેન્ડર, pages: [ta-reasoning/clock, ta-reasoning/calendar], must: [ઘડિયાળ, કેલેન્ડર]}
+      - {no: 6, en: Venn Diagram, gu: વેન ડાયાગ્રામ, pages: [ta-reasoning/venn-diagram], must: [Venn]}
+      - {no: 7, en: Rank and Position, gu: ક્રમ અને સ્થાન, pages: [ta-reasoning/ranking-order, ta-reasoning/seating-arrangement], must: [ક્રમ]}
+      - {no: 8, en: Arithmetic Progression, gu: સમાંતર શ્રેણી, pages: [ta-reasoning/arithmetic-progression, ta-reasoning/number-series], must: [સમાંતર, Arithmetic]}
+      - {no: 9, en: Logical Sequence of Words, gu: શબ્દોનો તાર્કિક ક્રમ, pages: [ta-reasoning/word-order], must: [શબ્દકોશ]}
+      - {no: 10, en: Insert the missing Character, gu: ખૂટતી કડી (સંખ્યા) શોધો, pages: [ta-reasoning/missing-number, ta-reasoning/number-series, ta-reasoning/letter-series], must: [ખૂટતી]}
+      - {no: 11, en: 'Word, Numerical and General Analogy', gu: 'શબ્દ, સંખ્યા અને સામાન્ય સમાનતા', pages: [ta-reasoning/analogy, ta-reasoning/odd-one-out], must: [Analogy]}
+      - {no: 12, en: Picture Based General Logical Questions (Visual reasoning), gu: ચિત્ર આધારિત તાર્કિક પ્રશ્નો, pages: [ta-reasoning/figure-series, ta-reasoning/mirror-water-image, ta-reasoning/paper-folding, ta-reasoning/counting-figures, ta-reasoning/embedded-figures, ta-reasoning/dice-cube], must: [Mirror, Embedded, Dice]}
+      - {no: 13, en: Probability, gu: સંભાવના, pages: [ta-reasoning/probability], must: [Probability, સંભાવના]}
+      - {no: 14, en: 'Data Interpretation (charts, graphs, tables) and Data Sufficiency', gu: ડેટા અર્થઘટન અને ડેટા પર્યાપ્તતા, pages: [ta-reasoning/data-interpretation, ta-reasoning/data-sufficiency], must: [Line graph, Bar, Pie, Table, Data Sufficiency]}
+      - {no: 15, en: Symmetry, gu: સંમિતિ, pages: [ta-reasoning/symmetry], must: [Symmetry, સંમિતિ]}
+      - {no: 16, en: Mathematical Operations, gu: ગાણિતિક ક્રિયાઓ, pages: [ta-reasoning/maths-operations], must: [BODMAS]}
+      - {no: 17, en: Mathematical modeling, gu: ગાણિતિક મોડેલિંગ, pages: [ta-reasoning/mathematical-modelling], must: [Mathematical]}
+      - {no: 18, en: Proofs in Mathematics, gu: ગણિતમાં સાબિતી, pages: [ta-reasoning/proofs], must: [Proof, Contradiction, Induction]}
+      - {no: 19, en: Logical and Mathematical Analytical Ability, gu: તાર્કિક અને ગાણિતિક વિશ્લેષણ ક્ષમતા, pages: [ta-reasoning/analytical-ability, ta-reasoning/puzzles, ta-reasoning/seating-arrangement, ta-reasoning/syllogism], must: [Inequality]}
+      - {no: 20, en: Statement and Prediction, gu: નિવેદન અને અનુમાન, pages: [ta-reasoning/statement-prediction, ta-reasoning/statement-conclusion, ta-reasoning/syllogism], must: [Assumption, Inference, Course of Action]}
+
+  - part: A
+    section: ta-maths
+    title_en: Quantitative Aptitude
+    title_gu: ગાણિતિક યોગ્યતા
+    items:
+      - {no: 1, en: Number System, gu: સંખ્યા પદ્ધતિ, pages: [ta-maths/basics, ta-maths/number-system], must: [Number System]}
+      - {no: 2, en: LCM and HCF, gu: લ.સા.અ. અને ગુ.સા.અ., pages: [ta-maths/lcm-hcf], must: [LCM, HCF]}
+      - {no: 3, en: Percentage and Partnership, gu: ટકાવારી અને ભાગીદારી, pages: [ta-maths/percentage, ta-maths/partnership], must: [ટકાવારી, ભાગીદારી]}
+      - {no: 4, en: Profit-Loss, gu: નફો-ખોટ, pages: [ta-maths/profit-loss], must: [નફો]}
+      - {no: 5, en: Simple and Compound Interest, gu: સાદું અને ચક્રવૃદ્ધિ વ્યાજ, pages: [ta-maths/simple-compound-interest], must: [સાદું, ચક્રવૃદ્ધિ]}
+      - {no: 6, en: Ratio and Proportion, gu: ગુણોત્તર અને પ્રમાણ, pages: [ta-maths/ratio-proportion], must: [ગુણોત્તર, પ્રમાણ]}
+      - {no: 7, en: 'Time and Work, Wages and chain rule', gu: 'સમય અને કામ, મજૂરી અને ચેઇન રૂલ', pages: [ta-maths/time-work, ta-maths/wages-chain-rule], must: [મજૂરી, Chain]}
+      - {no: 8, en: 'Time, Speed and Distance', gu: 'સમય, ઝડપ અને અંતર', pages: [ta-maths/speed-time-distance, ta-maths/trains-boats], must: [ઝડપ]}
+      - {no: 9, en: 'Average, Mean, Mode and Median', gu: 'સરેરાશ, મધ્યક, બહુલક અને મધ્યસ્થ', pages: [ta-maths/average, ta-maths/mean-median-mode], must: [સરેરાશ, મધ્યક, બહુલક, મધ્યસ્થ]}
+      - {no: 10, en: Brackets and Expansions, gu: કૌંસ અને વિસ્તરણ, pages: [ta-maths/brackets-expansions], must: [Brackets, વિસ્તરણ]}
+      - {no: 11, en: 'Square and Square Roots, Cube and Cube Roots, Exponents', gu: 'વર્ગ-વર્ગમૂળ, ઘન-ઘનમૂળ, ઘાતાંક', pages: [ta-maths/roots-surds, ta-maths/exponents], must: [વર્ગમૂળ, ઘનમૂળ, ઘાતાંક]}
+      - {no: 12, en: Polynomials and Factorisation, gu: બહુપદી અને અવયવીકરણ, pages: [ta-maths/polynomials-factorisation], must: [બહુપદી, અવયવ]}
+      - {no: 13, en: Pair of Linear Equations in Two Variables and Quadratic Equations, gu: દ્વિચલ સુરેખ સમીકરણયુગ્મ અને દ્વિઘાત સમીકરણ, pages: [ta-maths/linear-equations, ta-maths/quadratic-equations], must: [સુરેખ, દ્વિઘાત]}
+      - {no: 14, en: 'Area, Surface Area and Volume (Square, Rectangle, Triangle, Circle, Cube, Cuboid, Cylinder, Cone, Hemisphere, Sphere)', gu: 'ક્ષેત્રફળ, પૃષ્ઠફળ અને ઘનફળ', pages: [ta-maths/mensuration-2d, ta-maths/mensuration-3d], must: [ચોરસ, લંબચોરસ, ત્રિકોણ, વર્તુળ, સમઘન, લંબઘન, નળાકાર, શંકુ, અર્ધગોળો, ગોળો]}
+      - {no: 15, en: Coordinate Geometry and Trigonometry, gu: યામ ભૂમિતિ અને ત્રિકોણમિતિ, pages: [ta-maths/coordinate-geometry, ta-maths/trigonometry], must: [યામ, ત્રિકોણમિતિ, sin]}
+
+  - part: A
+    section: ta-constitution
+    title_en: Constitution of India
+    title_gu: ભારતનું બંધારણ
+    items:
+      - {no: 1, en: Concept of Political Science, gu: રાજ્યશાસ્ત્રનો ખ્યાલ, pages: [ta-constitution/political-science], must: [Political Science, રાજ્ય]}
+      - {no: 2, en: Preamble of the Constitution, gu: બંધારણનું આમુખ, pages: [ta-constitution/preamble], must: [Preamble, આમુખ]}
+      - {no: 3, en: 'Fundamental values of Democracy, Nationalism and Secularism, Right and Citizenship', gu: 'લોકશાહી, રાષ્ટ્રવાદ અને બિનસાંપ્રદાયિકતાના મૂલ્યો, અધિકાર અને નાગરિકતા', pages: [ta-constitution/democracy-nationalism-secularism, ta-constitution/rights-citizenship], must: [Democracy, Nationalism, Secularism, Citizenship]}
+      - {no: 4, en: Indian Constitution Framing and Characteristics, gu: બંધારણનું ઘડતર અને લક્ષણો, pages: [ta-constitution/constitution-framing, ta-constitution/amendments-schedules], must: [બંધારણ સભા, લક્ષણ]}
+      - {no: 5, en: 'Fundamental Rights, Duties and Directive Principles of State Policy', gu: 'મૂળભૂત અધિકારો, ફરજો અને માર્ગદર્શક સિદ્ધાંતો', pages: [ta-constitution/fundamental-rights, ta-constitution/duties-dpsp], must: [મૂળભૂત અધિકાર, મૂળભૂત ફરજ, માર્ગદર્શક]}
+      - {no: 6, en: 'Legislature, Executive and Judiciary in India at Union and State Level', gu: 'કેન્દ્ર અને રાજ્ય કક્ષાએ ધારાસભા, કારોબારી અને ન્યાયતંત્ર', pages: [ta-constitution/union-legislature, ta-constitution/union-executive, ta-constitution/judiciary, ta-constitution/state-government], must: [લોકસભા, રાષ્ટ્રપતિ, સર્વોચ્ચ અદાલત, રાજ્યપાલ]}
+      - {no: 7, en: 'Government at Local Level: Institutions of Local Self-Government', gu: સ્થાનિક સ્વરાજ્યની સંસ્થાઓ, pages: [ta-constitution/local-self-government], must: ['73', '74', પંચાયત, નગરપાલિકા]}
+      - {no: 8, en: Nature of Party System in India, gu: ભારતમાં પક્ષ પ્રથાનું સ્વરૂપ, pages: [ta-constitution/party-system], must: [પક્ષ]}
+      - {no: 9, en: Elections in India, gu: ભારતમાં ચૂંટણી, pages: [ta-constitution/elections], must: [ચૂંટણી પંચ]}
+      - {no: 10, en: 'Indian Democracy: Challenges and Response', gu: 'ભારતીય લોકશાહી: પડકારો અને પ્રતિભાવ', pages: [ta-constitution/democracy-challenges], must: [પડકાર]}
+      - {no: 11, en: Development and Democracy, gu: વિકાસ અને લોકશાહી, pages: [ta-constitution/development-democracy], must: [વિકાસ]}
+
+  - part: A
+    section: ta-current-affairs
+    title_en: Current Affairs
+    title_gu: વર્તમાન પ્રવાહો
+    items:
+      - {no: 1, en: 'Current events of state, national and international importance', gu: 'રાજ્ય, રાષ્ટ્રીય અને આંતરરાષ્ટ્રીય મહત્વની વર્તમાન ઘટનાઓ', pages: [ta-current-affairs/gujarat, ta-current-affairs/national-schemes, ta-current-affairs/economy-indices, ta-current-affairs/international, ta-current-affairs/awards-books, ta-current-affairs/sports, ta-current-affairs/science-defence, ta-current-affairs/appointments-days], must: [ગુજરાત, '2026']}
+
+  - part: A
+    section: ta-comprehension
+    title_en: Comprehension (Gujarati 5 marks + English 5 marks)
+    title_gu: ગદ્ય સમજ (ગુજરાતી 5 ગુણ + અંગ્રેજી 5 ગુણ)
+    items:
+      - {no: 1, en: 'To assess comprehension, interpretation and inference skills: a paragraph with a set of questions, or statement and assertion type questions', gu: 'ગદ્યની સમજ, અર્થઘટન અને અનુમાન; ફકરો અને પ્રશ્નો, અથવા વિધાન-કારણ પ્રકારના પ્રશ્નો', pages: [ta-comprehension/gujarati-gadyarthgrahan, ta-comprehension/english-comprehension, ta-comprehension/inference-interpretation, ta-comprehension/statement-assertion], must: [inference, Assertion, Reason]}
+
+  - part: B
+    section: ta-programming
+    title_en: Programming and Data Structures
+    title_gu: પ્રોગ્રામિંગ અને ડેટા સ્ટ્રક્ચર્સ
+    items:
+      - {no: 1, en: 'Programming Concepts – Fundamentals, Control Structures, Functions and Modular Programming, Arrays and Strings, Object-Oriented Programming Concepts, Exception Handling, Programming Best Practices', gu: 'પ્રોગ્રામિંગના ખ્યાલો: મૂળભૂત સિદ્ધાંતો, કંટ્રોલ સ્ટ્રક્ચર્સ, ફંક્શન્સ અને મોડ્યુલર પ્રોગ્રામિંગ, એરે અને સ્ટ્રિંગ્સ, OOP ખ્યાલો, એક્સેપ્શન હેન્ડલિંગ, શ્રેષ્ઠ પદ્ધતિઓ', pages: [ta-programming/programming-fundamentals, ta-programming/control-structures, ta-programming/functions-modular, ta-programming/arrays-strings, ta-programming/oop, ta-programming/exception-handling-best-practices, ta-programming/code-tracing], must: [Compiler, Interpreter, 'if', 'while', switch, Modular, Array, String, Encapsulation, Inheritance, Polymorphism, Abstraction, try, catch, finally, DRY]}
+      - {no: 2, en: 'Data Structures – Recursion, Arrays, stacks, queues, linked lists, trees, binary search trees, binary heaps, graphs', gu: 'ડેટા સ્ટ્રક્ચર્સ: રિકર્શન, એરે, સ્ટેક્સ, ક્યુ, લિંક્ડ લિસ્ટ, ટ્રી, બાઈનરી સર્ચ ટ્રી, બાઈનરી હીપ્સ, ગ્રાફ્સ', pages: [ta-programming/recursion, ta-programming/stack-queue, ta-programming/linked-list, ta-programming/trees-bst, ta-programming/heap-graph], must: [Recursion, Stack, Queue, Linked List, Binary Search Tree, Heap, Graph, BFS, DFS]}
+      - {no: 3, en: 'Searching, Sorting & Hashing Algorithms', gu: 'સર્ચિંગ, સોર્ટિંગ અને હેશિંગ અલ્ગોરિધમ્સ', pages: [ta-programming/searching-sorting, ta-programming/hashing], must: [Binary Search, Linear Search, Bubble, Merge, Quick, Collision]}
+      - {no: 4, en: Time & Space Complexity (Big-O Notation), gu: ટાઈમ અને સ્પેસ કોમ્પ્લેક્સિટી (Big-O Notation), pages: [ta-programming/complexity], must: [Big-O, Space, 'O(log n)']}
+      - {no: 5, en: Basic Dynamic Programming (concept only), gu: બેઝિક ડાયનેમિક પ્રોગ્રામિંગ (માત્ર મૂળભૂત ખ્યાલ), pages: [ta-programming/dynamic-programming], must: [Memoization, Tabulation]}
+      - {no: 6, en: 'Basic Design Patterns (Singleton, Factory – awareness)', gu: 'બેઝિક ડિઝાઇન પેટર્ન્સ (Singleton, Factory)', pages: [ta-programming/design-patterns], must: [Singleton, Factory]}
+
+  - part: B
+    section: ta-software-eng
+    title_en: Software Engineering
+    title_gu: સોફ્ટવેર એન્જિનિયરિંગ
+    items:
+      - {no: 1, en: 'Software Engineering Fundamentals, SDLC and Process Models', gu: 'સોફ્ટવેર એન્જિનિયરિંગના મૂળભૂત સિદ્ધાંતો, SDLC અને પ્રોસેસ મોડલ્સ', pages: [ta-software-eng/software-engineering-basics, ta-software-eng/sdlc-models], must: [SDLC, Waterfall, Spiral, Prototype, Incremental, V-Model, Agile]}
+      - {no: 2, en: 'Software Requirements – Techniques, Types, SRS', gu: 'સોફ્ટવેર રિક્વાયરમેન્ટ્સ - ટેકનીક્સ, પ્રકારો, SRS', pages: [ta-software-eng/requirements-srs], must: [SRS, Functional, Non-functional, Interview]}
+      - {no: 3, en: Software Architecture Design, gu: સોફ્ટવેર આર્કિટેક્ચર ડિઝાઇન, pages: [ta-software-eng/architecture-design], must: [Coupling, Cohesion, MVC, Layered]}
+      - {no: 4, en: Project Management, gu: પ્રોજેક્ટ મેનેજમેન્ટ, pages: [ta-software-eng/project-management], must: [COCOMO, Gantt, PERT, Risk]}
+      - {no: 5, en: Software Quality Assurance, gu: સોફ્ટવેર ક્વોલિટી એશ્યોરન્સ, pages: [ta-software-eng/quality-assurance], must: [SQA, CMMI, ISO]}
+      - {no: 6, en: Testing, gu: ટેસ્ટિંગ, pages: [ta-software-eng/testing], must: [Unit, Integration, Black box, White box, Regression, Acceptance]}
+      - {no: 7, en: Configuration and Version Management, gu: કન્ફિગરેશન અને વર્ઝન મેનેજમેન્ટ, pages: [ta-software-eng/version-configuration], must: [Baseline, Configuration]}
+      - {no: 8, en: Maintenance, gu: મેન્ટેનન્સ, pages: [ta-software-eng/maintenance], must: [Corrective, Adaptive, Perfective, Preventive]}
+      - {no: 9, en: 'Emerging Practices like DevOps, CI/CD, etc.', gu: 'નવીનતમ પદ્ધતિઓ જેમ કે DevOps, CI/CD વગેરે', pages: [ta-software-eng/devops-cicd], must: [DevOps, CI/CD, Pipeline, Jenkins]}
+      - {no: 10, en: 'UML Diagrams (Use Case, Class, Sequence)', gu: 'UML ડાયાગ્રામ્સ (Use Case, Class, Sequence)', pages: [ta-software-eng/uml-diagrams], must: [Use Case, Class Diagram, Sequence, Actor]}
+      - {no: 11, en: Agile Scrum Basics, gu: એજાઇલ સ્ક્રમ (Agile Scrum) ના મૂળભૂત સિદ્ધાંતો, pages: [ta-software-eng/agile-scrum], must: [Scrum, Sprint, Product Owner, Scrum Master, Backlog]}
+      - {no: 12, en: Git & GitHub Workflow, gu: Git અને GitHub વર્કફ્લો, pages: [ta-software-eng/git-github], must: [commit, branch, merge, Pull Request, push]}
+      - {no: 13, en: Secure SDLC (SSDLC), gu: સિક્યોર SDLC (SSDLC), pages: [ta-software-eng/secure-sdlc], must: [SSDLC, Threat, SAST, DAST]}
+
+  - part: B
+    section: ta-app-dev
+    title_en: Application Development
+    title_gu: એપ્લિકેશન ડેવલપમેન્ટ
+    items:
+      - {no: 1, en: 'Web Technologies – Fundamentals, Front-end and Back-end Development, API Development and Integration', gu: 'વેબ ટેકનોલોજી: મૂળભૂત સિદ્ધાંતો, ફ્રન્ટ-એન્ડ અને બેક-એન્ડ ડેવલપમેન્ટ, API ડેવલપમેન્ટ અને ઇન્ટિગ્રેશન', pages: [ta-app-dev/web-fundamentals, ta-app-dev/frontend-backend, ta-app-dev/api-development], must: [HTML, CSS, JavaScript, HTTP, Front-end, Back-end, API, JSON]}
+      - {no: 2, en: UI/UX design, gu: UI/UX ડિઝાઇન, pages: [ta-app-dev/ui-ux], must: [UI, UX, Wireframe]}
+      - {no: 3, en: 'Cloud and Modern Application Development – Cloud-based Application Hosting (Basics), Microservices, Docker and Containerization (Concepts), Serverless Computing, etc.', gu: 'ક્લાઉડ-આધારિત એપ્લિકેશન હોસ્ટિંગ (મૂળભૂત), માઇક્રોસર્વિસિસ, ડોકર અને કન્ટેનરાઇઝેશન ખ્યાલો, સર્વરલેસ કમ્પ્યુટિંગ વગેરે', pages: [ta-app-dev/cloud-hosting-serverless, ta-app-dev/microservices, ta-app-dev/docker-containers], must: [Hosting, Microservices, Docker, Container, Image, Serverless, FaaS]}
+      - {no: 4, en: Mobile Platforms i.e. Flutter/React Native, gu: 'મોબાઈલ પ્લેટફોર્મ્સ (જેમ કે Flutter / React Native)', pages: [ta-app-dev/mobile-platforms], must: [Flutter, React Native, Dart]}
+      - {no: 5, en: REST vs GraphQL (overview), gu: REST vs GraphQL (સામાન્ય ખ્યાલ), pages: [ta-app-dev/rest-graphql], must: [REST, GraphQL, over-fetching]}
+      - {no: 6, en: Authentication using JWT/OAuth (basic concepts), gu: JWT / OAuth નો ઉપયોગ કરીને ઓથેન્ટિકેશન (મૂળભૂત ખ્યાલો), pages: [ta-app-dev/jwt-oauth], must: [JWT, OAuth, Token]}
+      - {no: 7, en: Progressive Web Apps (PWA), gu: પ્રોગ્રેસિવ વેબ એપ્સ (PWA), pages: [ta-app-dev/pwa], must: [PWA, Service Worker, Manifest]}
+
+  - part: B
+    section: ta-database
+    title_en: Databases
+    title_gu: ડેટાબેઝ
+    items:
+      - {no: 1, en: 'Database Fundamentals – DBMS, RDBMS, Types of Databases (Relational and NoSQL), SQL and SQL vs NoSQL', gu: 'ડેટાબેઝના મૂળભૂત સિદ્ધાંતો: DBMS, RDBMS, ડેટાબેઝના પ્રકારો (Relational અને NoSQL), SQL અને SQL vs NoSQL', pages: [ta-database/dbms-basics, ta-database/nosql], must: [DBMS, RDBMS, NoSQL, SQL vs NoSQL, Document, Key-Value, Graph]}
+      - {no: 2, en: 'Database Design – Schema Design, Data Modelling, Relationships, and Normalization', gu: 'ડેટાબેઝ ડિઝાઇન: સ્કીમા ડિઝાઇન, ડેટા મોડેલિંગ, રિલેશનશિપ અને નોર્મલાઇઝેશન', pages: [ta-database/data-modelling, ta-database/normalization], must: [Schema, Entity, Cardinality, 1NF, 2NF, 3NF, BCNF]}
+      - {no: 3, en: 'Relational Database Concepts – Tables, Keys, Constraints, Indexes, and Integrity', gu: 'રિલેશનલ ડેટાબેઝના ખ્યાલો: ટેબલ્સ, કી (Keys), કન્સ્ટ્રેઇન્ટ્સ, ઇન્ડેક્સિસ અને ઇન્ટિગ્રિટી', pages: [ta-database/keys-constraints, ta-database/indexing], must: [Primary Key, Foreign Key, Candidate Key, Constraint, Index, Referential Integrity]}
+      - {no: 4, en: 'Structured Query Language (SQL) – DDL, DML, DCL, TCL, Queries, Joins, Views, and SQL Functions', gu: 'સ્ટ્રક્ચર્ડ ક્વેરી લેંગ્વેજ (SQL): DDL, DML, DCL, TCL, ક્વેરીઝ, જોઇન્સ, વ્યુઝ અને SQL ફંક્શન્સ', pages: [ta-database/sql-commands, ta-database/sql-queries-functions, ta-database/joins-views], must: [DDL, DML, DCL, TCL, SELECT, GROUP BY, HAVING, INNER JOIN, LEFT JOIN, VIEW, COUNT]}
+      - {no: 5, en: 'Database Programming – Stored Procedures, Functions, Triggers, Cursors, and Transactions', gu: 'ડેટાબેઝ પ્રોગ્રામિંગ: સ્ટોર્ડ પ્રોસિજર, ફંક્શન્સ, ટ્રિગર્સ, કર્સર્સ અને ટ્રાન્ઝેક્શન્સ', pages: [ta-database/procedures-triggers-cursors, ta-database/transactions-acid], must: [Stored Procedure, Trigger, Cursor, Transaction]}
+      - {no: 6, en: 'Database Administration – Database Security, Backup and Recovery, Performance Optimization, and Database Management', gu: 'ડેટાબેઝ એડમિનિસ્ટ્રેશન: ડેટાબેઝ સિક્યોરિટી, બેકઅપ અને રિકવરી, પર્ફોર્મન્સ ઓપ્ટિમાઇઝેશન અને ડેટાબેઝ મેનેજમેન્ટ', pages: [ta-database/administration-security-backup, ta-database/query-optimization], must: [Security, Backup, Recovery, Full, Incremental, Differential]}
+      - {no: 7, en: 'ACID Properties, CAP Theorem (basic awareness)', gu: 'ACID પ્રોપર્ટીઝ, CAP થિયરમ (મૂળભૂત જાણકારી)', pages: [ta-database/transactions-acid, ta-database/cap-theorem], must: [Atomicity, Consistency, Isolation, Durability, Partition Tolerance]}
+      - {no: 8, en: 'Database Indexing Strategies, Query Optimization Basics', gu: 'ડેટાબેઝ ઇન્ડેક્સિંગ વ્યૂહરચનાઓ, ક્વેરી ઓપ્ટિમાઇઝેશનના મૂળભૂત સિદ્ધાંતો', pages: [ta-database/indexing, ta-database/query-optimization], must: [Clustered, B+ Tree, EXPLAIN]}
+
+  - part: B
+    section: ta-licenses
+    title_en: Hardware and Software Licenses
+    title_gu: હાર્ડવેર અને સોફ્ટવેર લાઇસન્સ
+    items:
+      - {no: 1, en: 'Software Licensing Basics – Types of Software Licenses, End User License Agreement (EULA) – Basic Concept', gu: 'સોફ્ટવેર લાઇસન્સિંગના મૂળભૂત સિદ્ધાંતો: સોફ્ટવેર લાઇસન્સના પ્રકારો, એન્ડ યુઝર લાઇસન્સ એગ્રીમેન્ટ (EULA)', pages: [ta-licenses/software-licenses], must: [EULA, Freeware, Shareware, Subscription, Perpetual]}
+      - {no: 2, en: 'Open-Source Software – Basic Concepts of GNU GPL, MIT, and Apache Licenses', gu: 'ઓપન-સોર્સ સોફ્ટવેર: GNU GPL, MIT અને Apache લાઇસન્સના મૂળભૂત ખ્યાલો', pages: [ta-licenses/open-source-licenses], must: [GPL, MIT, Apache, Copyleft]}
+      - {no: 3, en: Hardware – Warranty and AMC (Basic Concepts), gu: 'હાર્ડવેર: વોરંટી અને AMC (મૂળભૂત ખ્યાલો)', pages: [ta-licenses/warranty-amc-lifecycle], must: [Warranty, AMC]}
+      - {no: 4, en: 'Hardware Lifecycle, BIOS & UEFI', gu: 'હાર્ડવેર લાઇફસાયકલ, BIOS અને UEFI', pages: [ta-licenses/warranty-amc-lifecycle, ta-licenses/bios-uefi], must: [Lifecycle, BIOS, UEFI, POST, Secure Boot]}
+
+  - part: B
+    section: ta-networks
+    title_en: Computer Networks
+    title_gu: કમ્પ્યુટર નેટવર્ક્સ
+    items:
+      - {no: 1, en: 'Fundamentals of Computer Networks – Types, Topologies, Network Components and Devices like NIC, Switch, Routers, Hub, Modem, Wi-Fi, Gateway, Repeater, Bridge, Firewall', gu: 'કમ્પ્યુટર નેટવર્કના મૂળભૂત સિદ્ધાંતો: પ્રકારો, ટોપોલોજી, નેટવર્ક ઘટકો અને ઉપકરણો જેવા કે NIC, સ્વિચ, રાઉટર, હબ, મોડેમ, Wi-Fi, ગેટવે, રિપીટર, બ્રિજ, ફાયરવોલ', pages: [ta-networks/network-types-topologies, ta-networks/network-devices], must: [LAN, WAN, MAN, Star, Mesh, NIC, Switch, Router, Hub, Modem, Wi-Fi, Gateway, Repeater, Bridge, Firewall]}
+      - {no: 2, en: 'Network Transmission – Wired and Wireless Communication, Transmission Media: Twisted Pair, Coaxial Cable, Optical Fiber, Bandwidth and Data Transmission', gu: 'નેટવર્ક ટ્રાન્સમિશન: વાયર્ડ અને વાયરલેસ કમ્યુનિકેશન, ટ્રાન્સમિશન મીડિયા (ટ્વિસ્ટેડ પેર, કોએક્સિયલ કેબલ, ઓપ્ટિકલ ફાઇબર), બેન્ડવિડ્થ અને ડેટા ટ્રાન્સમિશન', pages: [ta-networks/transmission-media], must: [Twisted Pair, Coaxial, Optical Fiber, Bandwidth, Half duplex, Full duplex]}
+      - {no: 3, en: IP Addressing and Internet Basics, gu: IP એડ્રેસિંગ અને ઇન્ટરનેટના મૂળભૂત સિદ્ધાંતો, pages: [ta-networks/ip-addressing, ta-networks/internet-intranet-email], must: [IPv4, Subnet, Class A, Private]}
+      - {no: 4, en: 'Network Models and Protocols – OSI Model and Common Protocols, DNS, DHCP, NAT, VLAN, IPv6, QoS (basic)', gu: 'નેટવર્ક મોડલ્સ અને પ્રોટોકોલ્સ: OSI મોડલ અને સામાન્ય પ્રોટોકોલ્સ, DNS, DHCP, NAT, VLAN, IPv6, QoS (મૂળભૂત)', pages: [ta-networks/osi-tcp-ip, ta-networks/protocols-ports, ta-networks/dns-dhcp-nat, ta-networks/vlan-qos, ta-networks/ipv6], must: [OSI, TCP, UDP, HTTPS, FTP, SMTP, DNS, DHCP, NAT, VLAN, IPv6, QoS, Transport]}
+      - {no: 5, en: 'Internet and Web Services – Internet, Intranet, and Extranet, Web Browsers and Web Servers, Email Services, VPN (Introduction)', gu: 'ઇન્ટરનેટ અને વેબ સેવાઓ: ઇન્ટરનેટ, ઇન્ટ્રાનેટ અને એક્સ્ટ્રાનેટ, વેબ બ્રાઉઝર્સ અને વેબ સર્વર્સ, ઇમેઇલ સેવાઓ, VPN (પરિચય)', pages: [ta-networks/internet-intranet-email, ta-networks/vpn], must: [Intranet, Extranet, Browser, Web Server, POP3, IMAP, VPN, Tunnel]}
+      - {no: 6, en: 'Emerging Networking Technologies (Overview) – Internet of Things (IoT), 5G Networks, Software Defined Networking (SDN) – Introduction, Network Virtualization (Basic Concepts)', gu: 'ઉભરતી નેટવર્કિંગ ટેકનોલોજી (વિહંગાવલોકન): ઇન્ટરનેટ ઓફ થિંગ્સ (IoT), 5G નેટવર્ક્સ, SDN નો પરિચય, નેટવર્ક વર્ચ્યુઅલાઇઝેશન', pages: [ta-networks/iot-sdn-virtualization, ta-networks/cellular-5g], must: [IoT, 5G, SDN, Control Plane, NFV]}
+      - {no: 7, en: 'Cellular Technologies – 3G, 4G, GSM, CDMA networks, 5G', gu: 'સેલ્યુલર ટેકનોલોજી - 3G, 4G, GSM, CDMA નેટવર્ક્સ, 5G', pages: [ta-networks/cellular-5g], must: [GSM, CDMA, 3G, 4G, 5G, LTE]}
+      - {no: 8, en: Common Network Standards, gu: સામાન્ય નેટવર્ક ધોરણો (Standards), pages: [ta-networks/network-wireless-standards], must: [IEEE, 802.3, 802.1Q]}
+      - {no: 9, en: Wireless Communication Standards, gu: વાયરલેસ કમ્યુનિકેશન સ્ટાન્ડર્ડ્સ, pages: [ta-networks/network-wireless-standards], must: ['802.11', Bluetooth, Zigbee, NFC]}
+
+  - part: B
+    section: ta-data-analytics
+    title_en: Data Analytics
+    title_gu: ડેટા એનાલિટિક્સ
+    items:
+      - {no: 1, en: 'Data Analytics Basics – Types of Data (Structured, Semi-Structured, Unstructured), Data Analytics Lifecycle, Applications of Data Analytics in e-Governance', gu: 'ડેટા એનાલિટિક્સના મૂળભૂત સિદ્ધાંતો: ડેટાના પ્રકારો, ડેટા એનાલિટિક્સ લાઇફસાયકલ, ઇ-ગવર્નન્સમાં ઉપયોગો', pages: [ta-data-analytics/data-types-lifecycle], must: [Structured, Semi-structured, Unstructured, Lifecycle, e-Governance]}
+      - {no: 2, en: 'Data Analysis Fundamentals – Descriptive, Diagnostic, Predictive (Basic Concept), Prescriptive Analytics (Basic Concept), Basic Statistical Measures', gu: 'ડેટા એનાલિસિસના મૂળભૂત સિદ્ધાંતો: ડિસ્ક્રિપ્ટિવ, ડાયગ્નોસ્ટિક, પ્રિડિક્ટિવ, પ્રિસ્ક્રિપ્ટિવ એનાલિટિક્સ, મૂળભૂત આંકડાકીય માપદંડો', pages: [ta-data-analytics/analytics-types, ta-data-analytics/statistics-basics], must: [Descriptive, Diagnostic, Predictive, Prescriptive, Mean, Median, Mode, Variance, Standard Deviation]}
+      - {no: 3, en: 'Data Warehousing & OLAP – Data Warehouse, OLTP vs. OLAP, Data Cubes, Star, Snowflake and Fact Constellation schemas models', gu: 'ડેટા વેરહાઉસિંગ અને OLAP: ડેટા વેરહાઉસ, OLTP vs OLAP, ડેટા ક્યુબ્સ, સ્ટાર, સ્નોફ્લેક અને ફેક્ટ કોન્સ્ટેલેશન સ્કીમા મોડેલ્સ', pages: [ta-data-analytics/data-warehouse-olap, ta-data-analytics/star-snowflake-schema], must: [OLTP, OLAP, Data Cube, Star Schema, Snowflake, Fact Constellation, Fact Table, Dimension]}
+      - {no: 4, en: 'Data Mining – Basics, Techniques', gu: 'ડેટા માઈનિંગ: મૂળભૂત સિદ્ધાંતો અને પદ્ધતિઓ', pages: [ta-data-analytics/data-mining], must: [Data Mining, KDD, Classification, Clustering, Association]}
+      - {no: 5, en: 'Introduction to Business Intelligence – Concepts, Decision Support Systems, MIS', gu: 'બિઝનેસ ઇન્ટેલિજન્સ (BI) ના ખ્યાલો, ડિસિઝન સપોર્ટ સિસ્ટમ્સ (DSS), MIS નો પરિચય', pages: [ta-data-analytics/bi-dss-mis], must: [Business Intelligence, DSS, MIS]}
+      - {no: 6, en: 'Big Data and Analytics – Big Data Characteristics (5Vs), Data Lakes, Data Analytics, Data Warehousing, and Applications', gu: 'બિગ ડેટા અને એનાલિટિક્સ: બિગ ડેટાની લાક્ષણિકતાઓ (5Vs), ડેટા લેક્સ, ડેટા એનાલિટિક્સ, ડેટા વેરહાઉસિંગ અને તેના ઉપયોગો', pages: [ta-data-analytics/big-data], must: [Volume, Velocity, Variety, Veracity, Value, Data Lake, Hadoop]}
+      - {no: 7, en: 'ETL vs ELT, Data Visualization, Data Governance (basic)', gu: 'ETL vs ELT, ડેટા વિઝ્યુઅલાઇઝેશન, ડેટા ગવર્નન્સ (મૂળભૂત)', pages: [ta-data-analytics/etl-visualization-governance], must: [ETL, ELT, Visualization, Data Governance]}
+
+  - part: B
+    section: ta-data-centre
+    title_en: Data Centre
+    title_gu: ડેટા સેન્ટર
+    items:
+      - {no: 1, en: 'Data/Network Storage and Management – Storage Concepts, Storage Technologies (DAS, NAS, SAN), Data Backup and Recovery, Data Lifecycle Management', gu: 'ડેટા/નેટવર્ક સ્ટોરેજ અને મેનેજમેન્ટ: સ્ટોરેજના ખ્યાલો, સ્ટોરેજ ટેકનોલોજી (DAS, NAS, SAN), ડેટા બેકઅપ અને રિકવરી, ડેટા લાઇફસાયકલ મેનેજમેન્ટ', pages: [ta-data-centre/storage-das-nas-san, ta-data-centre/backup-lifecycle, ta-data-centre/data-centre-basics], must: [DAS, NAS, SAN, RAID, Backup, Lifecycle]}
+      - {no: 2, en: 'High Availability and Disaster Recovery – High Availability (HA) and Fault Tolerance, Business Continuity Planning (BCP), Disaster Recovery (DR), Recovery Point Objective (RPO), Recovery Time Objective (RTO)', gu: 'હાઇ અવેલેબિલિટી અને ડિઝાસ્ટર રિકવરી: HA અને ફોલ્ટ ટોલરન્સ, BCP, DR, RPO, RTO', pages: [ta-data-centre/ha-bcp-dr], must: [High Availability, Fault Tolerance, BCP, RPO, RTO, Hot]}
+      - {no: 3, en: 'Virtualization – Concepts of Virtualization, Server, Storage, and Network Virtualization, Virtual Machines and Hypervisors', gu: 'વર્ચ્યુઅલાઇઝેશન: ખ્યાલો, સર્વર, સ્ટોરેજ અને નેટવર્ક વર્ચ્યુઅલાઇઝેશન, વર્ચ્યુઅલ મશીનો અને હાઇપરવાઇઝર્સ, વર્ચ્યુઅલાઇઝેશનના ફાયદા, Virtualization vs Containerization, Kubernetes (સામાન્ય જાણકારી), કન્ટેનર ઓર્કેસ્ટ્રેશન, મોનિટરિંગ સાધનો (Prometheus/Grafana)', pages: [ta-data-centre/virtualization, ta-data-centre/containers-kubernetes], must: [Hypervisor, Type 1, Type 2, Server Virtualization, Storage Virtualization, Network Virtualization, Kubernetes, Orchestration, Prometheus, Grafana]}
+      - {no: 4, en: 'Cloud Computing – Fundamentals, Cloud Service Models: IaaS, PaaS, SaaS, Cloud Deployment Models: Public, Private, Hybrid, and Multi-cloud, Benefits and Challenges of Cloud Computing', gu: 'ક્લાઉડ કમ્પ્યુટિંગ: મૂળભૂત સિદ્ધાંતો, IaaS, PaaS, SaaS, પબ્લિક, પ્રાઇવેટ, હાઇબ્રિડ અને મલ્ટી-ક્લાઉડ, ફાયદા અને પડકારો', pages: [ta-data-centre/cloud-computing], must: [IaaS, PaaS, SaaS, Public, Private, Hybrid, Multi-cloud, Elasticity]}
+      - {no: 5, en: 'Government Community Cloud – MeghRaj (GI Cloud), Data Sovereignty', gu: 'ગવર્નમેન્ટ કોમ્યુનિટી ક્લાઉડ - મેઘરાજ (GI Cloud) અને તેની સેવાઓ, ડેટા સોવરેનિટી', pages: [ta-data-centre/meghraj-gcc], must: [MeghRaj, GI Cloud, Data Sovereignty, NIC]}
+      - {no: 6, en: 'Cloud Platforms and Technologies (Awareness) – Amazon Web Services (AWS), Microsoft Azure, Google Cloud Platform (GCP), OpenStack, VMware', gu: 'ક્લાઉડ પ્લેટફોર્મ્સ અને ટેકનોલોજી: AWS, Microsoft Azure, GCP, OpenStack, VMware', pages: [ta-data-centre/cloud-platforms], must: [AWS, EC2, S3, Azure, GCP, OpenStack, VMware]}
+      - {no: 7, en: 'Emerging Trends – Edge Computing, Green Data Centres, AI in Data Centre Operations (Overview), Software-Defined Data Centre (SDDC) – Introduction', gu: 'ઉભરતા પ્રવાહો: એજ કમ્પ્યુટિંગ, ગ્રીન ડેટા સેન્ટર્સ, ડેટા સેન્ટર કામગીરીમાં AI, SDDC નો પરિચય', pages: [ta-data-centre/emerging-data-centre], must: [Edge Computing, Green, PUE, AI, SDDC]}
+      - {no: 8, en: Types of Network Storage, gu: નેટવર્ક સ્ટોરેજના પ્રકારો, pages: [ta-data-centre/storage-das-nas-san], must: [Object, Block, File]}
+      - {no: 9, en: Government Community Cloud (GCC) and Its Services, gu: Government Community Cloud (GCC) અને તેની સર્વિસિસ, pages: [ta-data-centre/meghraj-gcc], must: [GCC, STQC]}
+
+  - part: B
+    section: ta-cyber-security
+    title_en: Cyber Security, Network Security
+    title_gu: સાયબર સિક્યોરિટી અને નેટવર્ક સિક્યોરિટી
+    items:
+      - {no: 1, en: 'Cyber Security Fundamentals – Information Security Principles (CIA), Cyber Threats, Vulnerabilities, Risks, and Security Concepts', gu: 'સાયબર સિક્યોરિટીના મૂળભૂત સિદ્ધાંતો: માહિતી સુરક્ષાના સિદ્ધાંતો (CIA Triad), સાયબર જોખમો, ખામીઓ, જોખમો અને સુરક્ષાના ખ્યાલો', pages: [ta-cyber-security/security-fundamentals], must: [Confidentiality, Integrity, Availability, Threat, Vulnerability, Risk]}
+      - {no: 2, en: 'Cyber Threats and Attacks – Malware, Ransomware, Phishing, Social Engineering, Botnets, DDoS, and Password Attacks', gu: 'સાયબર જોખમો અને હુમલા: માલવેર, રેન્સમવેર, ફિશિંગ, સોશિયલ એન્જિનિયરિંગ, બોટનેટ્સ, DDoS, અને પાસવર્ડ એટેક્સ', pages: [ta-cyber-security/cyber-attacks], must: [Malware, Ransomware, Phishing, Social Engineering, Botnet, DDoS, Brute Force, Dictionary]}
+      - {no: 3, en: 'Data and Network Security – Encryption, Hashing, IAM/IDAM, Authentication, Authorization, MFA/2FA, Access Control, Firewalls, IDS/IPS, VPN, Endpoint Security, Wi-Fi Security, and Zero Trust Security', gu: 'ડેટા અને નેટવર્ક સિક્યોરિટી: એન્ક્રિપ્શન, હેશિંગ, IAM/IDAM, ઓથેન્ટિકેશન, ઓથોરાઇઝેશન, MFA/2FA, એક્સેસ કંટ્રોલ, ફાયરવોલ, IDS/IPS, VPN, એન્ડપોઇન્ટ સિક્યોરિટી, Wi-Fi સિક્યોરિટી અને ઝીરો ટ્રસ્ટ', pages: [ta-cyber-security/encryption-hashing, ta-cyber-security/iam-mfa-access, ta-cyber-security/firewall-ids-endpoint, ta-cyber-security/wifi-zero-trust], must: [AES, RSA, SHA, IDAM, MFA, 2FA, RBAC, Firewall, IDS, IPS, VPN, EDR, WPA3, Zero Trust]}
+      - {no: 4, en: 'Security Operations and Incident Management – SOC, SIEM, Incident Response, Digital Forensics, Vulnerability Assessment, Penetration Testing (VAPT), and Ethical Hacking (Basics)', gu: 'સિક્યોરિટી ઓપરેશન્સ અને ઇન્સિડન્ટ મેનેજમેન્ટ: SOC, SIEM, ઇન્સિડન્ટ રિસ્પોન્સ, ડિજિટલ ફોરેન્સિક્સ, VAPT અને એથિકલ હેકિંગ (મૂળભૂત)', pages: [ta-cyber-security/soc-siem-incident, ta-cyber-security/vapt-forensics-hacking], must: [SOC, SIEM, Incident Response, Forensics, Chain of Custody, VAPT, Penetration Testing, White hat]}
+      - {no: 5, en: 'Cyber Security Governance – CERT-In, NIC-CERT, NCCC, NCIIPC, Cyber Swachhta Kendra (CSK), I4C, Cyber Surakshit Bharat, and National Cyber Security Frameworks', gu: 'સાયબર સિક્યોરિટી ગવર્નન્સ: CERT-In, NIC-CERT, NCCC, NCIIPC, ભારત સાયબર સ્વચ્છતા કેન્દ્ર (CSK), I4C, સાયબર સુરક્ષિત ભારત, અને નેશનલ સાયબર સિક્યોરિટી ફ્રેમવર્ક્સ', pages: [ta-cyber-security/cyber-agencies, ta-cyber-security/policies-frameworks], must: [CERT-In, NIC-CERT, NCCC, NCIIPC, Cyber Swachhta Kendra, I4C, Cyber Surakshit Bharat, '1930']}
+      - {no: 6, en: 'Cyber Laws and Compliance – Information Technology Act, 2000, Digital Personal Data Protection (DPDP) Act, National Cyber Security Policy, and International Cyber Security Frameworks', gu: 'સાયબર કાયદાઓ અને પાલન: IT એક્ટ 2000, DPDP એક્ટ, નેશનલ સાયબર સિક્યોરિટી પોલિસી, અને આંતરરાષ્ટ્રીય સાયબર સિક્યોરિટી ફ્રેમવર્ક્સ', pages: [ta-cyber-security/it-act, ta-cyber-security/dpdp-act, ta-cyber-security/policies-frameworks], must: ['66', 66F, 43A, Data Principal, Data Fiduciary, National Cyber Security Policy, ISO 27001, NIST]}
+      - {no: 7, en: 'Cyber Security Best Practices – Identity and Access Management (IAM), Password Management, Email and Internet Security, Secure Remote Access, Mobile Security, Cyber Hygiene, and Security Awareness, KPI, Digital Certificates', gu: 'સાયબર સિક્યોરિટીની શ્રેષ્ઠ પદ્ધતિઓ: IAM, પાસવર્ડ મેનેજમેન્ટ, ઇમેઇલ અને ઇન્ટરનેટ સિક્યોરિટી, સિક્યોર રિમોટ એક્સેસ, મોબાઇલ સિક્યોરિટી, સાયબર હાઇજીન, સિક્યોરિટી અવેરનેસ, KPI, ડિજિટલ સર્ટિફિકેટ્સ', pages: [ta-cyber-security/best-practices, ta-cyber-security/iam-mfa-access, ta-cyber-security/pki-certificates], must: [Password Manager, SPF, DKIM, DMARC, Remote Access, MDM, Cyber Hygiene, KPI, MTTD, Digital Certificate]}
+      - {no: 8, en: 'Data Centre Security – Identity and Access Management (IAM), Encryption (Basic Concepts), Network Security Fundamentals, Zero Trust Architecture (Overview), Monitoring, Logging, and Auditing', gu: 'ડેટા સેન્ટર સિક્યોરિટી: IAM, એન્ક્રિપ્શન (મૂળભૂત), નેટવર્ક સિક્યોરિટીના મૂળભૂત સિદ્ધાંતો, ઝીરો ટ્રસ્ટ આર્કિટેક્ચર, મોનિટરિંગ, લોગિંગ અને ઓડિટિંગ', pages: [ta-cyber-security/data-centre-security], must: [IAM, Encryption, Zero Trust, Monitoring, Logging, Audit]}
+      - {no: 9, en: 'OWASP Top 10, Secure Coding Practices, PKI Architecture, Digital Certificates (expand), Security Awareness Lifecycle', gu: 'OWASP Top 10, સિક્યોર કોડિંગ પદ્ધતિઓ, PKI આર્કિટેક્ચર અને ડિજિટલ સર્ટિફિકેટ્સ, સિક્યોરિટી અવેરનેસ લાઇફસાયકલ', pages: [ta-cyber-security/owasp-secure-coding, ta-cyber-security/pki-certificates, ta-cyber-security/best-practices], must: [OWASP, Injection, Broken Access Control, Input Validation, Certificate Authority, X.509, Awareness Lifecycle]}
+
+  - part: B
+    section: ta-egovernance
+    title_en: e-Governance
+    title_gu: ઇ-ગવર્નન્સ
+    items:
+      - {no: 1, en: 'e-Governance Fundamentals – Concept, Objectives, and Benefits of e-Governance, Principles of Good Governance, Digital Transformation in Government, Digital India Programme, e-Governance Service Delivery Framework', gu: 'ઇ-ગવર્નન્સના મૂળભૂત સિદ્ધાંતો: ખ્યાલ, ઉદ્દેશ્યો અને ફાયદા, સુશાસન સિદ્ધાંતો, સરકારમાં ડિજિટલ ટ્રાન્સફોર્મેશન, ડિજિટલ ઇન્ડિયા પ્રોગ્રામ, ઇ-ગવર્નન્સ સર્વિસ ડિલિવરી ફ્રેમવર્ક', pages: [ta-egovernance/egov-basics, ta-egovernance/digital-transformation, ta-egovernance/service-delivery], must: [SMART, Good Governance, Digital Transformation, Digital India, Service Delivery]}
+      - {no: 2, en: 'e-Governance Models – G2G, G2C, G2B, G2E, B2C', gu: 'ઇ-ગવર્નન્સના પ્રકારો: G2G, G2C, G2B, G2E, B2C', pages: [ta-egovernance/egov-models], must: [G2G, G2C, G2B, G2E, B2C]}
+      - {no: 3, en: 'Digital Government Platforms and Interoperability – APIs and API Gateway (Basic Concepts), Electronic Data Interchange (EDI), System Interoperability, Data Exchange and Integration, Collaborative Digital Platforms (Overview)', gu: 'ડિજિટલ ગવર્નમેન્ટ પ્લેટફોર્મ્સ અને ઇન્ટરઓપરેબિલિટી: APIs અને API ગેટવે, EDI, સિસ્ટમ ઇન્ટરઓપરેબિલિટી, ડેટા એક્સચેન્જ અને ઇન્ટિગ્રેશન, સહયોગી ડિજિટલ પ્લેટફોર્મ્સ', pages: [ta-egovernance/interoperability-api], must: [API Gateway, EDI, Interoperability, Data Exchange, Collaborative]}
+      - {no: 4, en: Online Service Delivery and Grievance Redressal Systems, gu: ઓનલાઇન સર્વિસ ડિલિવરી અને ફરિયાદ નિવારણ પ્રણાલીઓ (Grievance Redressal Systems), pages: [ta-egovernance/grievance-redressal, ta-egovernance/service-delivery], must: [CPGRAMS, SWAGAT, Grievance]}
+      - {no: 5, en: 'IT Governance and Service Management – IT Governance Principles, IT/ITeS Policies in Government, COBIT 2019 (Overview)', gu: 'IT ગવર્નન્સ અને સર્વિસ મેનેજમેન્ટ: IT ગવર્નન્સના સિદ્ધાંતો, સરકારમાં IT/ITeS નીતિઓ, COBIT 2019', pages: [ta-egovernance/it-governance-cobit], must: [COBIT, ITIL, EDM, APO]}
+      - {no: 6, en: 'Smart Governance – Smart Cities and Smart Villages, Digital Public Services, Digital Public Infrastructure (DPI), e-Health, e-Education, e-Employment, and e-Agriculture, Geographic Information System (GIS) Applications, Citizen-Centric Service Delivery', gu: 'સ્માર્ટ ગવર્નન્સ: સ્માર્ટ સિટીઝ અને સ્માર્ટ વિલેજ, ડિજિટલ જાહેર સેવાઓ, DPI, ઇ-હેલ્થ, ઇ-એજ્યુકેશન, ઇ-એમ્પ્લોયમેન્ટ, ઇ-એગ્રીકલ્ચર, GIS એપ્લિકેશન્સ, નાગરિક-કેન્દ્રિત સેવા વિતરણ', pages: [ta-egovernance/smart-cities-villages, ta-egovernance/dpi-digital-services, ta-egovernance/sector-services, ta-egovernance/gis, ta-egovernance/service-delivery], must: [Smart Cities Mission, Smart Village, DPI, ABDM, DIKSHA, NCS, e-NAM, GIS, Citizen Charter]}
+      - {no: 7, en: 'Digital India and Public Digital Infrastructure – Digital Payments Ecosystem (UPI, AePS, NETC, etc.), Digital Identity (Aadhaar – Overview), DigiLocker, Entity Locker (Overview), eSign, Digital Signatures (Overview), Digital Libraries and Digital Public Infrastructure (DPI)', gu: 'ડિજિટલ ઇન્ડિયા અને સાર્વજનિક ડિજિટલ ઇન્ફ્રાસ્ટ્રક્ચર: ડિજિટલ પેમેન્ટ્સ (UPI, AePS, NETC વગેરે), ડિજિટલ આઇડેન્ટિટી, ડિજિલોકર, એન્ટિટી લોકર, eSign, ડિજિટલ સિગ્નેચર, ડિજિટલ લાઇબ્રેરીઓ અને DPI', pages: [ta-egovernance/digital-payments, ta-egovernance/digital-identity, ta-egovernance/ogd-digital-libraries, ta-egovernance/dpi-digital-services], must: [UPI, AePS, NETC, FASTag, Aadhaar, DigiLocker, Entity Locker, eSign, Digital Signature, Digital Library, India Stack]}
+      - {no: 8, en: Open Government Data (OGD) Platform (Overview), gu: ઓપન ગવર્નમેન્ટ ડેટા (OGD) પ્લેટફોર્મ, pages: [ta-egovernance/ogd-digital-libraries], must: [OGD, data.gov.in, NDSAP]}
+      - {no: 9, en: 'Privacy and Data Protection (Basic Concepts), Accessibility and Inclusive Digital Services', gu: 'પ્રાઇવસી અને ડેટા પ્રોટેક્શન, એક્સેસિબિલિટી અને સમાવેશી ડિજિટલ સેવાઓ', pages: [ta-egovernance/privacy-accessibility], must: [Privacy, Data Protection, Accessibility, GIGW, WCAG]}
+      - {no: 10, en: India Enterprise Architecture (IndEA), gu: ઇન્ડિયા એન્ટરપ્રાઇઝ આર્કિટેક્ચર (IndEA), pages: [ta-egovernance/indea-mdds-openapi], must: [IndEA]}
+      - {no: 11, en: Metadata & Data Standards (MDDS), gu: મેટાડેટા અને ડેટા સ્ટાન્ડર્ડ્સ (MDDS), pages: [ta-egovernance/indea-mdds-openapi], must: [MDDS, Metadata]}
+      - {no: 12, en: 'Open API Policy, ServicePlus (overview)', gu: 'ઓપન API પોલિસી, ServicePlus', pages: [ta-egovernance/indea-mdds-openapi], must: [Open API, ServicePlus]}
+
+  - part: B
+    section: ta-it-initiatives
+    title_en: General Awareness of IT/ITeS Initiatives by Gujarat State and Central Governments
+    title_gu: ગુજરાત રાજ્ય અને કેન્દ્ર સરકાર દ્વારા IT/ITeS પહેલોની સામાન્ય જાગૃતિ
+    items:
+      - {no: 1, en: 'National e-Governance Ecosystem – National e-Governance Plan (NeGP), National e-Governance Division (NeGD), Ministry of Electronics and Information Technology (MeitY) Initiatives', gu: 'રાષ્ટ્રીય ઇ-ગવર્નન્સ ઇકોસિસ્ટમ: NeGP, NeGD, MeitY ની પહેલો', pages: [ta-it-initiatives/negp-negd-meity], must: [NeGP, NeGD, MeitY, '2006']}
+      - {no: 2, en: 'Digital India and National Digital Initiatives – Mission Mode Projects (MMPs), e-Kranti, UMANG, DigiLocker, Aadhaar, e-Sign, API Setu, BharatNet, Open Network for Digital Commerce (ONDC), MeghRaj (GI Cloud)', gu: 'ડિજિટલ ઇન્ડિયા અને રાષ્ટ્રીય ડિજિટલ પહેલો: MMPs, e-Kranti, UMANG, DigiLocker, e-Sign, API Setu, BharatNet, ONDC, MeghRaj', pages: [ta-it-initiatives/mmp-ekranti, ta-it-initiatives/national-digital-initiatives], must: [MMP, e-Kranti, UMANG, DigiLocker, Aadhaar, API Setu, BharatNet, ONDC, MeghRaj]}
+      - {no: 3, en: 'Gujarat: Digital Gujarat Portal, eGram Vishwagram, IFMS, SWAGAT, AnyROR, eOlakh, eSarkar, GSWAN, Gujarat State Data Centre, RoW Gujarat Portal, Jan Seva Kendra, iKhedut', gu: 'ગુજરાત: ડિજિટલ ગુજરાત પોર્ટલ, ઈ-ગ્રામ વિશ્વગ્રામ, IFMS, સ્વાગત (SWAGAT), AnyROR, eOlakh, eSarkar, GSWAN, GSDC, RoW ગુજરાત પોર્ટલ, જન સેવા કેન્દ્ર, iKhedut', pages: [ta-it-initiatives/gujarat-portals, ta-it-initiatives/gujarat-infrastructure], must: [Digital Gujarat, eGram, IFMS, SWAGAT, AnyROR, eOlakh, eSarkar, GSWAN, GSDC, RoW, Jan Seva Kendra, iKhedut]}
+      - {no: 4, en: 'e-Governance Policies and Programmes – National e-Governance Plan (NeGP), Digital Government Initiatives, Citizen-Centric Digital Services, Digital Inclusion and Service Delivery', gu: 'ઇ-ગવર્નન્સ નીતિઓ અને કાર્યક્રમો: NeGP, ડિજિટલ ગવર્નમેન્ટ પહેલો, નાગરિક-કેન્દ્રિત ડિજિટલ સેવાઓ, ડિજિટલ સમાવેશ અને સેવા વિતરણ', pages: [ta-it-initiatives/negp-negd-meity, ta-it-initiatives/digital-inclusion], must: [Digital Inclusion, PMGDISHA, CSC]}
+      - {no: 5, en: 'Government IT Policies – Gujarat IT/ITeS Policy (2022–27), Science, Technology and Innovation Policy of Gujarat, National AI Mission and Emerging Technology Initiatives (Overview)', gu: 'સરકારી IT નીતિઓ: ગુજરાત IT/ITeS નીતિ (2022-27), STI નીતિ, નેશનલ AI મિશન અને ઉભરતી ટેકનોલોજી પહેલો', pages: [ta-it-initiatives/gujarat-policies, ta-it-initiatives/ai-mission-emerging], must: [IT/ITeS, 2022-27, STI, IndiaAI, Semiconductor]}
+      - {no: 6, en: 'Government Organizations in IT – MeitY, NIC, NeGD, CERT-In, C-DAC, STPI, DST, DIT, GIL', gu: 'IT ક્ષેત્રની સરકારી સંસ્થાઓ: MeitY, NIC, NeGD, CERT-In, C-DAC, STPI, DST, DIT, GIL', pages: [ta-it-initiatives/it-organizations], must: [MeitY, NIC, NeGD, CERT-In, C-DAC, STPI, DST, DIT, GIL]}
+
+  - part: B
+    section: ta-emerging-tech
+    title_en: Emerging Technologies
+    title_gu: ઉભરતી ટેકનોલોજીઓ
+    items:
+      - {no: 1, en: 'Artificial Intelligence (AI) – Fundamentals, Types of AI, AI Applications, AI Governance, and Responsible AI, AI Agents, Agentic AI, Explainable AI', gu: 'આર્ટિફિશિયલ ઇન્ટેલિજન્સ (AI): મૂળભૂત સિદ્ધાંતો, AI ના પ્રકારો, AI ના ઉપયોગો, AI ગવર્નન્સ, જવાબદાર AI, AI એજન્ટ્સ, એજન્ટિક AI, એક્સપ્લેનેબલ AI (XAI)', pages: [ta-emerging-tech/ai-fundamentals, ta-emerging-tech/responsible-ai, ta-emerging-tech/ai-agents], must: [Artificial Intelligence, Narrow AI, AGI, AI Governance, Responsible AI, AI Agent, Agentic AI, XAI, Bias]}
+      - {no: 2, en: 'Generative AI – Large Language Models (LLMs), Prompt Engineering, Applications, Limitations, and Responsible Use', gu: 'જેનરેટિવ AI (GenAI): લાર્જ લેંગ્વેજ મોડેલ્સ (LLMs), પ્રોમ્પ્ટ એન્જિનિયરિંગ, ઉપયોગો, મર્યાદાઓ અને જવાબદાર ઉપયોગ', pages: [ta-emerging-tech/generative-ai, ta-emerging-tech/prompt-engineering], must: [LLM, Transformer, Prompt Engineering, Hallucination, Zero-shot, Few-shot, RAG]}
+      - {no: 3, en: 'Machine Learning (ML) – Fundamentals, Learning Techniques, Algorithms, and Applications', gu: 'મશીન લર્નિંગ (ML): મૂળભૂત સિદ્ધાંતો, લર્નિંગ પદ્ધતિઓ, અલ્ગોરિધમ્સ અને ઉપયોગો', pages: [ta-emerging-tech/machine-learning, ta-emerging-tech/ml-algorithms], must: [Supervised, Unsupervised, Reinforcement, Overfitting, Regression, Decision Tree, K-Means, SVM, Confusion Matrix]}
+      - {no: 4, en: 'Blockchain Technology – Distributed Ledger, Smart Contracts, Consensus Mechanisms, Cryptography, and Applications', gu: 'બ્લોકચેન ટેકનોલોજી: ડિસ્ટ્રિબ્યુટેડ લેજર, સ્માર્ટ કોન્ટ્રાક્ટ્સ, કોન્સન્સસ મિકેનિઝમ્સ, ક્રિપ્ટોગ્રાફી અને ઉપયોગો', pages: [ta-emerging-tech/blockchain], must: [Distributed Ledger, Smart Contract, Consensus, Proof of Work, Proof of Stake, Hash]}
+      - {no: 5, en: 'Internet of Things (IoT) – Architecture, Sensors, Communication Protocols, Edge Computing, and Smart Applications', gu: 'ઇન્ટરનેટ ઓફ થિંગ્સ (IoT): આર્કિટેક્ચર, સેન્સર્સ, કમ્યુનિકેશન પ્રોટોકોલ્સ, એજ કમ્પ્યુટિંગ અને સ્માર્ટ એપ્લિકેશન્સ', pages: [ta-emerging-tech/iot], must: [Sensor, Actuator, MQTT, CoAP, LoRaWAN, Edge Computing]}
+      - {no: 6, en: 'High Performance Computing (HPC) and Supercomputing – Concepts, National Supercomputing Mission, and Applications', gu: 'હાઇ પર્ફોર્મન્સ કમ્પ્યુટિંગ (HPC) અને સુપરકમ્પ્યુટિંગ: ખ્યાલો, નેશનલ સુપરકમ્પ્યુટિંગ મિશન અને ઉપયોગો', pages: [ta-emerging-tech/hpc-supercomputing], must: [HPC, FLOPS, National Supercomputing Mission, PARAM, C-DAC]}
+      - {no: 7, en: 'Quantum Computing – Fundamentals, Qubits, Quantum Communication, Quantum Cryptography, National Quantum Mission, and Applications', gu: 'ક્વોન્ટમ કમ્પ્યુટિંગ: મૂળભૂત સિદ્ધાંતો, ક્યુબિટ્સ (Qubits), ક્વોન્ટમ કમ્યુનિકેશન, ક્વોન્ટમ ક્રિપ્ટોગ્રાફી, નેશનલ ક્વોન્ટમ મિશન અને ઉપયોગો', pages: [ta-emerging-tech/quantum-computing], must: [Qubit, Superposition, Entanglement, QKD, National Quantum Mission, "6,003"]}
+      - {no: 8, en: 'Spatial Computing – GIS, Digital Twins, Augmented Reality (AR), Virtual Reality (VR), Mixed Reality (MR), and Applications', gu: 'સ્પેશિયલ કમ્પ્યુટિંગ (Spatial Computing): GIS, ડિજિટલ ટ્વિન્સ, AR, VR, MR અને ઉપયોગો', pages: [ta-emerging-tech/spatial-computing], must: [Spatial Computing, GIS, Digital Twin, Augmented Reality, Virtual Reality, Mixed Reality]}
+      - {no: 9, en: 'Emerging Digital Technologies – Edge Computing, Robotics, 5G/6G, Digital Identity, and Future Technology Trends', gu: 'ઉભરતી ડિજિટલ ટેકનોલોજીઓ: એજ કમ્પ્યુટિંગ, રોબોટિક્સ, 5G/6G, ડિજિટલ આઇડેન્ટિટી અને ભવિષ્યના ટેકનોલોજી પ્રવાહો', pages: [ta-emerging-tech/edge-robotics-6g], must: [Edge Computing, Robotics, 6G, Digital Identity]}
+      - {no: 10, en: 'Federated Learning, Privacy Enhancing Technologies', gu: 'ફેડરેટેડ લર્નિંગ, પ્રાઇવસી એન્હાન્સિંગ ટેકનોલોજીઓ (PETs)', pages: [ta-emerging-tech/federated-learning-pets], must: [Federated Learning, Differential Privacy, Homomorphic Encryption, PETs]}
+
+  - part: B
+    section: ta-ict-trends
+    title_en: Current Trends and Recent Advancement in the Field of Information and Communication Technology
+    title_gu: ICT ક્ષેત્રે વર્તમાન પ્રવાહો અને તાજેતરની પ્રગતિ
+    items:
+      - {no: 1, en: Current Trends and Recent Advancement in the Field of Information and Communication Technology, gu: ICT ક્ષેત્રે વર્તમાન પ્રવાહો અને તાજેતરની પ્રગતિ, pages: [ta-ict-trends/ai-trends-2026, ta-ict-trends/semiconductor-electronics, ta-ict-trends/telecom-connectivity, ta-ict-trends/cyber-quantum-trends, ta-ict-trends/india-digital-numbers], must: ['2026', Semicon, 5G, AI, Quantum]}

@@ -7,6 +7,8 @@ use App\Models\MockAttempt;
 use App\Models\Topic;
 use App\Services\ContentParser;
 use App\Support\CurrentUser;
+use App\Support\Exams;
+use App\Support\Syllabus;
 use Illuminate\Support\Facades\Cache;
 
 class PageController extends Controller
@@ -14,8 +16,44 @@ class PageController extends Controller
     public function home()
     {
         $counts = Topic::selectRaw('section, count(*) as n')->groupBy('section')->pluck('n', 'section');
+        $exams = Exams::all()->map(function ($exam, $slug) use ($counts) {
+            $sections = Exams::sections($slug);
 
-        return view('home', ['sections' => config('tutor.sections'), 'counts' => $counts]);
+            return $exam + [
+                'slug' => $slug,
+                'topics' => $sections->sum(fn ($s) => $counts[$s['slug']] ?? 0),
+                'mocks' => Mock::where('exam', $slug)->count(),
+            ];
+        });
+
+        return view('home', ['exams' => $exams]);
+    }
+
+    public function exam(string $exam)
+    {
+        $meta = $this->examMeta($exam);
+        $counts = Topic::selectRaw('section, count(*) as n')->groupBy('section')->pluck('n', 'section');
+
+        return view('exam', [
+            'exam' => $meta,
+            'sections' => Exams::sections($exam),
+            'counts' => $counts,
+            'mocks' => Mock::where('exam', $exam)->count(),
+        ]);
+    }
+
+    public function syllabus(string $exam)
+    {
+        $meta = $this->examMeta($exam);
+        abort_unless($meta['syllabus'], 404);
+
+        return view('syllabus', [
+            'exam' => $meta,
+            'syllabus' => Syllabus::load($exam),
+            'sections' => Exams::sections($exam)->keyBy('slug'),
+            'topics' => Topic::whereIn('section', Exams::sections($exam)->pluck('slug'))
+                ->get(['section', 'slug', 'title_gu'])->keyBy(fn ($t) => $t->section.'/'.$t->slug),
+        ]);
     }
 
     public function section(string $section)
@@ -23,7 +61,7 @@ class PageController extends Controller
         $meta = $this->sectionMeta($section);
         $topics = Topic::where('section', $section)->orderBy('order')->get();
 
-        return view('section', compact('meta', 'topics'));
+        return view('section', compact('meta', 'topics') + ['exam' => Exams::get($meta['exam'])]);
     }
 
     public function topic(string $section, string $slug)
@@ -35,6 +73,7 @@ class PageController extends Controller
 
         return view('topic', [
             'meta' => $meta,
+            'wide' => $meta['exam'] !== 'prelim', // detailed tables wrap instead of scrolling sideways
             'topic' => $topic,
             'prev' => $siblings[$i - 1] ?? null,
             'next' => $siblings[$i + 1] ?? null,
@@ -51,12 +90,15 @@ class PageController extends Controller
 
     public function revision(ContentParser $parser, ?string $section = null)
     {
-        $sections = collect(config('tutor.sections'))->where('marks', '>', 0)->values();
+        $exam = $section ? Exams::ofSection($section) : Exams::current();
+        abort_unless($exam, 404);
+        $sections = Exams::revisionSections($exam);
         $meta = $section ? $sections->firstWhere('slug', $section) : null;
         abort_if($section && ! $meta, 404);
         $html = null;
         if ($meta) {
             $path = config('tutor.content_path')."/revision-{$section}.md";
+            abort_unless(is_file($path), 404);
             $html = Cache::remember("revision:{$section}:".filemtime($path), 3600, fn () => $parser->parseFile($path)['html']);
         }
 
@@ -67,21 +109,49 @@ class PageController extends Controller
     {
         $attempts = MockAttempt::where('user_id', CurrentUser::get()->id)->whereNotNull('submitted_at')
             ->latest('submitted_at')->get()->groupBy('mock_id');
+        // The exam the reader is in comes first.
+        $current = Exams::current();
+        $groups = Mock::orderBy('slug')->get()->groupBy('exam')
+            ->sortBy(fn ($mocks, $exam) => $exam === $current ? 0 : 1);
 
-        return view('mocks', ['mocks' => Mock::orderBy('slug')->get(), 'attempts' => $attempts]);
+        return view('mocks', ['groups' => $groups, 'exams' => Exams::all(), 'attempts' => $attempts]);
     }
 
     public function mockResult(MockAttempt $attempt)
     {
         abort_unless($attempt->user_id === CurrentUser::get()->id && $attempt->submitted_at, 404);
         $topics = Topic::get(['section', 'slug', 'title_gu'])->keyBy(fn ($t) => $t->section.'/'.$t->slug);
+        $sections = collect(config('tutor.sections'))->keyBy('slug');
+        $exam = Exams::get($attempt->mock->exam) ?? Exams::get(array_key_first(config('tutor.exams')));
+
+        // Exams with separate parts (Part A / Part B) need the pass mark in every part.
+        $parts = collect($exam['parts'] ?? [])->map(function ($part, $key) use ($attempt, $sections, $exam) {
+            $rows = collect($attempt->section_results)->filter(fn ($r, $s) => ($sections[$s]['part'] ?? null) === $key);
+            if ($rows->isEmpty()) {
+                return null;
+            }
+            $total = $rows->sum('total');
+            $score = $rows->sum('score');
+
+            return $part + ['total' => $total, 'score' => $score, 'need' => $total * $exam['pass_percent'] / 100, 'pass' => $score >= $total * $exam['pass_percent'] / 100];
+        })->filter();
 
         return view('mock-result', [
             'attempt' => $attempt,
             'mock' => $attempt->mock,
+            'exam' => $exam,
+            'parts' => $parts,
             'topics' => $topics,
-            'sections' => collect(config('tutor.sections'))->keyBy('slug'),
+            'sections' => $sections,
         ]);
+    }
+
+    private function examMeta(string $exam): array
+    {
+        $meta = Exams::get($exam);
+        abort_unless($meta, 404);
+
+        return $meta;
     }
 
     private function sectionMeta(string $section): array

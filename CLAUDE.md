@@ -126,6 +126,17 @@ refresh it before each exam, verify every fact from 2+ sources). Mock papers hav
 Time plan per section, order to attack sections, when to guess under −0.25
 (guess only when at least 1 option is ruled out), common traps.
 
+## Second exam: Technical Assistant, Class-3 (Advt 456/2026-27, added 2026-12-26)
+Separate section, slug `ta`, home page `/exam/ta`. Notice: `docs/source/GSSSB_202627_456.pdf` (detailed syllabus = Annexure-I).
+- 210 MCQs, 180 minutes, −0.25. Part A 90 (Reasoning 30, Maths 30, Constitution 10, Current affairs 10, Comprehension 10),
+  Part B 120 (technical). **40% needed in each part separately.**
+- Content: `content/ta-*/` (19 folders), `content/revision-ta-*.md`, papers `mocks/mock-ta-NN.md` (front matter `exam: ta`).
+  Old prelim pages were copied and extended; the prelim pages themselves are not changed by TA work.
+- `content/ta-syllabus.yaml` maps every notice line to its pages and to words that must appear there. Shown at
+  `/exam/ta/syllabus`; checked by `tests/Feature/TaSyllabusTest.php`. Update it when a page is renamed or added.
+- Exams, parts and sections are set in `config/tutor.php`. Fact sources: `docs/ta-sources.md`.
+- Refresh `ta-current-affairs`, `ta-it-initiatives` and `ta-ict-trends` before the exam (state as of Dec 2026).
+
 ## Quality loop (run after the first full draft, then repeat)
 1. Write a new mock paper in `mocks/mock-NN.md`: 120 MCQs in GSSSB style
    (Reasoning 60, Maths 30, English 15, Gujarati 15), with answers.
