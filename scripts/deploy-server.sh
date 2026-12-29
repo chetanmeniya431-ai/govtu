@@ -164,7 +164,7 @@ for u in "http://127.0.0.1:$PORT/up" "https://$DOMAIN/up" "https://$DOMAIN/" "ht
 done
 echo
 echo "    Done. Site: https://$DOMAIN"
-echo "    Next deploys: push to main → Jenkins job 'govtu' (Jenkinsfile) with DEPLOY_PATH=$DIR"
+echo "    Next deploys: push to main, then Jenkins job 'govtu' → Build Now"
 }
 
 main "$@"

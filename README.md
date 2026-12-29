@@ -19,6 +19,6 @@ Content lives in `content/{section}/*.md` and `mocks/*.md`. After editing:
        curl -fsSL https://raw.githubusercontent.com/chetanmeniya431-ai/govtu/main/scripts/deploy-server.sh | bash
    It clones to `/srv/govtu`, writes a production `.env` (random DB passwords, APP_DEBUG=false,
    bound to 127.0.0.1:8014), builds, starts, adds the nginx site and checks the URLs. Safe to re-run.
-3. Jenkins: new Pipeline job `govtu` from this repo (Jenkinsfile), credential `vps-deploy`,
-   parameters `DEPLOY_HOST=root@<server>` and `DEPLOY_PATH=/srv/govtu`. Every push to `main`
-   is built, tested, deployed and health-checked.
+3. Later deploys: run the tests, push to `main`, then open the Jenkins job `govtu` and click **Build Now**
+   (no parameters). It logs in to the host like the other Nirmantra jobs and runs `scripts/deploy.sh`.
+   A push alone does not deploy. The job is a Pipeline from this repo (branch `main`, script path `Jenkinsfile`).
