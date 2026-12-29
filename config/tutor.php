@@ -24,8 +24,9 @@ return [
             'pass_percent' => 40,
             'summary' => 'ભાગ A (90 ગુણ): તર્ક, ગણિત, બંધારણ, વર્તમાન પ્રવાહો, ગદ્ય સમજ. ભાગ B (120 ગુણ): IT વિષયો.',
             'parts' => [
-                'A' => ['title_gu' => 'ભાગ A', 'marks' => 90],
-                'B' => ['title_gu' => 'ભાગ B (ટેક્નિકલ)', 'marks' => 120],
+                'A' => ['title_gu' => 'ભાગ A', 'title_en' => 'Part A', 'marks' => 90],
+                // bilingual = pages also exist in English (content-en/), with a language switch
+                'B' => ['title_gu' => 'ભાગ B (ટેક્નિકલ)', 'title_en' => 'Part B (Technical)', 'marks' => 120, 'bilingual' => true],
             ],
             'syllabus' => 'ta-syllabus.yaml',
         ],
@@ -63,6 +64,7 @@ return [
     ],
 
     'content_path' => base_path('content'),
+    'content_en_path' => base_path('content-en'), // English versions, same file names as content/
     'mocks_path' => base_path('mocks'),
 
     // Marking scheme: both notices (468/2026-27 and 456/2026-27) cut 1/4 mark for a wrong answer.

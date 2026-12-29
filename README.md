@@ -6,6 +6,7 @@ with timed mock tests (−0.25 marking), plus a full course for the Technical As
 
 ## Run locally
     cp .env.example .env && docker compose up -d      # → http://localhost:8014
+English versions of the Technical Assistant Part B pages live in `content-en/` (same file names).
 Content lives in `content/{section}/*.md` and `mocks/*.md`. After editing:
     docker compose exec app php artisan tutor:import
 

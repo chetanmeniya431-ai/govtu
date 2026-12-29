@@ -6,13 +6,17 @@
 
     @php($lastPart = null)
     @foreach ($syllabus as $g)
+        @php($lang = \App\Support\Lang::of($sections[$g['section']]))
         @if ($g['part'] !== $lastPart)
             @php($lastPart = $g['part'])
-            <h2 class="mt-8 border-b border-emerald-200 pb-1 text-xl font-bold text-emerald-800">{{ $exam['parts'][$lastPart]['title_gu'] }} <span class="text-base font-normal text-gray-500">({{ $exam['parts'][$lastPart]['marks'] }} ગુણ)</span></h2>
+            <div class="mt-8 flex flex-wrap items-center justify-between gap-2 border-b border-emerald-200 pb-1">
+                <h2 class="text-xl font-bold text-emerald-800">{{ \App\Support\Lang::title($exam['parts'][$lastPart], $lang) }} <span class="text-base font-normal text-gray-500">({{ $exam['parts'][$lastPart]['marks'] }} {{ $lang === 'en' ? 'marks' : 'ગુણ' }})</span></h2>
+                @if (\App\Support\Lang::bilingual($sections[$g['section']]))<x-lang-toggle />@endif
+            </div>
         @endif
         <h3 class="mt-6 font-bold">
-            <a href="{{ route('section', $g['section']) }}" class="hover:text-emerald-700">{{ $g['title_gu'] }}</a>
-            <span class="font-normal text-gray-500">({{ $g['title_en'] }}{{ $sections[$g['section']]['marks'] ? ' · '.$sections[$g['section']]['marks'].' ગુણ' : '' }})</span></h3>
+            <a href="{{ route('section', $g['section']) }}" class="hover:text-emerald-700">{{ \App\Support\Lang::title($g, $lang) }}</a>
+            <span class="font-normal text-gray-500">({{ $lang === 'en' ? $g['title_gu'] : $g['title_en'] }}{{ $sections[$g['section']]['marks'] ? ' · '.$sections[$g['section']]['marks'].' ગુણ' : '' }})</span></h3>
         <ol class="mt-2 space-y-2">
             @foreach ($g['items'] as $item)
                 <li class="rounded-lg border border-gray-200 bg-white px-4 py-3 text-sm shadow-sm">
@@ -22,7 +26,7 @@
                         @foreach ($item['pages'] as $p)
                             @php($t = $topics[$p] ?? null)
                             @if ($t)
-                                <a href="{{ route('topic', explode('/', $p)) }}" class="rounded-full bg-emerald-50 px-2.5 py-0.5 text-emerald-800 hover:bg-emerald-100">{{ $t->title_gu }}</a>
+                                <a href="{{ route('topic', explode('/', $p)) }}" class="rounded-full bg-emerald-50 px-2.5 py-0.5 text-emerald-800 hover:bg-emerald-100">{{ \App\Support\Lang::title($t, $lang) }}</a>
                             @else
                                 <span class="rounded-full bg-gray-100 px-2.5 py-0.5 text-gray-500">{{ $p }} — તૈયાર થાય છે</span>
                             @endif

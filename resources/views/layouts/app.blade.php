@@ -1,10 +1,11 @@
 @php
     use App\Support\Exams;
+    use App\Support\Lang;
     $navExam = Exams::current();
     $navExamMeta = Exams::get($navExam);
     $navSections = Exams::sections($navExam);
     $navTopics = \App\Models\Topic::whereIn('section', $navSections->pluck('slug'))->orderBy('order')
-        ->get(['section', 'slug', 'title_gu', 'order'])->groupBy('section');
+        ->get(['section', 'slug', 'title_gu', 'title_en', 'order'])->groupBy('section');
     $currentSection = request()->route('section');
 @endphp
 <!DOCTYPE html>
@@ -46,22 +47,24 @@
                 <div class="my-3 border-t border-gray-100"></div>
                 @php($lastPart = null)
                 @foreach ($navSections as $s)
+                    @php($navLang = Lang::of($s))
                     @if (($s['part'] ?? null) !== $lastPart)
                         @php($lastPart = $s['part'] ?? null)
                         @if ($lastPart)
-                            <div class="px-2 pt-3 pb-1 text-xs font-bold tracking-wide text-gray-400">{{ $navExamMeta['parts'][$lastPart]['title_gu'] }} · {{ $navExamMeta['parts'][$lastPart]['marks'] }} ગુણ</div>
+                            <div class="px-2 pt-3 pb-1 text-xs font-bold tracking-wide text-gray-400">{{ Lang::title($navExamMeta['parts'][$lastPart], $navLang) }} · {{ $navExamMeta['parts'][$lastPart]['marks'] }} {{ $navLang === 'en' ? 'marks' : 'ગુણ' }}</div>
+                            @if (Lang::bilingual($s))<x-lang-toggle class="mx-2 mb-1" />@endif
                         @endif
                     @endif
                     <div x-data="{ open: @js($currentSection === $s['slug']) }">
                         <button type="button" @click="open = !open" class="flex w-full items-center justify-between rounded-md px-2 py-1.5 text-left font-semibold hover:bg-gray-50 {{ $currentSection === $s['slug'] ? 'text-emerald-700' : '' }}">
-                            <span>{{ $s['title_gu'] }} <span class="font-normal text-gray-400">({{ $s['title_en'] }})</span></span>
+                            <span>{{ Lang::title($s, $navLang) }} @if ($navLang !== 'en')<span class="font-normal text-gray-400">({{ $s['title_en'] }})</span>@endif</span>
                             <span class="text-xs text-gray-400" x-text="open ? '−' : '+'"></span>
                         </button>
                         <div x-show="open" class="ml-2 border-l border-gray-100 pl-2">
-                            <a href="{{ route('section', $s['slug']) }}" class="block px-2 py-1 text-gray-500 hover:text-emerald-700">બધા વિષય →</a>
+                            <a href="{{ route('section', $s['slug']) }}" class="block px-2 py-1 text-gray-500 hover:text-emerald-700">{{ $navLang === 'en' ? 'All topics →' : 'બધા વિષય →' }}</a>
                             @foreach ($navTopics[$s['slug']] ?? [] as $t)
                                 <a href="{{ route('topic', [$t->section, $t->slug]) }}"
-                                   class="block rounded px-2 py-1 hover:bg-emerald-50 {{ request()->route('slug') === $t->slug && $currentSection === $t->section ? 'bg-emerald-50 font-medium text-emerald-800' : 'text-gray-700' }}">{{ $t->title_gu }}</a>
+                                   class="block rounded px-2 py-1 hover:bg-emerald-50 {{ request()->route('slug') === $t->slug && $currentSection === $t->section ? 'bg-emerald-50 font-medium text-emerald-800' : 'text-gray-700' }}">{{ Lang::title($t, $navLang) }}</a>
                             @endforeach
                         </div>
                     </div>

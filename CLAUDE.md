@@ -136,6 +136,11 @@ Separate section, slug `ta`, home page `/exam/ta`. Notice: `docs/source/GSSSB_20
   `/exam/ta/syllabus`; checked by `tests/Feature/TaSyllabusTest.php`. Update it when a page is renamed or added.
 - Exams, parts and sections are set in `config/tutor.php`. Fact sources: `docs/ta-sources.md`.
 - Refresh `ta-current-affairs`, `ta-it-initiatives` and `ta-ict-trends` before the exam (state as of Dec 2026).
+- **Part B in two languages (user decision 2026-12-29):** all 13 Part B sections and their revision pages also exist in English
+  in `content-en/`, with the same file names as `content/` (front matter only `title_en`). One ગુજરાતી | English switch changes the
+  whole part (cookie `read_lang`, `app/Support/Lang.php`, `'bilingual' => true` in `config/tutor.php`). Part A, the prelim exam and
+  the mock papers stay Gujarati. When a Part B page changes, change both files; `tests/Feature/LanguageTest.php` checks that every
+  page has an English version with the same structure and no Gujarati left in it.
 
 ## Quality loop (run after the first full draft, then repeat)
 1. Write a new mock paper in `mocks/mock-NN.md`: 120 MCQs in GSSSB style

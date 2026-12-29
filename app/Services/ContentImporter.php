@@ -29,6 +29,8 @@ class ContentImporter
             $meta = $parsed['meta'];
             $slug = preg_replace('/^\d+-/', '', basename($file, '.md'));
 
+            $english = config('tutor.content_en_path')."/{$section}/".basename($file);
+
             $topic = Topic::updateOrCreate(
                 ['section' => $section, 'slug' => $slug],
                 [
@@ -37,6 +39,7 @@ class ContentImporter
                     'title_en' => $meta['title_en'] ?? Str::headline($slug),
                     'marks_weight' => (int) ($meta['marks_weight'] ?? 0),
                     'body_html' => $parsed['html'],
+                    'body_html_en' => is_file($english) ? $this->parser->parseFile($english)['html'] : null,
                     'mcqs' => $parsed['mcqs'],
                 ],
             );

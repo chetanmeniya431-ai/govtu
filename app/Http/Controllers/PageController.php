@@ -8,6 +8,7 @@ use App\Models\Topic;
 use App\Services\ContentParser;
 use App\Support\CurrentUser;
 use App\Support\Exams;
+use App\Support\Lang;
 use App\Support\Syllabus;
 use Illuminate\Support\Facades\Cache;
 
@@ -27,6 +28,12 @@ class PageController extends Controller
         });
 
         return view('home', ['exams' => $exams]);
+    }
+
+    /** Remember the reading language and go back to the page the reader was on. */
+    public function language(string $lang)
+    {
+        return redirect()->back(fallback: route('home'))->withCookie(cookie()->forever(Lang::COOKIE, $lang));
     }
 
     public function exam(string $exam)
@@ -52,7 +59,7 @@ class PageController extends Controller
             'syllabus' => Syllabus::load($exam),
             'sections' => Exams::sections($exam)->keyBy('slug'),
             'topics' => Topic::whereIn('section', Exams::sections($exam)->pluck('slug'))
-                ->get(['section', 'slug', 'title_gu'])->keyBy(fn ($t) => $t->section.'/'.$t->slug),
+                ->get(['section', 'slug', 'title_gu', 'title_en'])->keyBy(fn ($t) => $t->section.'/'.$t->slug),
         ]);
     }
 
@@ -61,18 +68,19 @@ class PageController extends Controller
         $meta = $this->sectionMeta($section);
         $topics = Topic::where('section', $section)->orderBy('order')->get();
 
-        return view('section', compact('meta', 'topics') + ['exam' => Exams::get($meta['exam'])]);
+        return view('section', compact('meta', 'topics') + ['exam' => Exams::get($meta['exam']), 'lang' => Lang::of($meta)]);
     }
 
     public function topic(string $section, string $slug)
     {
         $meta = $this->sectionMeta($section);
         $topic = Topic::where(['section' => $section, 'slug' => $slug])->firstOrFail();
-        $siblings = Topic::where('section', $section)->orderBy('order')->get(['id', 'section', 'slug', 'title_gu', 'order']);
+        $siblings = Topic::where('section', $section)->orderBy('order')->get(['id', 'section', 'slug', 'title_gu', 'title_en', 'order']);
         $i = $siblings->search(fn ($t) => $t->id === $topic->id);
 
         return view('topic', [
             'meta' => $meta,
+            'lang' => Lang::of($meta),
             'wide' => $meta['exam'] !== 'prelim', // detailed tables wrap instead of scrolling sideways
             'topic' => $topic,
             'prev' => $siblings[$i - 1] ?? null,
@@ -96,13 +104,18 @@ class PageController extends Controller
         $meta = $section ? $sections->firstWhere('slug', $section) : null;
         abort_if($section && ! $meta, 404);
         $html = null;
+        $lang = $meta ? Lang::of($meta) : 'gu';
         if ($meta) {
-            $path = config('tutor.content_path')."/revision-{$section}.md";
+            $file = "/revision-{$section}.md";
+            $path = config('tutor.content_path').$file;
+            if ($lang === 'en' && is_file(config('tutor.content_en_path').$file)) {
+                $path = config('tutor.content_en_path').$file;
+            }
             abort_unless(is_file($path), 404);
-            $html = Cache::remember("revision:{$section}:".filemtime($path), 3600, fn () => $parser->parseFile($path)['html']);
+            $html = Cache::remember("revision:{$lang}:{$section}:".filemtime($path), 3600, fn () => $parser->parseFile($path)['html']);
         }
 
-        return view('revision', compact('sections', 'meta', 'html'));
+        return view('revision', compact('sections', 'meta', 'html', 'lang'));
     }
 
     public function mocks()

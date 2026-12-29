@@ -15,18 +15,22 @@
     @php($lastPart = null)
     <div class="mt-6 grid gap-3 sm:grid-cols-2">
         @foreach ($sections as $s)
+            @php($lang = \App\Support\Lang::of($s))
             @if (($s['part'] ?? null) !== $lastPart)
                 @php($lastPart = $s['part'] ?? null)
                 @if ($lastPart)
-                    <h2 class="mt-2 text-lg font-bold text-emerald-800 sm:col-span-2">{{ $exam['parts'][$lastPart]['title_gu'] }} <span class="text-sm font-normal text-gray-500">({{ $exam['parts'][$lastPart]['marks'] }} ગુણ)</span></h2>
+                    <div class="mt-2 flex flex-wrap items-center justify-between gap-2 sm:col-span-2">
+                        <h2 class="text-lg font-bold text-emerald-800">{{ \App\Support\Lang::title($exam['parts'][$lastPart], $lang) }} <span class="text-sm font-normal text-gray-500">({{ $exam['parts'][$lastPart]['marks'] }} {{ $lang === 'en' ? 'marks' : 'ગુણ' }})</span></h2>
+                        @if (\App\Support\Lang::bilingual($s))<x-lang-toggle />@endif
+                    </div>
                 @endif
             @endif
             <a href="{{ route('section', $s['slug']) }}" class="rounded-lg border border-gray-200 bg-white p-4 shadow-sm hover:border-emerald-300">
                 <div class="flex items-baseline justify-between gap-2">
-                    <span class="font-semibold">{{ $s['title_gu'] }}</span>
+                    <span class="font-semibold">{{ \App\Support\Lang::title($s, $lang) }}</span>
                     <span class="shrink-0 text-sm text-emerald-700">{{ $s['marks'] ? $s['marks'].' ગુણ' : ($s['marks'] === 0 ? 'સહાયક' : '') }}</span>
                 </div>
-                <div class="text-sm text-gray-500">{{ $s['title_en'] }} · {{ $counts[$s['slug']] ?? 0 }} વિષય</div>
+                <div class="text-sm text-gray-500">{{ $lang === 'en' ? $s['title_gu'] : $s['title_en'] }} · {{ $counts[$s['slug']] ?? 0 }} {{ $lang === 'en' ? 'topics' : 'વિષય' }}</div>
             </a>
         @endforeach
     </div>

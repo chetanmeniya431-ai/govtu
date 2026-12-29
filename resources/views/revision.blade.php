@@ -1,4 +1,4 @@
-@extends('layouts.app', ['title' => $meta ? $meta['title_gu'].' — રિવિઝન' : 'છેલ્લી રિવિઝન'])
+@extends('layouts.app', ['title' => $meta ? \App\Support\Lang::title($meta, $lang).($lang === 'en' ? ' — Revision' : ' — રિવિઝન') : 'છેલ્લી રિવિઝન'])
 @section('content')
     <div class="cheat">
         <div class="no-print flex flex-wrap items-center justify-between gap-3">
@@ -13,12 +13,13 @@
             @foreach ($sections as $s)
                 <a href="{{ route('revision', $s['slug']) }}"
                    class="rounded-md border px-3 py-1.5 text-sm font-medium {{ ($meta['slug'] ?? null) === $s['slug'] ? 'border-emerald-600 bg-emerald-600 text-white' : 'border-gray-300 bg-white text-gray-700 hover:border-emerald-300' }}">
-                    {{ $s['title_gu'] }}@if ($s['marks']) <span class="opacity-70">({{ $s['marks'] }})</span>@endif</a>
+                    {{ \App\Support\Lang::title($s, \App\Support\Lang::of($s)) }}@if ($s['marks']) <span class="opacity-70">({{ $s['marks'] }})</span>@endif</a>
             @endforeach
         </nav>
 
         @if ($html)
-            <article class="content {{ ($meta['exam'] ?? '') !== 'prelim' ? 'content-wrap ' : '' }}mt-6 rounded-lg border border-gray-200 bg-white p-4 shadow-sm sm:p-6 print:border-0 print:p-0 print:shadow-none">
+            @if (\App\Support\Lang::bilingual($meta))<x-lang-toggle class="mt-4" />@endif
+            <article lang="{{ $lang }}" class="content {{ ($meta['exam'] ?? '') !== 'prelim' ? 'content-wrap ' : '' }}mt-6 rounded-lg border border-gray-200 bg-white p-4 shadow-sm sm:p-6 print:border-0 print:p-0 print:shadow-none">
                 {!! $html !!}
             </article>
         @else
