@@ -44,6 +44,9 @@
                 <a href="{{ route('cheat-sheet') }}" class="block rounded-md px-2 py-1.5 font-medium hover:bg-emerald-50">📄 ચીટ શીટ (Cheat sheet)</a>
                 <a href="{{ route('mocks') }}" class="block rounded-md px-2 py-1.5 font-medium hover:bg-emerald-50">⏱ મોક ટેસ્ટ (Mock test)</a>
                 <a href="{{ route('revision') }}" class="block rounded-md px-2 py-1.5 font-medium hover:bg-emerald-50">🔁 છેલ્લી રિવિઝન (Revision)</a>
+                @if ($navExamMeta['formulas'] ?? null)
+                    <a href="{{ route('formulas', $navExam) }}" class="block rounded-md px-2 py-1.5 font-medium hover:bg-emerald-50">🧮 ફક્ત સૂત્ર (Formulas)</a>
+                @endif
                 <div class="my-3 border-t border-gray-100"></div>
                 @php($lastPart = null)
                 @foreach ($navSections as $s)

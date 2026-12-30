@@ -135,6 +135,8 @@ Separate section, slug `ta`, home page `/exam/ta`. Notice: `docs/source/GSSSB_20
 - `content/ta-syllabus.yaml` maps every notice line to its pages and to words that must appear there. Shown at
   `/exam/ta/syllabus`; checked by `tests/Feature/TaSyllabusTest.php`. Update it when a page is renamed or added.
 - Exams, parts and sections are set in `config/tutor.php`. Fact sources: `docs/ta-sources.md`.
+- `content/ta-formulas.md` = one short page with only formulas and "what to use" for TA maths and reasoning (`/exam/ta/formulas`, user request
+  2026-12-30). Topics without a formula are left out; no repeated tricks, nothing that follows from a main formula.
 - Refresh `ta-current-affairs`, `ta-it-initiatives` and `ta-ict-trends` before the exam (state as of Dec 2026).
 - **Part B in two languages (user decision 2026-12-29):** all 13 Part B sections and their revision pages also exist in English
   in `content-en/`, with the same file names as `content/` (front matter only `title_en`). One ગુજરાતી | English switch changes the

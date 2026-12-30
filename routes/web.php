@@ -9,6 +9,7 @@ Route::get('/', [PageController::class, 'home'])->name('home');
 $exams = array_keys(config('tutor.exams'));
 Route::get('/exam/{exam}', [PageController::class, 'exam'])->whereIn('exam', $exams)->name('exam');
 Route::get('/exam/{exam}/syllabus', [PageController::class, 'syllabus'])->whereIn('exam', $exams)->name('syllabus');
+Route::get('/exam/{exam}/formulas', [PageController::class, 'formulas'])->whereIn('exam', $exams)->name('formulas');
 Route::get('/language/{lang}', [PageController::class, 'language'])->whereIn('lang', array_keys(Lang::ALL))->name('language');
 Route::get('/cheat-sheet', [PageController::class, 'cheatSheet'])->name('cheat-sheet');
 Route::get('/revision/{section?}', [PageController::class, 'revision'])->name('revision');

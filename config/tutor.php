@@ -3,6 +3,7 @@
 return [
     // Exams on the site. `parts` (optional) = separately scored parts, each with its own pass mark.
     // `syllabus` (optional) = YAML file in content/ that maps every official syllabus line to pages.
+    // `formulas` (optional) = Markdown file in content/ with only the formulas (maths and reasoning).
     'exams' => [
         'prelim' => [
             'title_gu' => 'વર્ગ-3 કમ્બાઇન્ડ પ્રિલિમ',
@@ -29,6 +30,7 @@ return [
                 'B' => ['title_gu' => 'ભાગ B (ટેક્નિકલ)', 'title_en' => 'Part B (Technical)', 'marks' => 120, 'bilingual' => true],
             ],
             'syllabus' => 'ta-syllabus.yaml',
+            'formulas' => 'ta-formulas.md',
         ],
     ],
 

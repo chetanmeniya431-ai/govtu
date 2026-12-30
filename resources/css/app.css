@@ -55,12 +55,21 @@ button { line-height: 1.6; }
 .cheat .content table { @apply text-xs; }
 .cheat .content td, .cheat .content th { @apply px-1 py-0.5; }
 
+/* Formula page: tight lines, headings are links */
+.formulas .content h3 { @apply mt-4 mb-1 text-base; }
+.formulas .content h3 a { @apply text-emerald-700 no-underline hover:underline; }
+.formulas .content ul, .formulas .content table { @apply my-1; }
+.formulas .content li { @apply my-0.5 text-sm leading-normal; }
+
 @media print {
     @page { size: A4; margin: 10mm; }
     .no-print { display: none !important; }
     body { background: white !important; font-size: 10pt; }
     .cheat .content { columns: 2; column-gap: 8mm; }
-    .cheat .content h2 { break-after: avoid; }
+    .cheat .content h2, .cheat .content h3 { break-after: avoid; }
+    .formulas .content { font-size: 8.5pt; }
+    .formulas .content li { font-size: 8.5pt; line-height: 1.35; margin-block: 0; }
+    .formulas .content h3 { font-size: 9pt; margin-block: 1.5mm 0; }
     .cheat .content table, .cheat .content ul { break-inside: avoid; }
     .cheat .content table { display: table; }
     .content pre { background: white !important; color: black !important; border: 1px solid #ddd; }

@@ -59,6 +59,21 @@ class TaSyllabusTest extends TestCase
         }
     }
 
+    public function test_formula_page_is_linked_and_its_links_work(): void
+    {
+        $this->get('/exam/ta')->assertOk()->assertSee(route('formulas', 'ta'));
+        $html = $this->get('/exam/ta/formulas')->assertOk()->getContent();
+        $markdown = file_get_contents(config('tutor.content_path').'/ta-formulas.md');
+        preg_match_all('~\]\(/([a-z-]+)/([a-z0-9-]+)\)~', $markdown, $links, PREG_SET_ORDER);
+        $this->assertGreaterThan(30, count($links));
+        foreach ($links as [, $section, $slug]) {
+            $this->assertContains($section, ['ta-maths', 'ta-reasoning']);
+            $this->assertTrue(Topic::where(['section' => $section, 'slug' => $slug])->exists(), "{$section}/{$slug}");
+            $this->assertStringContainsString("/{$section}/{$slug}\"", $html);
+        }
+        $this->get('/exam/prelim/formulas')->assertNotFound();
+    }
+
     public function test_full_papers_follow_the_notice_and_link_to_real_pages(): void
     {
         $mocks = Mock::where('exam', 'ta')->get();

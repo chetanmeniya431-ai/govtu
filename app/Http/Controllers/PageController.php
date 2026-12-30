@@ -96,6 +96,17 @@ class PageController extends Controller
         return view('cheat-sheet', ['html' => $html]);
     }
 
+    /** One short page with only the formulas of an exam. */
+    public function formulas(ContentParser $parser, string $exam)
+    {
+        $meta = $this->examMeta($exam);
+        abort_unless($meta['formulas'] ?? null, 404);
+        $path = config('tutor.content_path').'/'.$meta['formulas'];
+        $html = Cache::remember("formulas:{$exam}:".filemtime($path), 3600, fn () => $parser->parseFile($path)['html']);
+
+        return view('formulas', ['html' => $html]);
+    }
+
     public function revision(ContentParser $parser, ?string $section = null)
     {
         $exam = $section ? Exams::ofSection($section) : Exams::current();
