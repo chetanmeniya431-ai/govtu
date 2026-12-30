@@ -22,4 +22,5 @@ Content lives in `content/{section}/*.md` and `mocks/*.md`. After editing:
    bound to 127.0.0.1:8014), builds, starts, adds the nginx site and checks the URLs. Safe to re-run.
 3. Later deploys: run the tests, push to `main`, then open the Jenkins job `govtu` and click **Build Now**
    (no parameters). It logs in to the host like the other Nirmantra jobs and runs `scripts/deploy.sh`.
-   A push alone does not deploy. The job is a Pipeline from this repo (branch `main`, script path `Jenkinsfile`).
+   A push alone does not deploy. The job is a simple job like the other Nirmantra ones. Create or repair it on the
+   server with `bash scripts/setup-jenkins.sh` (asks for the Jenkins login). `Jenkinsfile` does the same as a Pipeline, if ever needed.
