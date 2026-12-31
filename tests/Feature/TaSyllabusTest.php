@@ -165,6 +165,20 @@ class TaSyllabusTest extends TestCase
         $this->assertMatchesRegularExpression('/left: \d+,/', $this->get('/mock/mock-ta-01')->assertOk()->getContent());
     }
 
+    public function test_exam_screen_has_a_tab_per_section_and_repeats_the_passage(): void
+    {
+        foreach (Mock::where('exam', 'ta')->where('scope', 'full')->get() as $mock) {
+            $passages = Livewire::test(MockTest::class, ['slug' => $mock->slug])->viewData('passages');
+            $this->assertCount(8, array_filter($passages), $mock->slug); // 2 passages, 4 more questions on each
+        }
+        $page = Livewire::test(MockTest::class, ['slug' => 'mock-ta-06']);
+        $tabs = $page->viewData('tabs');
+        $this->assertSame([30, 30, 10, 10, 10, 120], array_map(fn ($t) => count($t['qs']), $tabs)); // Part B is one tab
+        $this->assertSame(range(0, 209), array_merge(...array_column($tabs, 'qs')));
+        $this->assertStringContainsString('રમીલાબેન રોજ', $page->viewData('passages')[84]);
+        $this->assertSame(6, substr_count($page->html(), 'role="tab"'));
+    }
+
     public function test_exam_and_syllabus_pages_load(): void
     {
         $this->get('/exam/ta')->assertOk();

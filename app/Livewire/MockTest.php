@@ -5,12 +5,13 @@ namespace App\Livewire;
 use App\Models\Mock;
 use App\Models\MockAttempt;
 use App\Support\CurrentUser;
+use Illuminate\Support\Facades\DB;
 use Livewire\Attributes\Layout;
 use Livewire\Attributes\Locked;
 use Livewire\Attributes\Renderless;
 use Livewire\Component;
 
-#[Layout('layouts.app')]
+#[Layout('layouts.app', ['focus' => true])]
 class MockTest extends Component
 {
     #[Locked]
@@ -29,25 +30,33 @@ class MockTest extends Component
         $this->answers = $attempt->answers;
     }
 
-    /** Saves one answer. Renderless: the page shows the choice itself (a 210-question re-render per tap is slow). */
+    /**
+     * Saves one answer (null = blank). Sets the value instead of toggling it, on the row in the database,
+     * so quick taps or a repeated request cannot bring back or lose an answer.
+     * Returns true so the browser knows the answer has arrived.
+     * Renderless: the page shows the choice itself (a 210-question re-render per tap is slow).
+     */
     #[Renderless]
-    public function choose(int $index, string $letter): void
+    public function choose(int $index, ?string $letter): bool
     {
-        $attempt = $this->attempt();
-        if ($attempt->submitted_at || ! isset($attempt->mock->questions[$index])) {
-            return;
-        }
-        if (($this->answers[$index] ?? null) === $letter) {
-            unset($this->answers[$index]); // tap again to clear: blank costs nothing
-        } elseif (in_array($letter, ['A', 'B', 'C', 'D'], true)) {
-            $this->answers[$index] = $letter;
-        }
-        $attempt->update(['answers' => $this->answers]);
+        return DB::transaction(function () use ($index, $letter) {
+            $attempt = $this->attempt(lock: true);
+            if ($attempt->submitted_at) {
+                return true;
+            }
+            $answers = $attempt->answers;
+            unset($answers[$index]);
+            $attempt->update(['answers' => $answers + $this->valid($attempt->mock, [$index => $letter])]);
+
+            return true;
+        });
     }
 
-    public function submit()
+    /** @param array|null $answers the full answer sheet from the browser, in case an earlier save did not arrive */
+    public function submit(?array $answers = null)
     {
         $attempt = $this->attempt();
+        $sheet = $answers === null ? $attempt->answers : $this->valid($attempt->mock, $answers);
         if (! $attempt->submitted_at) {
             $neg = (float) config('tutor.negative_mark');
             $results = [];
@@ -55,7 +64,7 @@ class MockTest extends Component
                 $r = &$results[$q['section']];
                 $r ??= ['total' => 0, 'correct' => 0, 'wrong' => 0, 'blank' => 0, 'score' => 0.0];
                 $r['total']++;
-                $given = $this->answers[$i] ?? null;
+                $given = $sheet[$i] ?? null;
                 if ($given === null) {
                     $r['blank']++;
                 } elseif ($given === $q['answer']) {
@@ -68,7 +77,7 @@ class MockTest extends Component
                 unset($r);
             }
             $attempt->update([
-                'answers' => $this->answers,
+                'answers' => $sheet,
                 'section_results' => $results,
                 'score' => array_sum(array_column($results, 'score')),
                 'submitted_at' => now(),
@@ -78,10 +87,50 @@ class MockTest extends Component
         return $this->redirectRoute('mock-result', $attempt->id);
     }
 
-    private function attempt(): MockAttempt
+    /** Keeps only A–D answers to questions that exist. */
+    private function valid(Mock $mock, array $answers): array
     {
-        return MockAttempt::with('mock')
+        return array_filter($answers, fn ($letter, $i) => isset($mock->questions[$i]) && in_array($letter, ['A', 'B', 'C', 'D'], true), ARRAY_FILTER_USE_BOTH);
+    }
+
+    private function attempt(bool $lock = false): MockAttempt
+    {
+        return MockAttempt::with('mock')->when($lock, fn ($q) => $q->lockForUpdate())
             ->where('user_id', CurrentUser::get()->id)->findOrFail($this->attemptId);
+    }
+
+    /** Tabs in paper order, each with the numbers (index) of its questions: one per section, or one for a whole part (`tab` in config). */
+    private function tabs(Mock $mock): array
+    {
+        $sections = collect(config('tutor.sections'))->keyBy('slug');
+        $parts = config("tutor.exams.{$mock->exam}.parts") ?? [];
+
+        return collect($mock->questions)->map(fn ($q, $i) => [
+            'i' => $i,
+            'tab' => isset($parts[$sections[$q['section']]['part'] ?? '']['tab']) ? $sections[$q['section']]['part'] : $q['section'],
+        ])->groupBy('tab')
+            ->map(fn ($rows, $slug) => [
+                'slug' => $slug,
+                'title' => $parts[$slug]['tab'] ?? $sections[$slug]['title_gu'] ?? $slug,
+                'part' => $parts[$sections[$slug]['part'] ?? $slug]['title_gu'] ?? null,
+                'qs' => $rows->pluck('i')->all(),
+            ])->values()->all();
+    }
+
+    /** One question is shown at a time, so "(ઉપરનો ફકરો)" / "(Passage above)" questions get their passage again. */
+    private function passages(array $questions): array
+    {
+        $out = [];
+        $passage = null;
+        foreach ($questions as $i => $q) {
+            if (preg_match('/^\((ઉપરનો ફકરો|Passage above)\)/u', $q['question'])) {
+                $out[$i] = $passage;
+            } elseif (($end = strrpos($q['question'], "\n\n")) !== false) {
+                $passage = substr($q['question'], 0, $end);
+            }
+        }
+
+        return $out;
     }
 
     public function render()
@@ -92,7 +141,8 @@ class MockTest extends Component
         return view('livewire.mock-test', [
             'mock' => $attempt->mock,
             'secondsLeft' => max(0, (int) ceil(now()->diffInSeconds($deadline, false))),
-            'sections' => collect(config('tutor.sections'))->keyBy('slug'),
+            'tabs' => $this->tabs($attempt->mock),
+            'passages' => $this->passages($attempt->mock->questions),
         ])->title($attempt->mock->title);
     }
 }

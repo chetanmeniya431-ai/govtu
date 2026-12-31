@@ -17,7 +17,10 @@
     @vite(['resources/css/app.css', 'resources/js/app.js'])
     @livewireStyles
 </head>
+{{-- focus = exam screen: no menu, full width --}}
+@php($focus ??= false)
 <body class="min-h-screen bg-gray-50 text-gray-900 antialiased" x-data="{ menu: false }">
+    @unless ($focus)
     <header class="no-print sticky top-0 z-30 flex items-center gap-3 border-b border-gray-200 bg-white px-4 py-3 lg:hidden">
         <button type="button" @click="menu = !menu" class="rounded-md p-1 text-gray-700 hover:bg-gray-100" aria-label="મેનુ (Menu)">
             <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
@@ -25,8 +28,10 @@
         <a href="{{ route('home') }}" class="font-bold text-emerald-700">GSSSB ટ્યુટર</a>
         <a href="{{ route('exam', $navExam) }}" class="ml-auto truncate text-xs text-gray-500">{{ $navExamMeta['title_gu'] }}</a>
     </header>
+    @endunless
 
     <div class="lg:flex">
+        @unless ($focus)
         <aside :class="menu ? 'block' : 'hidden'" class="no-print fixed inset-0 top-[53px] z-20 overflow-y-auto border-r border-gray-200 bg-white p-4 lg:sticky lg:top-0 lg:block lg:h-screen lg:w-72 lg:shrink-0">
             <a href="{{ route('home') }}" class="mb-3 hidden text-lg font-bold text-emerald-700 lg:block">GSSSB ટ્યુટર</a>
             {{-- Exam switcher --}}
@@ -74,8 +79,9 @@
                 @endforeach
             </nav>
         </aside>
+        @endunless
 
-        <main class="mx-auto w-full max-w-3xl px-4 py-6 lg:py-10">
+        <main class="mx-auto w-full {{ $focus ? 'max-w-7xl' : 'max-w-3xl px-4 py-6 lg:py-10' }}">
             {{ $slot ?? '' }}
             @yield('content')
         </main>

@@ -77,6 +77,10 @@ Quick start:
 3. ~~Practice MCQs on topic pages~~ — removed on user request (2026-12-01); mocks only.
 4. **Mock test mode** — timed 120-question test from `mocks/`, −0.25 marking,
    result per section, and a link from each wrong answer to its topic page.
+   Screen like the computer-based exam (user request 2026-12-31): one tab per section (any section, any time; TA Part B = one
+   tab "કમ્પ્યુટર" with all 120, user decision), one question at a time,
+   question palette with 5 states, mark for review, summary before submit. No site menu during a test (`focus` layout).
+   A question starting with "(ઉપરનો ફકરો)" or "(Passage above)" gets its passage repeated; any other question must stand alone.
 5. **Last-minute revision** (user decision 2026-12-17, replaced the "mark for revision" list) — `/revision/{section}`
    renders `content/revision-{maths,reasoning,english,gujarati,gk}.md`: every topic of the section in a few lines
    (key formulas, rules, tricks), each heading linking to its topic page. Update it when a topic page changes.

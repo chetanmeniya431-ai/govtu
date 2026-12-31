@@ -26,8 +26,9 @@ return [
             'summary' => 'ભાગ A (90 ગુણ): તર્ક, ગણિત, બંધારણ, વર્તમાન પ્રવાહો, ગદ્ય સમજ. ભાગ B (120 ગુણ): IT વિષયો.',
             'parts' => [
                 'A' => ['title_gu' => 'ભાગ A', 'title_en' => 'Part A', 'marks' => 90],
+                // tab = the whole part is one tab in a test (its sections have no separate marks)
                 // bilingual = pages also exist in English (content-en/), with a language switch
-                'B' => ['title_gu' => 'ભાગ B (ટેક્નિકલ)', 'title_en' => 'Part B (Technical)', 'marks' => 120, 'bilingual' => true],
+                'B' => ['title_gu' => 'ભાગ B (ટેક્નિકલ)', 'title_en' => 'Part B (Technical)', 'marks' => 120, 'bilingual' => true, 'tab' => 'કમ્પ્યુટર'],
             ],
             'syllabus' => 'ta-syllabus.yaml',
             'formulas' => 'ta-formulas.md',

@@ -66,7 +66,8 @@ class TutorTest extends TestCase
             ->call('choose', 1, $q[1]['answer'])
             ->call('choose', 2, $wrong(2))
             ->call('choose', 3, $q[3]['answer'])
-            ->call('choose', 3, $q[3]['answer']) // tap again clears → blank
+            ->call('choose', 3, null) // cleared → blank
+            ->call('choose', 999, 'A') // no such question: ignored
             ->call('submit')
             ->assertRedirect();
 
