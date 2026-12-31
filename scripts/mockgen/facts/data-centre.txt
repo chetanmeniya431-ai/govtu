@@ -1,0 +1,94 @@
+# ta-data-centre/data-centre-basics | Data centre Tier
+Tier I = 99.671% — એક જ રસ્તો, વધારાનું સાધન નહીં
+Tier II = 99.741% — થોડાં વધારાનાં સાધન
+Tier III = 99.982% — બંધ કર્યા વગર સમારકામ
+Tier IV = 99.995% — ખામી આવે તોય ચાલે (Fault tolerant)
+# ta-data-centre/data-centre-basics | ડેટા સેન્ટરનો ભાગ
+UPS = વીજળી જતાં તરત થોડી મિનિટ ટેકો
+Diesel generator = લાંબો સમય વીજળી ન હોય ત્યારે
+PDU = રૅકમાં સાધનોને વીજળી વહેંચે
+CRAC = ઓરડાની ઠંડક અને ભેજ જાળવે
+Hot aisle / cold aisle = ગરમ અને ઠંડી હવા અલગ રાખવી
+FM-200 = સાધન બગાડ્યા વગર આગ ઓલવતો ગૅસ
+Raised floor = નીચેથી હવા અને કેબલ માટે ઊંચું ભોંયતળિયું
+? ડેટા સેન્ટર કુલ 1,500 kW વાપરે, તેમાંથી IT સાધન 1,000 kW. PUE? | 1.5 | 0.67 | 2.5 | 500 | કુલ ÷ IT; 1 ની નજીક સારું
+? PUE ની આદર્શ કિંમત? | 1.0 | 0 | 2.0 | 10 | બધી વીજળી IT સાધનને
+# ta-data-centre/storage-das-nas-san | સંગ્રહ
+DAS = સર્વર સાથે સીધી જોડેલી ડિસ્ક
+NAS = નેટવર્ક પર ફાઇલ સ્વરૂપે (NFS, SMB)
+SAN = અલગ ઝડપી નેટવર્ક પર block સ્વરૂપે (Fibre Channel)
+Object storage = ID અને metadata સાથે, જેમ કે S3
+Tape = સૌથી સસ્તો, લાંબા સમયનો સંગ્રહ
+# ta-data-centre/storage-das-nas-san | RAID
+RAID 0 = ફક્ત ઝડપ (striping), સુરક્ષા નહીં
+RAID 1 = પૂરી નકલ (mirroring)
+RAID 5 = એક parity, ઓછામાં ઓછી 3 ડિસ્ક
+RAID 6 = બે parity, ઓછામાં ઓછી 4 ડિસ્ક
+RAID 10 = નકલ + ઝડપ, ઓછામાં ઓછી 4 ડિસ્ક, અડધી ક્ષમતા
+# ta-data-centre/backup-lifecycle | Backup શબ્દ
+3-2-1 નિયમ = 3 નકલ, 2 જુદાં માધ્યમ, 1 બીજી જગ્યાએ
+RPO = કેટલા સમયનો ડેટા ખોવાય તો ચાલે
+RTO = કેટલા સમયમાં પાછું ચાલુ થવું જોઈએ
+Snapshot = કોઈ એક ક્ષણની ઝડપી છબી
+Immutable backup = નક્કી મુદત સુધી બદલી કે ભૂંસી ન શકાય
+Archive = ભાગ્યે જ જોઈતો જૂનો ડેટા લાંબો સમય
+? રોજ રાત્રે 12 વાગ્યે backup થાય છે. વધુમાં વધુ કેટલો ડેટા ખોવાઈ શકે? | 24 કલાકનો | 12 કલાકનો | 1 કલાકનો | કંઈ નહીં | RPO = 24 કલાક
+? Ransomware સામે સૌથી ઉપયોગી backup? | Offline / immutable નકલ | એ જ કમ્પ્યુટરના બીજા drive માં | સતત જોડાયેલી USB | ફક્ત RAID 1 | જોડાયેલી નકલ પણ encrypt થઈ જાય
+# ta-data-centre/ha-bcp-dr | HA / DR શબ્દ
+Hot site = તરત ચાલુ થાય, ડેટા સહિત તૈયાર
+Warm site = સાધન છે, ડેટા થોડો જૂનો
+Cold site = ફક્ત જગ્યા અને વીજળી
+BCP = આફતમાં પણ મહત્ત્વનું કામ ચાલુ રાખવાની યોજના
+DRP = IT સિસ્ટમ પાછી ઊભી કરવાની યોજના
+Active-active = બંને સર્વર એકસાથે કામ કરે
+Active-passive = બીજું સર્વર ફક્ત રાહ જુએ
+Failover = બગડતાં બીજા પર આપમેળે જવું
+# ta-data-centre/virtualization | Virtualization
+Type 1 hypervisor = સીધું હાર્ડવેર પર, જેમ કે ESXi
+Type 2 hypervisor = OS ની ઉપર, જેમ કે VirtualBox
+Live migration = બંધ કર્યા વગર VM બીજા સર્વર પર
+VM sprawl = બિનજરૂરી VM વધી જવાં
+VDI = સર્વર પર ચાલતું desktop, ગમે ત્યાંથી
+Guest OS = VM ની અંદરનું operating system
+# ta-data-centre/containers-kubernetes | Kubernetes
+Pod = સૌથી નાનો એકમ, એક કે વધુ container
+Node = જેના પર pod ચાલે તે મશીન
+Deployment = કેટલી નકલ ચલાવવી તે સાચવે
+Service = pod બદલાય તોય એક સ્થિર સરનામું
+etcd = cluster ની બધી સ્થિતિનો key-value સંગ્રહ
+kubelet = દરેક node પર pod ચલાવનાર
+Namespace = એક cluster ના તાર્કિક ભાગ
+? 5 નકલમાંથી એક pod બંધ થયું. Kubernetes શું કરે? | આપમેળે નવું pod બનાવે | બધાં pod બંધ કરે | ઈમેલ મોકલી રાહ જુએ | કંઈ નહીં | Self-healing
+# ta-data-centre/cloud-computing | Cloud મોડેલ
+IaaS = સર્વર, ડિસ્ક, નેટવર્ક ભાડે — OS તમે સંભાળો
+PaaS = તૈયાર મંચ — ફક્ત code તમારો
+SaaS = તૈયાર સોફ્ટવેર — ફક્ત વાપરો
+Public cloud = ઘણા ગ્રાહક માટે, ઇન્ટરનેટ પર
+Private cloud = એક જ સંસ્થા માટે
+Hybrid cloud = ખાનગી અને જાહેર સાથે
+Community cloud = સરખી જરૂરવાળી સંસ્થાઓ માટે
+? Gmail કયું cloud મોડેલ છે? | SaaS | PaaS | IaaS | DaaS | તૈયાર વાપરો
+? NIST મુજબ cloud ના કેટલા આવશ્યક ગુણ? | 5 | 3 | 4 | 7 | 5 ગુણ, 3 સેવા, 4 deployment
+# ta-data-centre/meghraj-gcc | સરકારી cloud
+MeghRaj = ભારત સરકારની GI Cloud પહેલ
+STQC = cloud કંપનીનું ઑડિટ કરનાર સંસ્થા
+MeitY = cloud કંપનીને empanel કરનાર મંત્રાલય
+NIC = સરકારનો National Cloud ચલાવનાર
+GeM = સરકારી વિભાગ cloud સેવા ખરીદે તે મંચ
+Government Community Cloud = ફક્ત સરકારી વિભાગો માટે અલગ રાખેલો cloud
+? સરકારી ડેટા માટે empanelled cloud ની મુખ્ય શરત? | ડેટા ભારતમાં જ રહે | ડેટા અમેરિકામાં રહે | સેવા મફત હોય | ફક્ત Windows હોય | Data localisation
+# ta-data-centre/cloud-platforms | AWS સેવા
+EC2 = આભાસી સર્વર
+S3 = Object સંગ્રહ
+RDS = સંભાળેલો relational ડેટાબેઝ
+Lambda = Serverless function
+VPC = અલગ આભાસી નેટવર્ક
+IAM = વપરાશકર્તા અને પરવાનગી
+CloudWatch = નજર અને ચેતવણી
+# ta-data-centre/emerging-data-centre | નવા પ્રવાહ
+Edge data centre = વપરાશકર્તાની નજીક નાનું કેન્દ્ર
+Hyperscale = હજારો સર્વરવાળું બહુ મોટું કેન્દ્ર
+Liquid cooling = GPU ને પ્રવાહીથી ઠંડા કરવાં
+Hyperconverged = ગણતરી, સંગ્રહ, નેટવર્ક એક ખોખામાં
+Green data centre = નવીનીકરણીય વીજળી, ઓછું PUE
+Software-defined data centre = બધું સાધન સોફ્ટવેરથી ગોઠવાય

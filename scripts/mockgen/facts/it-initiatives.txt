@@ -1,0 +1,95 @@
+# ta-it-initiatives/negp-negd-meity | NeGP
+NeGP = 18 મે 2006 ની રાષ્ટ્રીય ઇ-ગવર્નન્સ યોજના
+NeGD = 2009 ની MeitY ની આયોજન ટુકડી
+NIC = 1976 થી સરકારી સિસ્ટમ બનાવે-ચલાવે
+MeitY = IT અને ઇલેક્ટ્રોનિક્સ મંત્રાલય
+DARPG = વહીવટી સુધારા અને લોક ફરિયાદ વિભાગ
+? NeGP ની શરૂઆતમાં કેટલા Mission Mode Project હતા? | 27 | 31 | 44 | 8 | 27 → 31 → 44
+? e-Kranti હેઠળ કેટલા Mission Mode Project? | 44 | 27 | 31 | 9 | 25 માર્ચ 2015
+# ta-it-initiatives/mmp-ekranti | -
+? CCTNS (પોલીસ) કયા પ્રકારનો Mission Mode Project છે? | State MMP | Central MMP | Integrated MMP | Private MMP | ગૃહ મંત્રાલયનું હોવા છતાં State
+? e-Courts કયા પ્રકારનો Mission Mode Project છે? | Integrated | Central | State | District | CSC પણ Integrated
+? પાસપોર્ટ સેવા કયા પ્રકારનો Mission Mode Project છે? | Central | State | Integrated | Municipal | આખા દેશનું એક કામ
+? જમીન રેકર્ડ કયા પ્રકારનો Mission Mode Project છે? | State | Central | Integrated | Private | જિલ્લા સ્તરનું કામ
+? e-Kranti નું સૂત્ર? | Transforming e-Governance for Transforming Governance | Minimum Government, Maximum Governance | Power to Empower | AI for All | Power to Empower = Digital India
+? e-Kranti નો સિદ્ધાંત 'Transformation and not Translation' શું કહે છે? | કાગળની નકલ નહીં, પ્રક્રિયા બદલો | ભાષાંતર બંધ કરો | બધું અંગ્રેજીમાં કરો | જૂની રીત જાળવો | GPR ફરજિયાત
+# ta-it-initiatives/national-digital-initiatives | રાષ્ટ્રીય પહેલ
+UMANG = એક એપમાં હજારો સરકારી સેવા
+DigiLocker = ડિજિટલ દસ્તાવેજનું ખાનું
+MyGov = નાગરિકનો મત અને સૂચન
+GeM = સરકારી ખરીદી
+ONDC = બધાં વેચનાર માટે ખુલ્લું online બજાર
+BharatNet = ગ્રામ પંચાયત સુધી ફાઇબર
+BHASHINI = ભારતીય ભાષાનું AI ભાષાંતર
+API Setu = સરકારી API નું મંચ
+# ta-it-initiatives/national-digital-initiatives | પહેલનું વર્ષ
+MyGov = 2014
+DigiLocker = 2015
+GeM = 2016
+UMANG = 2017
+API Setu = 2020
+ONDC = 2021
+BHASHINI = 2022
+? ONDC કયા વિભાગ હેઠળ છે? | DPIIT (વાણિજ્ય) | MeitY | DoT | DARPG | ફસામણી: MeitY નહીં
+? BharatNet કયા વિભાગ હેઠળ છે? | DoT | MeitY | DPIIT | પંચાયતી રાજ | Digital Bharat Nidhi માંથી
+? USOF નું નવું નામ? | Digital Bharat Nidhi | BharatNet | PM-WANI | e-Kranti | Telecom Act 2023
+# ta-it-initiatives/digital-inclusion | ડિજિટલ સમાવેશ
+PMGDISHA = ગામના લોકોને ડિજિટલ સાક્ષરતા
+PM-WANI = દુકાનેથી જાહેર Wi-Fi
+VLE = CSC ચલાવનાર
+VCE = eGram કેન્દ્ર ચલાવનાર
+સેવા સેતુ = ગામમાં સેવાનો કૅમ્પ
+Digital divide = ઇન્ટરનેટવાળા અને વગરના વચ્ચેનો ફરક
+? PMGDISHA માં એક ઘરમાંથી કેટલી વ્યક્તિને તાલીમ? | 1 | 2 | 4 | બધાને | ઉંમર 14–60
+# ta-it-initiatives/gujarat-portals | ગુજરાતનું પોર્ટલ
+AnyROR = જમીનના 7/12 અને 8-અ જોવા
+iORA = બિનખેતી, વારસાઈ જેવી મહેસૂલી અરજી
+GARVI = મિલકત દસ્તાવેજની નોંધણી
+eOlakh = જન્મ-મરણ પ્રમાણપત્ર
+iKhedut = ખેડૂતની સબસિડીની અરજી
+OJAS = સરકારી ભરતીની અરજી
+Digital Gujarat = આવક, જાતિના દાખલા અને શિષ્યવૃત્તિ
+e-Samaj Kalyan = SC/OBC યોજનાની અરજી
+eNagar = નગરપાલિકાની સેવા
+# ta-it-initiatives/gujarat-portals | ગામનો નમૂનો
+નમૂનો 7 = જમીનની માલિકી, પ્રકાર અને બોજો
+નમૂનો 12 = કયો પાક વાવ્યો અને સિંચાઈ
+નમૂનો 8-અ = એક ખાતેદારની બધી જમીન
+નમૂનો 6 = હક પત્રક, ફેરફારની નોંધ
+# ta-it-initiatives/gujarat-infrastructure | ગુજરાતનું IT માળખું
+GSWAN = રાજ્યની કચેરીઓને જોડતું નેટવર્ક
+GSDC = રાજ્યનું ડેટા સેન્ટર
+GSOC = રાજ્યની સાયબર સુરક્ષા પર નજર
+eSarkar = કચેરીની ફાઇલ અને ટપાલ online
+IFMS = બજેટ, તિજોરી, બિલ, પગાર
+GFGNL = રાજ્યમાં ફાઇબર પાથરતી કંપની
+RoW પોર્ટલ = કેબલ માટે ખોદકામની મંજૂરી
+? eSarkar કઈ જૂની સિસ્ટમની જગ્યાએ આવ્યું? | IWDMS | IFMS | GSWAN | OJAS | ફાઇલ અને e-Tapal
+? IFMS કયા વિભાગનું છે? | નાણાં | મહેસૂલ | કૃષિ | પંચાયત | F = Finance
+# ta-it-initiatives/gujarat-policies | ગુજરાતની નીતિ
+IT/ITeS Policy = 2022–27; 1 લાખ નોકરીનું લક્ષ્ય
+Data Centre Policy = 2026–29; 7.5 GW નું લક્ષ્ય
+GCC Policy 2.0 = 2026–31; 250+ કેન્દ્ર
+SpaceTech Policy = 2025–30; દેશમાં પહેલું રાજ્ય
+STI Policy = 2026–31; નોડલ GUJCOST
+Semiconductor Policy = નોડલ GSEM; દેશની પહેલી રાજ્ય ચિપ નીતિ
+? ગુજરાત IT/ITeS નીતિ 2022–27 માં IT નિકાસનું લક્ષ્ય? | ₹25,000 કરોડ | ₹3,000 કરોડ | ₹1 લાખ કરોડ | ₹10,000 કરોડ | ₹3,000 કરોડથી વધારી
+# ta-it-initiatives/ai-mission-emerging | રાષ્ટ્રીય મિશન
+IndiaAI Mission = ₹10,371.92 કરોડ, માર્ચ 2024
+National Quantum Mission = ₹6,003.65 કરોડ, એપ્રિલ 2023
+India Semiconductor Mission 1.0 = ₹76,000 કરોડ, ડિસેમ્બર 2021
+Semicon 2.0 = ₹1,27,500 કરોડ, જુલાઈ 2026
+National Supercomputing Mission = ₹4,500 કરોડ, 2015
+? National Quantum Mission કયા વિભાગનું છે? | DST | MeitY | DoT | DRDO | AI, Semicon = MeitY
+? IndiaAI Mission નો ડેટા મંચ? | AIKosh | API Setu | BHASHINI | data.gov.in | Datasets Platform
+? IndiaAI Mission ના કેટલા સ્તંભ? | 7 | 9 | 5 | 3 | Compute થી Safe & Trusted AI
+# ta-it-initiatives/it-organizations | IT સંસ્થા
+C-DAC = PARAM બનાવનાર, પુણે, MeitY
+C-DOT = ટેલિકોમ સંશોધન, DoT
+GIL = 1999 ની સરકારી IT કંપની, ખરીદી
+DIT (ગુજરાત) = 2016 ની ICT અને e-Governance નિયામક કચેરી
+GUJCOST = વિજ્ઞાન-ટેકનોલોજીનો પ્રચાર
+GSEM = Semiconductor અને electronics મિશન
+GSBTM = Biotechnology મિશન
+ISR = ભૂકંપ સંશોધન, ગાંધીનગર
+STPI = સોફ્ટવેર નિકાસ પાર્ક

@@ -1,0 +1,169 @@
+# ta-cyber-security/security-fundamentals | સુરક્ષાનો ગુણ
+Confidentiality = ફક્ત હકદાર જ વાંચી શકે
+Integrity = ડેટા રસ્તામાં બદલાયો નથી
+Availability = જોઈએ ત્યારે સેવા મળે
+Non-repudiation = મોકલનાર પછી ના ન પાડી શકે
+Authentication = તમે કોણ છો તેની ખાતરી
+Authorization = તમને શું કરવાની છૂટ છે
+Accounting = કોણે શું કર્યું તેની નોંધ
+? DDoS હુમલો CIA માંથી સીધું શું તોડે? | Availability | Confidentiality | Integrity | Non-repudiation | સેવા બંધ થાય
+? પરિણામની ફાઇલમાં કોઈએ ગુણ બદલ્યા. શું તૂટ્યું? | Integrity | Availability | Confidentiality | Authentication | ડેટા બદલાયો
+? Vulnerability, threat અને risk માં સાચું? | Vulnerability = નબળાઈ, threat = સંભવિત હુમલો | Vulnerability = હુમલાખોર | Threat = નબળાઈ | Risk = antivirus | Risk = બંને મળે ત્યારે નુકસાનની શક્યતા
+# ta-cyber-security/cyber-attacks | Malware
+Virus = ફાઇલ સાથે ચોંટે, ફાઇલ ખોલતાં ફેલાય
+Worm = જાતે નેટવર્ક પર ફેલાય
+Trojan = ઉપયોગી એપના વેશમાં
+Ransomware = ફાઇલ encrypt કરી પૈસા માગે
+Spyware = છાનામાના માહિતી ભેગી કરે
+Rootkit = OS ની અંદર છુપાઈ admin કાબૂ રાખે
+Keylogger = દબાવેલી દરેક key નોંધે
+Botnet = કાબૂમાં લીધેલાં હજારો સાધનનું જૂથ
+# ta-cyber-security/cyber-attacks | હુમલો
+Phishing = ખોટા ઈમેલથી પાસવર્ડ કઢાવવો
+Spear phishing = એક ચોક્કસ વ્યક્તિને નિશાન
+Whaling = મોટા અધિકારીને નિશાન
+Vishing = ફોન કૉલથી છેતરવું
+Smishing = SMS થી છેતરવું
+Man-in-the-middle = બે જણની વાત વચ્ચેથી સાંભળવી
+Zero-day = સુધારો (patch) આવ્યા પહેલાંની ખામીનો ઉપયોગ
+Password spraying = એક સામાન્ય પાસવર્ડ ઘણાં ખાતાં પર
+Credential stuffing = બીજે ચોરાયેલી login જોડી અહીં અજમાવવી
+? QR કોડ મોકલી 'સ્કૅન કરો, પૈસા મળશે' કહે. સાચી વાત? | પૈસા મેળવવા QR કે PIN જોઈએ નહીં — ઠગાઈ | સ્કૅન કરો તો જ પૈસા મળે | PIN આપવો સલામત | બેંકની નવી રીત | PIN ફક્ત મોકલવા
+# ta-cyber-security/encryption-hashing | Cryptography
+AES = Symmetric, 128/192/256 bit, સૌથી વધુ વપરાતું
+DES = જૂનું symmetric, 56 bit, હવે અસુરક્ષિત
+RSA = Asymmetric, મોટી સંખ્યાના અવયવ પર આધારિત
+ECC = Asymmetric, નાની key માં સરખી સુરક્ષા
+SHA-256 = 256 bit નો hash, પાછો ન ફરે
+MD5 = 128 bit નો hash, હવે અસુરક્ષિત
+Diffie-Hellman = ખુલ્લા રસ્તે સહિયારી key નક્કી કરે
+bcrypt = પાસવર્ડ માટે ધીમો, salt વાળો hash
+? A, B ને ફક્ત B જ વાંચે તેવો સંદેશ મોકલવા કઈ key થી encrypt કરે? | B ની public key | B ની private key | A ની private key | A ની public key | ખોલવા B ની private key
+? Digital signature બનાવવા મોકલનાર કઈ key વાપરે? | પોતાની private key | પોતાની public key | મેળવનારની public key | મેળવનારની private key | ચકાસવા તેની public key
+? ફાઇલ મોકલતાં પહેલાં અને પછી SHA-256 સરખો આવ્યો. શું સાબિત થાય? | ફાઇલ બદલાઈ નથી | ફાઇલ ગુપ્ત રહી | મોકલનાર સાચો છે | વાયરસ નથી | ફક્ત integrity
+? પાસવર્ડમાં salt ઉમેરવાથી શું રોકાય? | Rainbow table હુમલો | Phishing | DDoS | Keylogger | સરખા પાસવર્ડના hash પણ જુદા
+# ta-cyber-security/iam-mfa-access | Access control
+RBAC = હોદ્દા (role) પ્રમાણે પરવાનગી
+DAC = ફાઇલનો માલિક પરવાનગી આપે
+MAC = સરકારી સ્તર (Secret, Top Secret) પ્રમાણે ફરજિયાત
+ABAC = સમય, સ્થળ, સાધન જેવા ગુણ પ્રમાણે
+SSO = એક login થી ઘણી એપ
+Least privilege = કામ પૂરતી જ પરવાનગી
+PAM = admin ખાતાં પર ખાસ કાબૂ
+? સાચું બે-પરિબળ (2FA) કયું? | પાસવર્ડ + ફોન પર OTP | પાસવર્ડ + PIN | બે પાસવર્ડ | આંગળી + ચહેરો | જાણો + પાસે હોય, બે જુદા વર્ગ
+? આંગળીની છાપ કયા પરિબળમાં આવે? | તમે જે છો (Something you are) | તમે જાણો છો | તમારી પાસે છે | તમે ક્યાં છો | Biometric
+# ta-cyber-security/firewall-ids-endpoint | સુરક્ષા સાધન
+Packet filter = ફક્ત IP અને port જોઈ રોકે
+Stateful firewall = ચાલુ જોડાણ યાદ રાખી નક્કી કરે
+NGFW = એપ ઓળખે, અંદર IPS પણ હોય
+WAF = વેબ એપને SQL injection, XSS થી બચાવે
+IDS = હુમલો જુએ અને ચેતવે, રોકે નહીં
+IPS = હુમલો જુએ અને તરત રોકે
+EDR = કમ્પ્યુટર પર સતત નજર અને જવાબ
+DLP = ગુપ્ત ડેટા બહાર જતો રોકે
+DMZ = જાહેર સર્વર માટે અંદર અને બહાર વચ્ચેનો ભાગ
+Honeypot = હુમલાખોરને લલચાવતી નકલી સિસ્ટમ
+# ta-cyber-security/wifi-zero-trust | Wi-Fi / Zero trust
+WEP = સૌથી જૂનું, મિનિટોમાં તૂટે
+WPA2 = AES-CCMP વાપરે
+WPA3 = SAE handshake, સૌથી નવું
+WPS = 8 અંકના PIN થી જોડાણ — બંધ રાખો
+Evil twin = સરખા નામનું નકલી Wi-Fi
+Zero trust = કોઈ પર આપમેળે ભરોસો નહીં, દરેક વખતે ચકાસો
+Micro-segmentation = નેટવર્કના નાના ભાગ, ફેલાવો અટકે
+# ta-cyber-security/soc-siem-incident | SOC શબ્દ
+SIEM = બધા log ભેગા કરી જોડાણ શોધે
+SOAR = ઘટનાનો જવાબ આપમેળે આપે
+SOC = 24×7 સુરક્ષા પર નજર રાખતી ટીમ
+IoC = હુમલાની નિશાની, જેમ કે ખરાબ IP
+Playbook = ઘટના વખતે શું કરવું તેનાં પગલાં
+False positive = ખોટી ચેતવણી
+Threat intelligence = હુમલાખોરો વિશેની અગાઉથી માહિતી
+? એક કમ્પ્યુટર ransomware થી ચેપગ્રસ્ત છે. પહેલું પગલું? | નેટવર્કથી અલગ કરવું | પૈસા ભરવા | ફોર્મેટ કરવું | બધાને ઈમેલ કરવો | Containment
+? NIST incident response નો ક્રમ? | તૈયારી → ઓળખ → રોકવું-કાઢવું-પાછું લાવવું → શીખ | ઓળખ → શીખ → તૈયારી → રોકવું | રોકવું → તૈયારી → ઓળખ → શીખ | શીખ → રોકવું → ઓળખ → તૈયારી | Preparation પહેલું
+# ta-cyber-security/vapt-forensics-hacking | VAPT / Forensics
+Vulnerability assessment = ખામીની યાદી બનાવે
+Penetration testing = ખામીનો ખરેખર ઉપયોગ કરી જુએ
+White hat = મંજૂરી સાથે ચકાસનાર
+Black hat = ગુનાહિત ઇરાદાવાળો
+Grey hat = મંજૂરી વગર, પણ નુકસાન નહીં
+Chain of custody = પુરાવો કોની પાસે ક્યારે હતો તેની નોંધ
+Write blocker = તપાસ વખતે મૂળ ડિસ્ક બદલાતી રોકે
+Nmap = ખુલ્લા port શોધવાનું સાધન
+Wireshark = નેટવર્ક packet જોવાનું સાધન
+# ta-cyber-security/cyber-agencies | સાયબર સંસ્થા
+CERT-In = સાયબર ઘટનાની રાષ્ટ્રીય સંસ્થા (કલમ 70B)
+NCIIPC = મહત્ત્વનાં માળખાં (વીજળી, બેંક) ની રક્ષા (કલમ 70A)
+I4C = ગૃહ મંત્રાલયનું સાયબર ગુના સંકલન કેન્દ્ર
+CCA = Digital signature આપતી CA ને લાઇસન્સ આપે
+STQC = IT ગુણવત્તા અને સુરક્ષા પ્રમાણપત્ર
+GSOC = ગુજરાતનું Security Operations Centre
+? સાયબર નાણાકીય છેતરપિંડીની હેલ્પલાઇન? | 1930 | 1950 | 112 | 181 | 1950 = મતદાર
+? CERT-In ને સાયબર ઘટનાની જાણ કેટલા સમયમાં? | 6 કલાક | 24 કલાક | 72 કલાક | 7 દિવસ | એપ્રિલ 2022 ના નિર્દેશ
+? સાયબર ગુનાની ફરિયાદનું રાષ્ટ્રીય પોર્ટલ? | cybercrime.gov.in | pgportal.gov.in | data.gov.in | digitalgujarat.gov.in | I4C હેઠળ
+# ta-cyber-security/it-act | IT Act ની કલમ
+કલમ 43 = મંજૂરી વગર કમ્પ્યુટરને નુકસાન — વળતર
+કલમ 65 = Source code સાથે ચેડાં
+કલમ 66 = કમ્પ્યુટર સંબંધી ગુનો (hacking)
+કલમ 66C = ઓળખ ચોરી (Identity theft)
+કલમ 66D = બીજા બનીને છેતરવું (Cheating by personation)
+કલમ 66E = ખાનગી ફોટો ફેલાવવો
+કલમ 66F = સાયબર આતંકવાદ — આજીવન કેદ
+કલમ 67 = અશ્લીલ સામગ્રી ફેલાવવી
+કલમ 67B = બાળકોની અશ્લીલ સામગ્રી
+કલમ 79 = Intermediary ને શરતી રક્ષણ
+? IT Act, 2000 ની કલમ 66A નું શું થયું? | સુપ્રીમ કોર્ટે 2015 માં રદ કરી | 2008 માં ઉમેરાઈ અને ચાલુ છે | 66F બની ગઈ | ક્યારેય નહોતી | Shreya Singhal કેસ
+? IT Act અમલમાં ક્યારથી? | 17 ઑક્ટોબર 2000 | 9 જૂન 2000 | 15 ઑગસ્ટ 2000 | 1 જાન્યુઆરી 2001 | 9 જૂન = રાષ્ટ્રપતિની મંજૂરી
+? કોઈનો પાસવર્ડ વાપરી તેના નામે login કરવું. કઈ કલમ? | 66C | 66F | 65 | 67 | Identity theft
+# ta-cyber-security/dpdp-act | DPDP શબ્દ
+Data Principal = જેનો ડેટા છે તે વ્યક્તિ
+Data Fiduciary = ડેટા કેમ અને કેવી રીતે વાપરવો તે નક્કી કરનાર
+Data Processor = Fiduciary વતી ડેટા પર કામ કરનાર
+Consent Manager = સંમતિ આપવા-પાછી ખેંચવાનો મંચ
+Data Protection Board = ફરિયાદ સાંભળી દંડ કરનાર
+Significant Data Fiduciary = મોટા કે સંવેદનશીલ ડેટાવાળા, વધારાની ફરજ
+? DPDP Act, 2023 માં મહત્તમ દંડ? | ₹250 કરોડ | ₹5 કરોડ | ₹50 કરોડ | ₹1,000 કરોડ | સુરક્ષામાં બેદરકારી
+? DPDP Act મુજબ બાળક એટલે? | 18 વર્ષથી નીચે | 14 વર્ષથી નીચે | 13 વર્ષથી નીચે | 16 વર્ષથી નીચે | વાલીની સંમતિ જોઈએ
+? DPDP Act કયા ડેટાને લાગુ પડે? | Digital વ્યક્તિગત ડેટા | ફક્ત કાગળનો ડેટા | કંપનીના નફાના આંકડા | હવામાનનો ડેટા | Digital Personal Data
+# ta-cyber-security/policies-frameworks | ધોરણ
+ISO/IEC 27001 = માહિતી સુરક્ષા વ્યવસ્થા (ISMS)
+ISO 22301 = Business continuity
+PCI DSS = કાર્ડ ચુકવણીની સુરક્ષા
+NIST CSF 2.0 = Govern, Identify, Protect, Detect, Respond, Recover
+CIS Controls = પ્રાથમિકતા પ્રમાણે સુરક્ષા પગલાં
+GDPR = યુરોપનો ડેટા કાયદો
+? NIST CSF 2.0 માં ઉમેરાયેલું નવું કાર્ય? | Govern | Detect | Recover | Protect | 5 માંથી 6 થયાં
+# ta-cyber-security/best-practices | સારી ટેવ
+Patch management = સોફ્ટવેર સમયસર update
+Password manager = દરેક સાઇટનો જુદો લાંબો પાસવર્ડ સાચવે
+Screen lock = ટેબલ છોડતાં Win + L
+Hardening = બિનજરૂરી સેવા અને port બંધ
+Clean desk = ટેબલ પર ગુપ્ત કાગળ ન રાખવા
+Security awareness = કર્મચારીને ઠગાઈ ઓળખતાં શીખવવું
+? રસ્તા પર મળેલી pen drive નું શું કરવું? | કચેરીના કમ્પ્યુટરમાં ન લગાડવી, IT ને આપવી | ખોલીને માલિક શોધવો | ફોર્મેટ કરી વાપરવી | સાથીને આપવી | Baiting હુમલો
+# ta-cyber-security/pki-certificates | PKI
+Certificate Authority = પ્રમાણપત્ર આપનાર
+Registration Authority = અરજદારની ઓળખ ચકાસનાર
+CRL = રદ થયેલાં પ્રમાણપત્રની યાદી
+OCSP = પ્રમાણપત્ર રદ છે કે નહીં તે તરત પૂછવું
+X.509 = પ્રમાણપત્રનું ધોરણ
+Root CA = સાંકળનું સૌથી ઉપરનું ભરોસાપાત્ર મૂળ
+CSR = પ્રમાણપત્ર મેળવવાની અરજી ફાઇલ
+? HTTPS માં ડેટા મોકલવા મુખ્યત્વે શું વપરાય? | શરૂઆતમાં asymmetric, પછી symmetric | ફક્ત asymmetric | ફક્ત hash | કંઈ નહીં | Symmetric ઝડપી
+# ta-cyber-security/owasp-secure-coding | વેબ ખામી
+SQL injection = Input માં SQL નાખી ડેટાબેઝ વાંચવો
+XSS = બીજાના બ્રાઉઝરમાં script ચલાવવી
+CSRF = Login થયેલા વપરાશકર્તા પાસે અજાણતાં કામ કરાવવું
+SSRF = સર્વર પાસે અંદરના સરનામે માગણી કરાવવી
+IDOR = URL માં id બદલી બીજાનો ડેટા જોવો
+Path traversal = ../ થી બહારની ફાઇલ વાંચવી
+Buffer overflow = જગ્યાથી વધુ ડેટા લખી મેમરી બગાડવી
+? URL માં ?id=101 ને 102 કરતાં બીજાની અરજી ખૂલી. OWASP નો કયો વર્ગ? | Broken Access Control | Injection | Cryptographic Failures | Logging Failures | OWASP Top 10 માં પહેલો
+? CSRF રોકવા ફોર્મમાં શું મૂકાય? | Anti-CSRF token | મોટો ફોન્ટ | HTML comment | GIF ચિત્ર | દરેક session નો અજોડ token
+# ta-cyber-security/data-centre-security | ભૌતિક સુરક્ષા
+Mantrap = બે દરવાજા, એક સમયે એક જ ખૂલે
+Biometric reader = આંગળી કે આંખથી પ્રવેશ
+CCTV = 24×7 દેખરેખ અને રેકોર્ડિંગ
+Tailgating = મંજૂરીવાળાની પાછળ ઘૂસી જવું
+Visitor log = મુલાકાતીની નોંધ
+Degaussing = ચુંબકથી ડિસ્કનો ડેટા નાશ

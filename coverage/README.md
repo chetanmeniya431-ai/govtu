@@ -29,6 +29,7 @@
 | TA 04 | 210 | 206 | 98.1% → fixed |
 | TA 05 | 210 | 204 | 97.1% → fixed |
 
+- TA 06–25 and the 25 Reasoning + Maths tests (2026-12-31) are generated from the site's own facts and rules, so they are **not** a coverage check.
 - **Stop rule not met:** no two TA papers in a row were 100% on the first pass. Every gap found was fixed afterwards.
 - The gaps in papers 04 and 05 were mostly question types in Reasoning and Maths, not missing syllabus lines.
 - Every line of Annexure-I has a page (`content/ta-syllabus.yaml`, checked by `tests/Feature/TaSyllabusTest.php`).

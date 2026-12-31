@@ -134,6 +134,13 @@ Separate section, slug `ta`, home page `/exam/ta`. Notice: `docs/source/GSSSB_20
   Old prelim pages were copied and extended; the prelim pages themselves are not changed by TA work.
 - `content/ta-syllabus.yaml` maps every notice line to its pages and to words that must appear there. Shown at
   `/exam/ta/syllabus`; checked by `tests/Feature/TaSyllabusTest.php`. Update it when a page is renamed or added.
+- **TA tests (user request 2026-12-31):** 25 full papers `mock-ta-01…25` (`scope: full`, 210 Q, 180 min) and 25 Reasoning + Maths tests
+  `mock-ta-rm-01…25` (`scope: section`, 60 Q, 50 min; every question type comes at least 3 times). Each exam has its own test page
+  `/exam/{exam}/mock`; the prelim papers stay separate. An MCQ can have an optional `figure` (inline SVG).
+- Papers 06–25 and all `rm` tests are **generated: do not edit them by hand.** In `scripts/mockgen/` change the generators (`reasoning*.py`,
+  `maths*.py`, `tech.py`) or the texts in `facts/`, then run `python3 assemble.py && python3 full_papers.py`, and check with `gen_check.py`,
+  `check_c.py` (runs the C code), `check_facts.py` (facts against the site) and `check_papers.py` (solves the fact questions again).
+  Facts of one group that also fit each other go in `facts/clash.list`. Refresh `facts/current-affairs.txt` before the exam.
 - Exams, parts and sections are set in `config/tutor.php`. Fact sources: `docs/ta-sources.md`.
 - `content/ta-formulas.md` = one short page with only formulas and "what to use" for TA maths and reasoning (`/exam/ta/formulas`, user request
   2026-12-30). Topics without a formula are left out; no repeated tricks, nothing that follows from a main formula.

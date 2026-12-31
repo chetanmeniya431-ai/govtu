@@ -69,10 +69,13 @@ class ContentImporter
                     throw new RuntimeException("Mock question ".($i + 1)." in {$file}: section '{$q['section']}' is not in exam '{$exam}'");
                 }
             }
+            // Older prelim papers use other words here (their theme); only 'section' makes a part-only test.
+            $scope = ($parsed['meta']['scope'] ?? '') === 'section' ? 'section' : 'full';
             $mock = Mock::updateOrCreate(
                 ['slug' => basename($file, '.md')],
                 [
                     'exam' => $exam,
+                    'scope' => $scope,
                     'title' => $parsed['meta']['title'] ?? basename($file, '.md'),
                     'minutes' => (int) ($parsed['meta']['minutes'] ?? 120),
                     'questions' => $parsed['mcqs'],

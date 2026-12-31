@@ -1,0 +1,150 @@
+# ta-egovernance/egov-basics | સુશાસનનો શબ્દ
+Transparency = નિર્ણય અને માહિતી ખુલ્લી
+Accountability = કોણે કર્યું તેની જવાબદારી નક્કી
+Participation = નાગરિકનો અભિપ્રાય નિર્ણયમાં
+Rule of law = કાયદો બધા માટે સરખો
+Responsiveness = સમયસર જવાબ અને સેવા
+Efficiency = ઓછા સાધનમાં વધુ કામ
+? SMART governance માં M એટલે? | Moral | Modern | Measurable | Mobile | Simple, Moral, Accountable, Responsive, Transparent
+? SMART governance માં R એટલે? | Responsive | Responsible | Reliable | Rapid | ફસામણી: Responsible નહીં
+? e-Government અને e-Governance નો સંબંધ? | e-Government સાધન છે, e-Governance વ્યાપક શાસન | બંને સરખા | e-Governance ફક્ત વેબસાઇટ | e-Government વધુ વ્યાપક | ટેકનોલોજી + ભાગીદારી + પ્રક્રિયા
+# ta-egovernance/egov-models | ઇ-ગવર્નન્સ મોડેલનું ઉદાહરણ
+DigiLocker = G2C — સરકારથી નાગરિક
+GeM = G2B — સરકાર અને વેપાર
+GSWAN = G2G — સરકારથી સરકાર
+SPARROW = G2E — સરકારથી કર્મચારી
+Zomato = B2C — વેપારથી ગ્રાહક
+? CCTNS કયા મોડેલનું ઉદાહરણ છે? | G2G | G2C | G2B | G2E | પોલીસ સ્ટેશનો વચ્ચે
+? કર્મચારીને online તાલીમ આપતું iGOT Karmayogi કયું મોડેલ? | G2E | G2C | G2B | G2G | E = Employee
+? MCA21 (કંપની નોંધણી) કયું મોડેલ? | G2B | G2C | G2E | G2G | B = Business
+# ta-egovernance/digital-transformation | ડિજિટલ શબ્દ
+Digitization = કાગળનું scan — રૂપ બદલાય
+Digitalization = પ્રક્રિયા online કરવી
+Digital transformation = કામ કરવાની આખી રીત બદલવી
+Paperless office = ફાઇલ ઈલેક્ટ્રોનિક સ્વરૂપે, જેમ કે e-Office
+Legacy system = જૂની, બદલવી અઘરી સિસ્ટમ
+? Digital India કાર્યક્રમ ક્યારે શરૂ થયો? | 1 જુલાઈ 2015 | 15 ઑગસ્ટ 2014 | 26 જાન્યુઆરી 2016 | 2 ઑક્ટોબર 2014 | 3 વિઝન, 9 સ્તંભ
+? Digital India ના કેટલા સ્તંભ (Pillars)? | 9 | 3 | 7 | 12 | વિઝન ક્ષેત્ર 3
+# ta-egovernance/service-delivery | સેવાનો શબ્દ
+Citizen Charter = સેવાના દિવસ અને ફીનું લેખિત વચન
+Sevottam = DARPG નું સેવા ગુણવત્તાનું મોડેલ
+SWAN = કચેરીઓને જોડતું રાજ્યનું નેટવર્ક
+SDC = રાજ્યનું ડેટા સેન્ટર
+CSC = ગામમાં સેવા આપતું કેન્દ્ર
+SLA = સેવાની નક્કી સમયમર્યાદા અને ધોરણ
+? Citizen Charter ની શરૂઆત કયા દેશમાં થઈ? | બ્રિટન (1991) | અમેરિકા (1985) | ભારત (1997) | સિંગાપોર (2000) | John Major; ભારત 1997
+? ગુજરાતનો નાગરિકોને સમયમર્યાદામાં સેવાનો અધિકાર આપતો કાયદો કયા વર્ષનો? | 2013 | 2005 | 2010 | 2019 | મોડું થાય તો દંડ, અપીલ
+# ta-egovernance/interoperability-api | આપ-લેનું સ્તર
+Technical interoperability = નેટવર્ક અને સાધન જોડાય
+Syntactic interoperability = ડેટાની ઢબ સરખી (XML, JSON)
+Semantic interoperability = બંને બાજુ અર્થ સરખો સમજાય
+Organisational interoperability = બે વિભાગની પ્રક્રિયા મેળ ખાય
+Legal interoperability = કાયદો ડેટા આપવાની છૂટ આપે
+# ta-egovernance/interoperability-api | API / EDI
+API Gateway = બધી માગણીનો એક દરવાજો
+API Setu = સરકારી Open API નું મંચ
+EDI = વેપારી દસ્તાવેજની મશીનથી મશીન આપ-લે
+Rate limiting = મિનિટે નક્કી સંખ્યાથી વધુ માગણી નહીં
+EDIFACT = EDI નું UN ધોરણ
+? એક વિભાગ DOB ને 'જન્મતારીખ' અને બીજો 'નોંધણી તારીખ' સમજે છે. કયું interoperability તૂટ્યું? | Semantic | Syntactic | Technical | Legal | અર્થ જુદો
+# ta-egovernance/grievance-redressal | ફરિયાદ / માહિતી
+CPGRAMS = કેન્દ્ર સરકારનું ફરિયાદ પોર્ટલ (DARPG)
+SWAGAT = ગુજરાતના મુખ્યમંત્રીનો online ફરિયાદ કાર્યક્રમ
+RTI = 30 દિવસમાં માહિતી મેળવવાનો અધિકાર
+MyGov = નાગરિકના સૂચન અને ભાગીદારી
+Lokpal = ભ્રષ્ટાચારની ફરિયાદ સાંભળતી સંસ્થા
+? CPGRAMS માં ફરિયાદ ઉકેલવાની હાલની સમયમર્યાદા? | 21 દિવસ | 30 દિવસ | 45 દિવસ | 60 દિવસ | ઑગસ્ટ 2024 થી; પહેલાં 30
+? SWAGAT કાર્યક્રમ ક્યારે શરૂ થયો? | 2003 | 2007 | 2010 | 2015 | CPGRAMS (2007) થી પહેલાં
+# ta-egovernance/it-governance-cobit | COBIT / ITIL
+EDM = બોર્ડનું કામ: Evaluate, Direct, Monitor
+APO = આયોજન: Align, Plan, Organise
+BAI = બનાવવું: Build, Acquire, Implement
+DSS = રોજની સેવા: Deliver, Service, Support
+MEA = તપાસ: Monitor, Evaluate, Assess
+# ta-egovernance/it-governance-cobit | ITIL શબ્દ
+Incident = સેવા અટકી, તરત ચાલુ કરો
+Problem = વારંવાર થતી તકલીફનું મૂળ કારણ
+Change = મંજૂરી સાથે સિસ્ટમમાં ફેરફાર
+Service request = પાસવર્ડ reset જેવી સામાન્ય માગણી
+Service desk = વપરાશકર્તાનું એક જ સંપર્ક સ્થાન
+CMDB = સાધનો અને તેમના સંબંધની નોંધ
+? COBIT 2019 માં કુલ કેટલા governance અને management objective? | 40 | 34 | 37 | 5 | 5 + 14 + 11 + 6 + 4
+? એક જ પ્રિન્ટર દર અઠવાડિયે બંધ થાય છે. કારણ શોધવું તે ITIL માં? | Problem management | Incident management | Change management | Service request | મૂળ કારણ
+# ta-egovernance/smart-cities-villages | શહેર / ગામ પહેલ
+ICCC = શહેરનું એક જગ્યાએથી નિયંત્રણ કેન્દ્ર
+SPV = Smart City ચલાવતી ખાસ કંપની
+SCADA = પાણી-વીજળીનું દૂરથી નિયંત્રણ
+eGramSwaraj = પંચાયતનું આયોજન અને હિસાબ
+SVAMITVA = ડ્રોનથી ગામતળની મિલકતનો નકશો
+AMRUT = શહેરમાં પાણી અને ગટરની યોજના
+? Smart Cities Mission માં ગુજરાતનું કયું શહેર નથી? | જામનગર | દાહોદ | રાજકોટ | ગાંધીનગર | 6: અમદાવાદ, સુરત, વડોદરા, રાજકોટ, ગાંધીનગર, દાહોદ
+? Smart Cities Mission ક્યારે શરૂ થયું? | 25 જૂન 2015 | 1 જુલાઈ 2015 | 2 ઑક્ટોબર 2014 | 15 ઑગસ્ટ 2016 | 100 શહેર, MoHUA
+# ta-egovernance/dpi-digital-services | DPI નો ભાગ
+Aadhaar = ઓળખનો સ્તંભ
+UPI = ચુકવણીનો સ્તંભ
+Account Aggregator = સંમતિથી નાણાકીય માહિતીની આપ-લે
+VAHAN = વાહન નોંધણી
+SARATHI = ડ્રાઇવિંગ લાઇસન્સ
+e-Courts = કેસની online માહિતી
+# ta-egovernance/sector-services | ક્ષેત્રની સેવા
+DIKSHA = શાળાનું ડિજિટલ શિક્ષણ
+SWAYAM = કૉલેજના મફત online કોર્સ
+NDLI = ડિજિટલ પુસ્તકાલય (IIT ખડગપુર)
+eSanjeevani = ડૉક્ટરની online સલાહ
+e-NAM = ખેતપેદાશનું online બજાર
+NCS = નોકરી શોધવાનું પોર્ટલ
+e-Shram = અસંગઠિત મજૂરોની નોંધ
+Nikshay = TB દર્દીની નોંધ
+Tele-MANAS = માનસિક આરોગ્યની મદદ (14416)
+# ta-egovernance/gis | નકશાનો શબ્દ
+Vector = બિંદુ, રેખા, આકૃતિથી નકશો
+Raster = ચોરસ ખાનાં (pixel) થી, જેમ કે ઉપગ્રહ ફોટો
+GPS = અત્યારે ક્યાં છો તે બતાવે
+Remote sensing = દૂરથી ધરતીનો ફોટો
+Bhuvan = ISRO નું નકશા પોર્ટલ
+BISAG-N = ગાંધીનગરની GIS સંસ્થા
+Survey of India = 1767 ની નકશા સંસ્થા, દહેરાદૂન
+PM GatiShakti = ઘણાં મંત્રાલયનું સહિયારું નકશા-આયોજન
+# ta-egovernance/digital-payments | ચુકવણી
+RTGS = ₹2 લાખ અને વધુ, તરત
+NEFT = અડધા કલાકનાં ઝૂમખાંમાં
+IMPS = 24×7 તરત, મોબાઇલથી
+AePS = આધાર અને આંગળીથી
+FASTag = RFID થી ટોલ
+BBPS = વીજળી, પાણી જેવાં બિલ
+e₹ = RBI નું ડિજિટલ ચલણ
+NACH = પગાર, હપ્તા જેવી મોટી સંખ્યામાં ચુકવણી
+? UPI કોણ ચલાવે છે? | NPCI | RBI | SBI | NIC | RBI = NEFT, RTGS
+# ta-egovernance/digital-identity | ઓળખના અંક
+Aadhaar = 12 અંક
+VID = 16 અંક
+ABHA = 14 અંક
+PAN = 10 અક્ષર
+GSTIN = 15 અક્ષર
+IFSC = 11 અક્ષર
+PIN code = 6 અંક
+? આધાર કઈ સંસ્થા આપે? | UIDAI | NPCI | NIC | CCA | MeitY હેઠળ
+? eSign શેના આધારે online સહી કરે? | આધાર OTP કે biometric | PAN | પાસપોર્ટ | ઈમેલ | DSC = USB token
+# ta-egovernance/ogd-digital-libraries | ખુલ્લો ડેટા / પુસ્તકાલય
+data.gov.in = ભારતનું Open Data પોર્ટલ
+NDSAP = 2012 ની ડેટા વહેંચવાની નીતિ
+GODL-India = સ્રોતનું નામ આપી ડેટા વાપરવાનું લાઇસન્સ
+Shodhganga = PhD થીસિસનો ભંડાર
+INFLIBNET = ગાંધીનગરની પુસ્તકાલય નેટવર્ક સંસ્થા
+SOUL = પુસ્તકાલયનું સોફ્ટવેર
+? 5-star open data માં CSV ફાઇલ કેટલા તારા? | 3 | 1 | 2 | 5 | PDF = 1, Excel = 2
+# ta-egovernance/privacy-accessibility | ધોરણ
+GIGW = ભારત સરકારની વેબસાઇટની માર્ગદર્શિકા
+WCAG = W3C નું દુનિયાભરનું accessibility ધોરણ
+Anonymisation = ઓળખ કાયમ માટે કાઢવી, પાછી ન મળે
+Pseudonymisation = ઓળખ કોડથી બદલવી, ચાવીથી પાછી મળે
+Alt text = ચિત્રનું લખાણમાં વર્ણન
+RPwD Act = 2016 નો દિવ્યાંગ અધિકાર કાયદો
+? WCAG ના 4 સિદ્ધાંત (POUR) માં P એટલે? | Perceivable | Portable | Private | Popular | Perceivable, Operable, Understandable, Robust
+# ta-egovernance/indea-mdds-openapi | ધોરણ / નીતિ
+IndEA = સરકારી વિભાગની આખી રચનાનો નકશો
+MDDS = ડેટાનાં નામ અને ઢબનો સહિયારો શબ્દકોશ
+Open API Policy = 2015 ની સિસ્ટમ ખુલ્લા API થી જોડવાની નીતિ
+ServicePlus = online અરજી સેવા ઝડપથી બનાવવાનું મંચ
+Open Standards Policy = 2010 ની ખુલ્લાં ધોરણની નીતિ
+? LGD (Local Government Directory) શા માટે છે? | દરેક ગામ-તાલુકાનો અજોડ કોડ | પગાર ગણવા | ફરિયાદ નોંધવા | ટેન્ડર ભરવા | બધી સિસ્ટમમાં એક જ કોડ

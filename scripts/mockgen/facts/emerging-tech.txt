@@ -1,0 +1,109 @@
+# ta-emerging-tech/ai-fundamentals | AI શબ્દ
+Narrow AI = એક જ કામમાં હોશિયાર, જેમ કે ચેસ
+General AI = માણસ જેવી દરેક કામની બુદ્ધિ — હજુ નથી
+Expert system = નિયમોના ભંડારથી સલાહ
+NLP = માણસની ભાષા સમજવી
+Computer vision = ચિત્ર અને વીડિયો સમજવાં
+Turing test = મશીન માણસ જેવો જવાબ આપે છે તેની કસોટી
+? 'Artificial Intelligence' શબ્દ કોણે આપ્યો? | John McCarthy (1956) | Alan Turing (1950) | Charles Babbage | Tim Berners-Lee | Dartmouth પરિષદ
+# ta-emerging-tech/responsible-ai | જવાબદાર AI
+Bias = એકતરફી ડેટાથી ભેદભાવ
+Explainability = AI એ નિર્ણય કેમ લીધો તે સમજાવવું
+Human in the loop = છેલ્લો નિર્ણય માણસનો
+Deepfake = AI થી બનાવેલો ખોટો ચહેરો કે અવાજ
+AI audit = બહારની તપાસ કે AI સાચું અને નિષ્પક્ષ છે
+Privacy by design = શરૂઆતથી ગોપનીયતાનો વિચાર
+? ભરતીનું AI જૂના ડેટાને લીધે મહિલાઓને ઓછા ગુણ આપે. આ શું? | Bias | Hallucination | Overfitting | Latency | Training ડેટા એકતરફી
+# ta-emerging-tech/ai-agents | AI agent
+Agent = ધ્યેય માટે જાતે પગલાં લઈ સાધન વાપરે
+Chatbot = પૂછો તેનો જવાબ આપે
+Multi-agent = ઘણા agent કામ વહેંચીને કરે
+Tool calling = AI બહારનું API કે calculator વાપરે
+Memory = જૂની વાત યાદ રાખી આગળ વાપરે
+MCP = AI ને સાધન અને ડેટા સાથે જોડવાનું ધોરણ
+# ta-emerging-tech/generative-ai | Generative AI
+LLM = લખાણ સમજતું અને લખતું મોટું ભાષા મોડેલ
+Transformer = attention પર આધારિત મોડેલની રચના
+Token = મોડેલ વાંચે તે લખાણનો નાનો ટુકડો
+Hallucination = આત્મવિશ્વાસથી ખોટો જવાબ
+RAG = જવાબ પહેલાં પોતાના દસ્તાવેજમાંથી શોધે
+Fine-tuning = તૈયાર મોડેલને ખાસ ડેટાથી ફરી શીખવવું
+Diffusion model = અવાજ (noise) માંથી ચિત્ર બનાવે
+Context window = મોડેલ એકસાથે કેટલું વાંચી શકે
+? કચેરીના 500 પરિપત્ર પરથી AI સાચા જવાબ આપે તે માટે સૌથી સહેલો રસ્તો? | RAG | નવું LLM બનાવવું | Temperature વધારવું | પાસવર્ડ બદલવો | શોધે, પછી જવાબ આપે
+# ta-emerging-tech/prompt-engineering | Prompt રીત
+Zero-shot = ઉદાહરણ વગર સીધો પ્રશ્ન
+Few-shot = 2–3 ઉદાહરણ આપી પ્રશ્ન
+Chain of thought = પગલે-પગલે વિચારવા કહેવું
+Role prompting = 'તમે શિક્ષક છો' એમ ભૂમિકા આપવી
+Prompt injection = છુપાયેલી સૂચનાથી AI ને ભરમાવવું
+Temperature = જવાબમાં કેટલી વિવિધતા તે ગોઠવણ
+# ta-emerging-tech/machine-learning | ML પ્રકાર
+Supervised = સાચા જવાબવાળા (labelled) ડેટાથી શીખે
+Unsupervised = જવાબ વગરના ડેટામાં જૂથ શોધે
+Reinforcement = ઇનામ અને દંડથી શીખે
+Semi-supervised = થોડો labelled, ઘણો વગરનો
+Overfitting = તાલીમમાં ઉત્તમ, નવા ડેટામાં ખરાબ
+Underfitting = તાલીમમાં પણ ખરાબ
+# ta-emerging-tech/ml-algorithms | ML algorithm / માપ
+Linear regression = સંખ્યાનો અંદાજ, સીધી રેખાથી
+Logistic regression = હા / ના ની શક્યતા
+Decision tree = પ્રશ્નોની ડાળીથી નિર્ણય
+Random forest = ઘણાં વૃક્ષનો મત
+K-means = K જૂથ બનાવે
+KNN = નજીકના પડોશી જોઈ વર્ગ
+Naive Bayes = સંભાવનાથી spam ઓળખે
+CNN = ચિત્ર ઓળખવા neural network
+? TP = 80, FP = 20 હોય, તો precision? | 80% | 20% | 100% | 60% | TP ÷ (TP + FP)
+? TP = 90, FN = 30 હોય, તો recall? | 75% | 90% | 25% | 60% | TP ÷ (TP + FN)
+? કૅન્સર તપાસમાં એક પણ દર્દી છૂટવો ન જોઈએ. કયું માપ મહત્ત્વનું? | Recall | Precision | Specificity | Speed | FN ઓછા જોઈએ
+# ta-emerging-tech/blockchain | Blockchain
+Block = વ્યવહારનો સમૂહ, આગલાના hash સાથે
+Smart contract = શરત પૂરી થતાં આપમેળે ચાલતો code
+Proof of Work = ગણતરીની હરીફાઈથી ખાતરી
+Proof of Stake = મૂડી મૂકનાર ખાતરી કરે
+Private blockchain = મંજૂરીવાળા જ જોડાય
+Distributed ledger = દરેક પાસે સરખી ખાતાવહી
+Genesis block = સાંકળનો પહેલો block
+# ta-emerging-tech/iot | IoT
+Sensor = તાપમાન, ભેજ જેવું માપે
+Actuator = વાલ્વ ખોલવા જેવું કામ કરે
+IoT gateway = સાધનોને ઇન્ટરનેટ સાથે જોડે
+LoRaWAN = ઓછી વીજળીમાં ઘણું દૂર, ધીમી ઝડપ
+RFID = રેડિયો તરંગથી ઓળખતું tag
+Digital twin = સાચી વસ્તુની કમ્પ્યુટરમાં જીવંત નકલ
+# ta-emerging-tech/hpc-supercomputing | HPC
+FLOPS = supercomputer ની ઝડપનો એકમ
+PARAM = ભારતની supercomputer શ્રેણી
+Cluster = ઝડપી નેટવર્કથી જોડેલાં ઘણાં સર્વર
+Parallel processing = કામના ભાગ એકસાથે ચલાવવા
+TOP500 = દુનિયાનાં ઝડપી કમ્પ્યુટરની યાદી
+? 1 petaFLOPS = કેટલી ગણતરી પ્રતિ સેકન્ડ? | 10¹⁵ | 10¹² | 10⁹ | 10¹⁸ | tera 12, peta 15, exa 18
+# ta-emerging-tech/quantum-computing | Quantum
+Qubit = 0 અને 1 બંને સ્થિતિમાં રહી શકતો એકમ
+Superposition = એકસાથે અનેક સ્થિતિ
+Entanglement = બે કણ દૂર હોય તોય જોડાયેલા
+Shor's algorithm = મોટી સંખ્યાના અવયવ, RSA ને જોખમ
+Grover's algorithm = અવ્યવસ્થિત યાદીમાં ઝડપી શોધ
+QKD = quantum થી key ની સુરક્ષિત આપ-લે
+Post-quantum cryptography = quantum કમ્પ્યુટર પણ ન તોડે તેવી encryption
+# ta-emerging-tech/spatial-computing | AR / VR
+Virtual Reality = આખી દુનિયા આભાસી
+Augmented Reality = સાચી દુનિયા પર ડિજિટલ ચિત્ર
+Mixed Reality = ડિજિટલ વસ્તુ સાચી સાથે વર્તે
+Haptics = સ્પર્શનો અનુભવ
+LiDAR = laser થી અંતર માપે
+? ફોનના કૅમેરાથી રૂમમાં આભાસી સોફા મૂકી જોવો તે? | AR | VR | 2D | CAD | સાચી દુનિયા દેખાય છે
+# ta-emerging-tech/edge-robotics-6g | નવી ટેકનોલોજી
+Edge computing = ડેટા જ્યાં બને ત્યાં જ ગણતરી
+Fog computing = edge અને cloud વચ્ચેનો થર
+Cobot = માણસ સાથે કામ કરતો robot
+RPA = કમ્પ્યુટરનાં વારંવારનાં કામ સોફ્ટવેર robot કરે
+UAV = માણસ વગરનું ઊડતું યાન, ડ્રોન
+3D printing = થર પર થર મૂકી વસ્તુ બનાવવી
+# ta-emerging-tech/federated-learning-pets | ગોપનીયતા ટેકનોલોજી
+Federated learning = ડેટા ફોનમાં રહે, ફક્ત મોડેલના ફેરફાર જાય
+Homomorphic encryption = ખોલ્યા વગર encrypted ડેટા પર ગણતરી
+Differential privacy = આંકડામાં થોડો અવાજ ઉમેરી વ્યક્તિ છુપાવવી
+Zero-knowledge proof = રહસ્ય કહ્યા વગર સાબિત કરવું
+Synthetic data = સાચા જેવો પણ બનાવેલો ડેટા

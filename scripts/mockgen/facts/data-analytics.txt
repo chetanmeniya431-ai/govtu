@@ -1,0 +1,96 @@
+# ta-data-analytics/data-types-lifecycle | ડેટાનો પ્રકાર
+Structured = હાર-કૉલમમાં ગોઠવેલો, જેમ કે SQL કોષ્ટક
+Semi-structured = tag વાળો, જેમ કે JSON, XML
+Unstructured = ફોટો, વીડિયો, અવાજ
+Metadata = ડેટા વિશેનો ડેટા
+Primary data = જાતે પહેલી વાર ભેગો કરેલો
+Secondary data = બીજાએ ભેગો કરેલો
+# ta-data-analytics/data-types-lifecycle | માપનો પ્રકાર
+Nominal = ફક્ત નામ, જેમ કે જિલ્લો
+Ordinal = ક્રમ છે, ફરક માપી ન શકાય, જેમ કે પ્રથમ-દ્વિતીય
+Interval = ફરક સરખો, સાચું શૂન્ય નહીં, જેમ કે °C
+Ratio = સાચું શૂન્ય, જેમ કે વજન
+# ta-data-analytics/analytics-types | Analytics
+Descriptive = શું થયું?
+Diagnostic = કેમ થયું?
+Predictive = શું થશે?
+Prescriptive = શું કરવું?
+? ગયા વર્ષના વરસાદ પરથી આવતા મહિને પાણીની માગનો અંદાજ કયું analytics? | Predictive | Descriptive | Diagnostic | Prescriptive | ભવિષ્યનો અંદાજ
+? કયા ગામમાં કેટલાં ટેન્કર મોકલવાં તે સિસ્ટમ સૂચવે. કયું analytics? | Prescriptive | Predictive | Descriptive | Diagnostic | પગલું સૂચવે
+? ફરિયાદ અચાનક વધી તેનું મૂળ કારણ drill-down થી શોધવું? | Diagnostic | Descriptive | Predictive | Prescriptive | કેમ થયું
+# ta-data-analytics/statistics-basics | આંકડાશાસ્ત્ર
+Mean = કુલ ÷ સંખ્યા
+Median = ગોઠવ્યા પછીની વચલી કિંમત
+Mode = સૌથી વધુ વાર આવતી કિંમત
+Range = મોટામાં મોટી − નાનામાં નાની
+Standard deviation = સરેરાશથી ફેલાવો (વિચરણનું વર્ગમૂળ)
+Correlation = બે ચલ સાથે બદલાય છે? −1 થી +1
+Outlier = બાકીનાથી બહુ દૂરની કિંમત
+? બે ચલનો correlation −0.9 છે. અર્થ? | એક વધે તો બીજો ઘટે, મજબૂત સંબંધ | કોઈ સંબંધ નહીં | બંને સાથે વધે | એક બીજાનું કારણ છે | કારણ સાબિત ન થાય
+? 5 કર્મચારીના પગાર 20, 22, 25, 24, 200 હજાર છે. સામાન્ય પગાર બતાવવા સૌથી યોગ્ય? | Median | Mean | Range | Mode | 200 થી mean ખેંચાય
+# ta-data-analytics/data-warehouse-olap | OLAP ક્રિયા
+Roll-up = દિવસથી મહિનો — ઉપરના સ્તરે સરવાળો
+Drill-down = વર્ષથી મહિનો — વિગતમાં જવું
+Slice = એક પરિમાણની એક કિંમત પસંદ કરવી
+Dice = બે કે વધુ પરિમાણની હદ પસંદ કરી નાનો cube
+Pivot = હાર અને કૉલમ ફેરવી જોવું
+# ta-data-analytics/data-warehouse-olap | ડેટા સંગ્રહ
+OLTP = રોજના નાના વ્યવહાર, જેમ કે બેંક
+OLAP = મોટા ઐતિહાસિક ડેટાનું વિશ્લેષણ
+Data warehouse = આખી સંસ્થાનો ગોઠવેલો ઐતિહાસિક ડેટા
+Data mart = એક વિભાગ પૂરતો નાનો warehouse
+Data lake = કાચો, દરેક પ્રકારનો ડેટા જેમનો તેમ
+Data lakehouse = lake ની લવચીકતા + warehouse ની શિસ્ત
+# ta-data-analytics/star-snowflake-schema | Schema
+Fact table = માપી શકાય તેવા આંકડા અને foreign key
+Dimension table = કોણ, ક્યાં, ક્યારે જેવું વર્ણન
+Star schema = વચ્ચે fact, આજુબાજુ સીધા dimension
+Snowflake schema = dimension પણ normalise કરી વહેંચાયેલા
+Galaxy schema = એકથી વધુ fact, સહિયારા dimension
+Slowly changing dimension = સરનામા જેવી ધીમે બદલાતી માહિતી
+# ta-data-analytics/data-mining | Data mining
+Classification = અગાઉથી નક્કી વર્ગમાં મૂકવું, જેમ કે spam
+Clustering = નામ વગરનાં સરખાં જૂથ બનાવવાં
+Regression = સંખ્યાનો અંદાજ, જેમ કે ભાવ
+Association rule = સાથે ખરીદાતી વસ્તુ, જેમ કે બ્રેડ-માખણ
+Anomaly detection = અસામાન્ય વ્યવહાર પકડવો
+KDD = ડેટામાંથી જ્ઞાન શોધવાની આખી પ્રક્રિયા
+? 100 ખરીદીમાંથી 20 માં બ્રેડ અને માખણ બંને છે. Support? | 20% | 80% | 5% | 100% | 20 ÷ 100
+? બ્રેડ 40 વાર ખરીદાઈ, તેમાંથી 30 વાર માખણ પણ. બ્રેડ → માખણ નો confidence? | 75% | 30% | 40% | 70% | 30 ÷ 40
+# ta-data-analytics/bi-dss-mis | માહિતી પ્રણાલી
+TPS = રોજના વ્યવહાર નોંધે (નીચલું સ્તર)
+MIS = મધ્યમ સ્તરને નિયમિત અહેવાલ
+DSS = 'જો આમ કરીએ તો?' અર્ધગોઠવાયેલા નિર્ણયમાં મદદ
+EIS = ટોચના અધિકારી માટે ટૂંકું dashboard
+ERP = આખી સંસ્થાનાં કામ એક સિસ્ટમમાં
+CRM = ગ્રાહક સાથેનો સંબંધ સાચવે
+KPI = લક્ષ્ય સામે પ્રગતિ માપતો મુખ્ય આંકડો
+# ta-data-analytics/big-data | Big data ના V
+Volume = ડેટાનું કદ
+Velocity = ડેટા આવવાની ઝડપ
+Variety = જુદા-જુદા પ્રકાર
+Veracity = ડેટા કેટલો સાચો
+Value = તેમાંથી મળતો લાભ
+# ta-data-analytics/big-data | Big data સાધન
+HDFS = Hadoop નો વહેંચાયેલો ફાઇલ સંગ્રહ
+MapReduce = ભાગ પાડી ગણતરી, પછી ભેગું કરવું
+YARN = Hadoop માં સાધનની વહેંચણી
+Spark = મેમરીમાં ગણતરી, MapReduce થી ઝડપી
+Hive = Hadoop પર SQL જેવી ભાષા
+Kafka = સતત આવતા ડેટાનો પ્રવાહ
+? HDFS માં મૂળ રીતે દરેક block ની કેટલી નકલ રહે? | 3 | 1 | 2 | 5 | Replication factor
+# ta-data-analytics/etl-visualization-governance | ડેટા કામ
+ETL = કાઢો, બદલો, પછી ભરો
+ELT = પહેલાં ભરો, પછી warehouse માં બદલો
+Data cleaning = ખાલી, ખોટી, બેવડી કિંમત સુધારવી
+Data governance = ડેટાની માલિકી, નિયમ અને ગુણવત્તા
+Data steward = રોજ ડેટાની ગુણવત્તા સંભાળનાર
+Data lineage = ડેટા ક્યાંથી આવ્યો અને કેવી રીતે બદલાયો
+# ta-data-analytics/etl-visualization-governance | આલેખ
+Line chart = સમય સાથે બદલાવ
+Bar chart = જુદા વર્ગોની સરખામણી
+Pie chart = કુલમાં દરેકનો ભાગ
+Scatter plot = બે ચલ વચ્ચેનો સંબંધ
+Histogram = સતત ડેટાનું આવૃત્તિ વિતરણ
+Heat map = રંગની ઘટ્ટતાથી કિંમત
+Box plot = median, quartile અને outlier

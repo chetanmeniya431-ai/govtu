@@ -1,0 +1,46 @@
+# ta-licenses/basics | હાર્ડવેર
+RAM = વીજળી જતાં ભૂંસાઈ જતી ઝડપી મેમરી
+ROM = કાયમી મેમરી, જેમાં શરૂઆતનો program હોય
+Cache = CPU ની સૌથી નજીકની, સૌથી ઝડપી મેમરી
+SSD = ફરતા ભાગ વગરનો flash સંગ્રહ
+SMPS = AC વીજળીને DC માં ફેરવી ભાગોને આપે
+GPU = ચિત્ર અને AI ની સમાંતર ગણતરી
+Motherboard = બધા ભાગને જોડતું મુખ્ય બોર્ડ
+# ta-licenses/software-licenses | સોફ્ટવેર લાઇસન્સ
+Freeware = મફત, પણ source code નહીં
+Shareware = થોડા દિવસ મફત, પછી પૈસા
+Open source = code જોઈ, બદલી, વહેંચી શકાય
+Proprietary = માલિકની મંજૂરી વગર બદલી કે વહેંચી ન શકાય
+Public domain = કોઈ કૉપિરાઇટ નહીં
+OEM license = નવા કમ્પ્યુટર સાથે આવે, એ જ મશીન માટે
+Subscription = મહિને કે વર્ષે ભાડું ભરો ત્યાં સુધી
+EULA = install કરતી વખતે સ્વીકારવાનો કરાર
+? કચેરીમાં 200 કમ્પ્યુટર માટે એક જ કરારથી લાઇસન્સ લેવું તે? | Volume license | OEM license | Freeware | Trial | મોટી સંખ્યામાં સસ્તું
+? 50 લાઇસન્સ ખરીદ્યાં અને 65 કમ્પ્યુટર પર નાખ્યું. આ શું? | Under-licensing — કરારનો ભંગ | Over-licensing | Open source | Escrow | 15 ની ચાંચિયાગીરી
+# ta-licenses/open-source-licenses | ઓપન સોર્સ લાઇસન્સ
+GPL = બદલેલું વહેંચો તો એ પણ એ જ લાઇસન્સે (strong copyleft)
+LGPL = library માટેનું હળવું copyleft
+AGPL = નેટવર્ક પર સેવા આપો તોય code આપવો પડે
+MIT = બહુ ટૂંકું, ફક્ત કૉપિરાઇટ નોંધ રાખો
+Apache 2.0 = છૂટવાળું, પેટન્ટનો અધિકાર પણ આપે
+Creative Commons = લખાણ, ચિત્ર, વીડિયો માટે
+? 'Free software' માં free નો અર્થ? | સ્વતંત્રતા | મફત કિંમત | વાયરસ મુક્ત | જાહેરાત મુક્ત | Freedom, ભાવ નહીં
+? Linux kernel કયા લાઇસન્સ હેઠળ છે? | GPL v2 | MIT | Apache 2.0 | BSD | Copyleft
+# ta-licenses/warranty-amc-lifecycle | જાળવણી કરાર
+Warranty = ખરીદી સાથે મળતી મફત સમારકામની મુદત
+AMC = વર્ષે રકમ ભરી જાળવણીનો કરાર
+Comprehensive AMC = મજૂરી અને ભાગ બંને સામેલ
+Non-comprehensive AMC = ફક્ત મજૂરી, ભાગના પૈસા અલગ
+SLA = કેટલા કલાકમાં સેવા મળશે તેનું વચન
+End of Life = કંપની વેચાણ અને ટેકો બંધ કરે
+E-waste = જૂનાં ઇલેક્ટ્રોનિક સાધનનો નિકાલ
+? જૂની hard disk હરાજીમાં આપતાં પહેલાં સૌથી જરૂરી પગલું? | ડેટા કાયમી ભૂંસવો (wipe / degauss) | નવું સ્ટીકર લગાડવું | ફક્ત Recycle Bin ખાલી કરવું | AMC રિન્યુ કરવું | સાદા delete થી ડેટા પાછો આવે
+# ta-licenses/bios-uefi | Boot શબ્દ
+BIOS = જૂની રીત, MBR સાથે, 2.2 TB સુધીની ડિસ્ક
+UEFI = નવી રીત, GPT સાથે, માઉસ અને મોટી ડિસ્ક
+POST = ચાલુ થતાં જ હાર્ડવેરની જાતતપાસ
+Secure Boot = સહી વગરનું bootloader ન ચાલવા દે
+CMOS battery = બંધ હોય ત્યારે તારીખ-સમય સાચવે
+TPM = ચાવી સાચવતી સુરક્ષા ચિપ
+Bootloader = OS ને ડિસ્કમાંથી મેમરીમાં લાવે
+? કમ્પ્યુટરની તારીખ રોજ જૂની થઈ જાય છે. પહેલાં શું બદલશો? | CMOS battery | RAM | SMPS | Hard disk | ઘડિયાળ battery થી ચાલે

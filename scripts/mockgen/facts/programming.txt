@@ -1,0 +1,153 @@
+# ta-programming/programming-fundamentals | ભાષા અનુવાદ
+Compiler = આખો પ્રોગ્રામ એકસાથે ભાષાંતર કરી object code બનાવે
+Interpreter = એક-એક લાઇન ભાષાંતર કરી તરત ચલાવે
+Assembler = assembly ભાષાને machine code માં ફેરવે
+Linker = object ફાઇલો અને library ને જોડી executable બનાવે
+Loader = executable ને ડિસ્કમાંથી RAM માં મૂકે
+Preprocessor = #include, #define જેવી લાઇન સૌથી પહેલાં ઉકેલે
+Debugger = પ્રોગ્રામ પગલે-પગલે ચલાવી ભૂલ શોધવામાં મદદ કરે
+? C માં 5 + 3 * 2 > 10 && 4 ની કિંમત? | 1 | 0 | 4 | 11 | 11 > 10 સાચું, 4 સાચું → 1
+? Java ને 'Write once, run anywhere' બનાવતો વચ્ચેનો code કયો? | Bytecode | Object code | Pseudo code | Source code | દરેક મશીનની JVM તેને ચલાવે
+? રેખાકૃતિ (Flowchart) માં નિર્ણય (Decision) કયા આકારથી બતાવાય? | હીરો (Diamond) | લંબચોરસ | લંબગોળ | સમાંતરબાજુ | લંબચોરસ = પ્રક્રિયા, સમાંતરબાજુ = input/output
+# ta-programming/control-structures | કંટ્રોલ શબ્દ
+break = લૂપ કે switch માંથી તરત બહાર નીકળે
+continue = આ વારો છોડી લૂપનો આગલો વારો શરૂ કરે
+return = ફંક્શન પૂરું કરી કિંમત પાછી આપે
+goto = નામ આપેલી લાઇન (label) પર સીધો કૂદકો મારે
+default = switch માં કોઈ case ન મળે ત્યારે ચાલે
+do-while = શરત અંતે તપાસે, એટલે ઓછામાં ઓછું એક વાર ચાલે
+? C ના switch માં case પછી break ન લખીએ તો શું થાય? | નીચેના case પણ ચાલતા જાય | Compile error આવે | ફક્ત default ચાલે | લૂપ અનંત બને | Fall-through
+? લૂપ ગણતરીપૂર્વક નહીં પણ 'ફાઇલ પૂરી થાય ત્યાં સુધી' ચલાવવું હોય તો સૌથી યોગ્ય? | while | for | switch | if | વારાની સંખ્યા ખબર નથી
+# ta-programming/functions-modular | ફંક્શનનો શબ્દ
+Call by value = ચલની નકલ મોકલાય, મૂળ ચલ ન બદલાય
+Call by reference = ચલનું સરનામું મોકલાય, મૂળ ચલ બદલાઈ શકે
+Formal parameter = ફંક્શનની વ્યાખ્યામાં લખેલો ચલ
+Actual parameter = ફંક્શન બોલાવતી વખતે મોકલેલી કિંમત
+Static variable = ફંક્શન પૂરું થયા પછી પણ કિંમત સાચવે
+Local variable = ફક્ત પોતાના block માં જ જીવે
+Function prototype = ફંક્શનનું નામ, પ્રકાર અને parameter અગાઉથી જણાવે
+? મોડ્યુલર પ્રોગ્રામિંગનો મુખ્ય લાભ કયો? | એક ભાગ વારંવાર વાપરી શકાય અને અલગથી ચકાસી શકાય | પ્રોગ્રામ હંમેશાં ઝડપી ચાલે | મેમરી વપરાય જ નહીં | Compiler ની જરૂર ન રહે | Reuse અને સહેલી ચકાસણી
+# ta-programming/arrays-strings | String ફંક્શન (C)
+strlen = '\0' ગણ્યા વગર અક્ષરોની સંખ્યા આપે
+strcpy = એક string ની નકલ બીજામાં કરે
+strcat = એક string ની પાછળ બીજી જોડે
+strcmp = બે string સરખાવે, સરખી હોય તો 0 આપે
+strstr = મોટી string માં નાની string શોધે
+strrev = string ઊલટાવે (કેટલાક compiler માં)
+? C માં char s[] = "GSSSB"; તો sizeof(s) = ? | 6 | 5 | 4 | 7 | 5 અક્ષર + '\0'
+? Array ના ઘટક સુધી index થી પહોંચવાનો સમય? | O(1) | O(n) | O(log n) | O(n²) | સરનામું સૂત્રથી સીધું મળે
+? int a[10]; માં છેલ્લા ઘટકનો index? | 9 | 10 | 1 | 11 | 0 થી શરૂ
+# ta-programming/oop | OOP નો ગુણ
+Encapsulation = ડેટા અને method ને એક class માં બાંધવાં
+Abstraction = અંદરની વિગત છુપાવી ફક્ત જરૂરી ભાગ બતાવવો
+Inheritance = જૂના class ના ગુણ નવા class ને મળવા
+Polymorphism = એક નામ, જુદી-જુદી રીતે વર્તન
+Constructor = object બનતાં જ આપમેળે ચાલતી method
+Destructor = object નાશ પામે ત્યારે ચાલતી method
+Interface = ફક્ત method નાં નામ, અમલ class કરે
+# ta-programming/oop | OOP નો શબ્દ
+Method overloading = એક જ class માં સરખું નામ, જુદા parameter
+Method overriding = child class માં parent ની method ફરી લખવી
+Private = ફક્ત એ જ class માં દેખાય
+Protected = એ class અને તેના child class માં દેખાય
+Public = બધેથી દેખાય
+Abstract class = જેનો object સીધો ન બની શકે
+Friend function = class ની બહાર હોવા છતાં private ડેટા વાંચી શકે (C++)
+? એક child class ને બે parent class હોય તે કયો inheritance? | Multiple | Multilevel | Hierarchical | Single | Java માં class થી શક્ય નથી, interface થી થાય
+? Class B, A માંથી અને class C, B માંથી બને તે? | Multilevel inheritance | Multiple inheritance | Hierarchical inheritance | Hybrid inheritance | સાંકળ A → B → C
+# ta-programming/exception-handling-best-practices | Exception નો શબ્દ
+try = જેમાં ભૂલ આવી શકે તેવો code
+catch = આવેલી ભૂલને સંભાળતો code
+finally = ભૂલ આવે કે ન આવે, હંમેશાં ચાલે
+throw = જાતે ભૂલ ઊભી કરવી
+throws = method કઈ ભૂલ મોકલી શકે તેની જાહેરાત (Java)
+Assertion = ચકાસણી વખતે શરત સાચી છે તે તપાસવી
+? DRY સિદ્ધાંતનો અર્થ? | Don't Repeat Yourself | Do Review Yearly | Data Removal Yield | Don't Return Yet | એક જ code બે જગ્યાએ ન લખો
+? ખાલી catch block લખવો કેમ ખરાબ ટેવ છે? | ભૂલ છુપાઈ જાય, કારણ ન મળે | Compile ન થાય | પ્રોગ્રામ ધીમો પડે | મેમરી ભરાઈ જાય | ઓછામાં ઓછું log લખો
+# ta-programming/recursion | Recursion નો શબ્દ
+Base case = જ્યાં પોતાને બોલાવવાનું અટકે
+Recursive case = જ્યાં ફંક્શન નાના પ્રશ્ન માટે પોતાને ફરી બોલાવે
+Tail recursion = પોતાને બોલાવવું એ છેલ્લું કામ હોય
+Stack overflow = બહુ ઊંડું recursion થતાં call stack ભરાઈ જાય
+Memoization = મળેલા જવાબ સાચવી ફરી ગણતરી ટાળવી
+? Tower of Hanoi માં 5 તકતી માટે ઓછામાં ઓછી ચાલ? | 31 | 32 | 25 | 10 | 2⁵ − 1
+? Tower of Hanoi માં 6 તકતી માટે ઓછામાં ઓછી ચાલ? | 63 | 64 | 36 | 12 | 2⁶ − 1
+# ta-programming/stack-queue | ડેટા સ્ટ્રક્ચર
+Stack = છેલ્લું આવેલું પહેલું નીકળે (LIFO)
+Queue = પહેલું આવેલું પહેલું નીકળે (FIFO)
+Deque = બંને છેડેથી ઉમેરી અને કાઢી શકાય
+Priority queue = સૌથી મહત્ત્વનો ઘટક પહેલો નીકળે
+Circular queue = છેલ્લી જગ્યા પછી પહેલી જગ્યા ફરી વપરાય
+? બ્રાઉઝરનું 'Back' બટન કયા ડેટા સ્ટ્રક્ચરથી ચાલે? | Stack | Queue | Tree | Graph | છેલ્લું પાનું પહેલું પાછું
+? પ્રિન્ટરમાં મોકલેલી ફાઇલો કયા ક્રમમાં છપાય? | Queue (FIFO) | Stack (LIFO) | Binary search | Random | પહેલી આવી, પહેલી છપાય
+? ખાલી stack માંથી pop કરીએ તો? | Underflow | Overflow | Deadlock | Collision | ભરેલામાં push = overflow
+? કૌંસ (brackets) સરખા છે કે નહીં તે તપાસવા? | Stack | Queue | Heap | Hash table | ખૂલતો કૌંસ push, બંધ થતાં pop
+# ta-programming/linked-list | Linked list
+Singly linked list = દરેક node ફક્ત આગલાનું સરનામું રાખે
+Doubly linked list = દરેક node આગળ અને પાછળ બંનેનું સરનામું રાખે
+Circular linked list = છેલ્લો node પહેલા node ને ચીંધે
+Head = યાદીના પહેલા node નું સરનામું
+NULL = સાદી યાદીમાં છેલ્લા node ની link માં હોય
+? Linked list માં વચ્ચેના ઘટક સુધી પહોંચવાનો સમય? | O(n) | O(1) | O(log n) | O(n log n) | શરૂઆતથી ચાલવું પડે
+? Array કરતાં linked list નો લાભ? | કદ ચાલતાં-ચાલતાં વધે-ઘટે | Index થી તરત મળે | ઓછી મેમરી | Cache માં ઝડપી | પણ link માટે વધારાની મેમરી જોઈએ
+# ta-programming/trees-bst | Tree નો ક્રમ / શબ્દ
+Inorder = ડાબું, મૂળ, જમણું
+Preorder = મૂળ, ડાબું, જમણું
+Postorder = ડાબું, જમણું, મૂળ
+Level order = ઉપરથી એક-એક સ્તર, queue થી
+Leaf = જેને એક પણ child ન હોય
+Root = જેને parent ન હોય
+AVL tree = બંને બાજુની ઊંચાઈનો ફરક વધુમાં વધુ 1 રાખે
+? Binary Search Tree નું કયું traversal ચડતા ક્રમમાં આપે? | Inorder | Preorder | Postorder | Level order | ડાબું < મૂળ < જમણું
+# ta-programming/heap-graph | Graph / Heap
+BFS = સ્તર પ્રમાણે ફરે, Queue વાપરે
+DFS = ઊંડે સુધી જાય, Stack વાપરે
+Dijkstra = એક શિખરથી ટૂંકો રસ્તો (ઋણ વજન વગર)
+Kruskal = સૌથી ઓછા વજનની ધારથી minimum spanning tree
+Max heap = મૂળમાં સૌથી મોટી કિંમત
+Min heap = મૂળમાં સૌથી નાની કિંમત
+Adjacency matrix = શિખરોના જોડાણનું n × n કોષ્ટક
+# ta-programming/searching-sorting | Sorting / Searching
+Bubble sort = બાજુ-બાજુના ઘટકો સરખાવી અદલાબદલી કરે
+Selection sort = દરેક વારે સૌથી નાનો શોધી આગળ મૂકે
+Insertion sort = પત્તાંની જેમ યોગ્ય જગ્યાએ ગોઠવે
+Merge sort = અડધા ભાગ કરી ગોઠવી પાછા ભેળવે
+Quick sort = pivot ની આજુબાજુ ભાગ પાડે
+Linear search = શરૂઆતથી એક-એક ઘટક તપાસે
+Binary search = ગોઠવેલી યાદીમાં દર વખતે અડધો ભાગ છોડે
+? લગભગ ગોઠવાયેલી નાની યાદી માટે સૌથી સારો sort? | Insertion sort | Selection sort | Heap sort | Quick sort (પહેલો pivot) | Best case O(n)
+? Binary search ચલાવવા પહેલી શરત કઈ? | યાદી ગોઠવેલી (sorted) હોવી જોઈએ | યાદીમાં બેકી સંખ્યા હોવી જોઈએ | યાદી linked list હોવી જોઈએ | બધી કિંમત ધન હોવી જોઈએ | નહીં તો અડધો ભાગ છોડી ન શકાય
+# ta-programming/hashing | Hashing નો શબ્દ
+Hash function = key પરથી ખાનાનો નંબર બનાવે
+Collision = બે જુદી key ને એક જ ખાનું મળે
+Chaining = એક ખાનામાં linked list રાખી અથડામણ ઉકેલે
+Linear probing = અથડામણ થતાં તરત પછીનું ખાલી ખાનું લે
+Load factor = ભરેલા ઘટક ÷ કુલ ખાનાં
+Rehashing = કોષ્ટક મોટું કરી બધી key ફરી ગોઠવે
+# ta-programming/complexity | સમય જટિલતા
+Array માં index થી વાંચવું = O(1)
+Binary search (worst) = O(log n)
+Linear search (worst) = O(n)
+Merge sort = O(n log n)
+Bubble sort (worst) = O(n²)
+બધા subset બનાવવા = O(2ⁿ)
+n વસ્તુની બધી ગોઠવણી = O(n!)
+? Quick sort નો worst case? | O(n²) | O(n log n) | O(n) | O(log n) | pivot દર વખતે છેડાનો આવે ત્યારે
+? બે અંદર-અંદર લૂપ, બંને n વાર ચાલે. જટિલતા? | O(n²) | O(2n) | O(n) | O(log n) | n × n
+? લૂપમાં i દર વખતે બમણો થાય (i = i * 2) અને n સુધી જાય. જટિલતા? | O(log n) | O(n) | O(n²) | O(1) | 2ᵏ = n
+# ta-programming/dynamic-programming | Algorithm ની રીત
+Dynamic programming = નાના પ્રશ્નોના જવાબ સાચવી ફરી વાપરે
+Greedy = દરેક પગલે ત્યારનો સૌથી સારો વિકલ્પ લે
+Divide and conquer = સ્વતંત્ર ભાગ કરી ઉકેલી ભેળવે
+Backtracking = ખોટો રસ્તો આવે તો પાછા ફરી બીજો અજમાવે
+Brute force = બધી શક્યતા તપાસે
+? 0/1 Knapsack નો ચોક્કસ જવાબ કઈ રીતે મળે? | Dynamic programming | Greedy | Binary search | Hashing | Greedy ફક્ત fractional knapsack માં ચાલે
+# ta-programming/design-patterns | Design pattern
+Singleton = આખી એપમાં class નો એક જ object
+Factory = object બનાવવાનું કામ અલગ method ને સોંપે
+Observer = એક બદલાય તો જોડાયેલા બધાને ખબર આપે
+Adapter = મેળ ન ખાતા બે interface ને જોડે
+Decorator = મૂળ class બદલ્યા વગર નવો ગુણ ઉમેરે
+Strategy = ચાલતી વખતે algorithm બદલી શકાય
+Facade = અઘરી સિસ્ટમ માટે એક સાદો દરવાજો
+MVC = ડેટા, દેખાવ અને નિયંત્રણ અલગ રાખે

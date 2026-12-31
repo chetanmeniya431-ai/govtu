@@ -1,0 +1,120 @@
+@ Village offices once kept land records in thick registers that only a clerk could read. When the records went online, disputes did not disappear, but they changed. People now argued about facts they could see rather than rumours they had heard. Officials found that openness did not reduce questions; it improved them.
+? What changed after records went online? | People argued about visible facts | Disputes ended completely | Clerks were removed | Land became cheaper | 'facts they could see'
+? Who could read the old registers? | Only a clerk | Every villager | School teachers | Lawyers | First sentence
+? 'Rumours' most nearly means: | unverified stories | official papers | maps | taxes | Opposite of facts
+? The author suggests that openness: | improves the quality of questions | stops all questions | creates more rumours | is a waste of money | Last sentence
+? The best title is: | From Rumour to Record | The History of Paper | How to Buy Land | Clerks at Work | Main idea
+@ A hospital noticed that patients missed one appointment in five. Instead of charging a fine, it sent a short message the evening before. Missed visits fell by half. The message did not contain anything patients did not already know. It simply arrived at the moment when knowing was useful.
+? Before the change, what share of appointments was missed? | 20% | 50% | 5% | 10% | One in five
+? After the change, about what share was missed? | 10% | 20% | 5% | 0% | Fell by half
+? Why did the message work? | It came at the right time | It gave new information | It threatened a fine | It was very long | Last sentence
+? The hospital chose NOT to: | charge a fine | send a message | see patients | keep records | 'Instead of charging a fine'
+? 'Simply' in the last line means: | only | easily | wrongly | quickly | It did nothing more than that
+@ Honeybees do not hold meetings, yet they make good decisions. When a swarm needs a new home, scouts visit different places and dance to report them. Better sites earn longer dances, which attract more scouts. Slowly one dance grows and the others fade. No bee sees the whole picture, but the swarm does.
+? What do scouts do after visiting a place? | They dance | They sleep | They sting others | They build a hive at once | Second sentence
+? A better site gets: | a longer dance | fewer scouts | a louder sound | no attention | Direct information
+? 'Fade' is closest in meaning to: | slowly disappear | grow | shine | repeat | Opposite of 'grows'
+? The passage mainly explains: | how a group decides without a leader | how honey is made | why bees sting | how to keep bees | Main idea
+? 'No bee sees the whole picture' means: | each bee knows only a part | bees are blind | bees cannot fly far | the picture is hidden | Figurative meaning
+@ The first version of any form is written for the office, not for the citizen. It asks for the same address three times because three departments need it. A good designer asks one question before adding a box: who already has this answer? Often the government does.
+? Why is the address asked three times? | Three departments need it | Citizens forget it | The law demands it | It is a printing mistake | Second sentence
+? A good designer first asks: | who already has the answer | how big the box is | what colour to use | how many pages to print | Direct information
+? The author's attitude to such forms is: | critical | admiring | fearful | indifferent | They serve the office, not the citizen
+? The passage supports the idea of: | sharing data between departments | longer forms | more offices | paper records | 'Often the government does'
+? 'Citizen' in the plural is: | citizens | citizenes | citizen's | citizenry's | Regular noun
+@ Cheap sensors now measure the air in hundreds of cities. A single cheap sensor is often wrong. A thousand cheap sensors, checked against a few accurate ones, are surprisingly right. Quantity does not replace quality; it needs quality to correct it.
+? What is said about a single cheap sensor? | It is often wrong | It is always right | It is very costly | It cannot be bought | Second sentence
+? Cheap sensors become useful when they are: | checked against accurate ones | used alone | painted | switched off at night | Third sentence
+? 'Surprisingly' tells us the result was: | not expected | sad | slow | illegal | Meaning of the adverb
+? The main point is that: | many weak measures need a few strong ones | cities have no pollution | sensors should be banned | accurate sensors are useless | Last sentence
+? The opposite of 'accurate' is: | inaccurate | unaccurate | disaccurate | misaccurate | Prefix in-
+@ In 1854 a London doctor marked cholera deaths on a street map. The dots gathered around one water pump. Most people blamed bad air, but the map pointed to water. When the pump handle was removed, the deaths dropped. A simple picture had seen what experts had missed.
+? What did the doctor mark on the map? | Deaths from cholera | New houses | Schools | Pump prices | First sentence
+? Most people wrongly believed the cause was: | bad air | bad water | bad food | cold weather | Third sentence
+? The dots gathered around: | a water pump | a hospital | a church | the river bank | Second sentence
+? The passage shows the value of: | showing data visually | removing pumps everywhere | avoiding maps | trusting common belief | A picture saw what experts missed
+? 'Missed' in the last line means: | failed to notice | felt sad about | arrived late for | lost in a game | Context
+@ Electric scooters are quiet, and that is both their charm and their danger. Walkers who depend on sound do not hear them coming. Some countries now ask makers to add an artificial hum at low speed. Progress sometimes means putting back a small part of what we removed.
+? Why are quiet scooters dangerous? | People may not hear them | They are too fast | They catch fire | They are heavy | Second sentence
+? What do some countries ask makers to do? | Add a sound at low speed | Remove the horn | Reduce the price | Paint them red | Third sentence
+? 'Artificial' means: | made by people | natural | loud | dangerous | Opposite of natural
+? 'What we removed' refers to: | noise | wheels | walkers | speed | The hum is put back
+? The tone of the passage is: | thoughtful | angry | comic | hopeless | It weighs both sides
+@ A bridge carries a sign that says "Maximum 10 tonnes". Engineers know it can hold much more. The difference is called the safety margin. It is not waste. It is the price we pay for what we do not know: bad weather, poor steel, an overloaded truck.
+? The sign on the bridge shows: | less than its real strength | its exact breaking point | the weight of the bridge | the age of the bridge | 'can hold much more'
+? The extra strength is called: | the safety margin | waste | steel | traffic | Third sentence
+? Which is NOT given as an unknown? | an earthquake | bad weather | poor steel | an overloaded truck | List in the last sentence
+? The author thinks the margin is: | necessary | useless | illegal | a mistake | 'It is not waste'
+? Keeping spare servers ready follows the same idea because it: | prepares for the unexpected | saves electricity | removes all faults | reduces staff | Inference
+@ Reading on a screen is not worse than reading on paper; it is different. On a screen we tend to scan, jumping from heading to heading. Paper slows us down. The wise reader chooses the tool after choosing the purpose: scan for facts, slow down for ideas.
+? On a screen, readers tend to: | scan | read every word | write notes | sleep | Second sentence
+? According to the author, paper: | slows us down | is always better | is out of date | costs less | Third sentence
+? What should be chosen first? | the purpose | the tool | the font | the price | Last sentence
+? For understanding ideas, one should: | read slowly | jump between headings | avoid reading | use only a phone | Last sentence
+? The author's opinion is best described as: | balanced | against screens | against paper | uncertain | 'not worse … different'
+@ A young programmer fixed a bug in five minutes and was praised. An older colleague spent the day finding why such bugs kept appearing and changed one rule. No one noticed. For the next year, nothing broke. Prevention is the only work that becomes invisible when it succeeds.
+? Who was praised? | The young programmer | The older colleague | The manager | Nobody | First sentence
+? What did the older colleague do? | Removed the root cause | Fixed one bug quickly | Left the job | Wrote a complaint | Changed one rule
+? 'Invisible' here means: | unnoticed | transparent | impossible | dangerous | No one noticed
+? The passage suggests that prevention: | deserves more credit than it gets | is a waste of a day | always fails | is easy to see | Inference
+? In ITIL terms, the older colleague did: | problem management | incident management | a service request | a backup | Finds the root cause
+@ When a library removed its late fee, many feared that books would never return. The opposite happened. People who had stayed away out of shame came back, carrying books that were years overdue. The fee had collected a little money and lost a great many readers.
+? What did the library remove? | The late fee | Old books | Membership | The reading room | First sentence
+? Why had some people stayed away? | They felt ashamed | They disliked books | The library was closed | They had moved | Third sentence
+? 'Overdue' means: | past the return date | very old | badly torn | expensive | Late
+? What had people feared? | Books would not come back | Fees would rise | Readers would fight | The library would burn | First sentence
+? The author believes the late fee was: | harmful overall | very profitable | essential | too low | Last sentence
+@ Water boils at a lower temperature on a mountain, so food takes longer to cook. A pressure cooker solves this by trapping steam. The same idea, holding pressure to change what is possible, drives engines, hospitals' sterilisers and even coffee machines.
+? Why does food take longer on a mountain? | Water boils at a lower temperature | Water never boils there | Fire is colder | The air has more pressure | First sentence
+? A pressure cooker works by: | trapping steam | adding salt | cooling water | removing the lid | Second sentence
+? Which is NOT mentioned? | refrigerators | engines | sterilisers | coffee machines | List in the last sentence
+? 'Trapping' is closest to: | holding inside | letting go | heating | measuring | Context
+? The passage moves from: | an example to a general idea | a story to a joke | a question to a poem | a rule to a complaint | Structure
+@ A weather forecast that says "70 percent chance of rain" is not wrong if the day stays dry. It would be wrong only if, on a hundred such days, it rained on far fewer than seventy. We judge single days. A forecast can be judged only over many.
+? If it stays dry after a 70% forecast, the forecast was: | not necessarily wrong | certainly wrong | a lie | useless | First sentence
+? On 100 such days, rain is expected on about: | 70 | 30 | 100 | 7 | 70% of 100
+? A forecast should be judged over: | many days | one day | one hour | no days | Last sentence
+? The common mistake the author points out is: | judging by a single day | carrying an umbrella | measuring rain | living in cities | 'We judge single days'
+? 'Dry' is the opposite of: | wet | hot | cold | clear | Antonym
+@ Farmers in one district received advice by phone in a recorded voice. Few listened to the end. Then the same advice was recorded by a farmer from their own area, in their own dialect, with a small joke at the start. Three times as many people stayed on the line. Trust speaks with an accent.
+? What was changed in the second recording? | The speaker and dialect | The advice itself | The phone company | The price | 'the same advice'
+? How many more people listened? | Three times as many | Half as many | Ten times as many | The same number | Direct information
+? 'Dialect' means: | a local form of a language | a type of phone | a farming tool | a loud voice | Vocabulary
+? 'Trust speaks with an accent' means people: | believe those who sound like them | like foreign voices | speak loudly | cannot hear well | Figurative meaning
+? The passage is most useful to someone planning: | public awareness messages | a phone factory | a road | a tax | Application
+@ Every password rule begins with good intentions. Asked to change passwords every month, people add a number at the end and increase it by one. Asked for a symbol, they choose the same one. A long phrase that never changes is stronger than a short word that changes badly.
+? When forced to change passwords monthly, people: | make small, predictable changes | choose very strong ones | stop using computers | ask the police | Second sentence
+? According to the author, the best choice is: | a long phrase | a short word | a symbol only | a monthly change | Last sentence
+? 'Good intentions' means the rules were meant to: | help | punish | confuse | save money | Vocabulary
+? 'It' in 'increase it by one' refers to: | the number | the month | the password rule | the symbol | Pronoun reference
+? The author criticises rules that: | ignore how people behave | are too simple | use long phrases | are written down | Inference
+@ The kitchen sponge is often the dirtiest object in a clean house. It touches every plate and is itself never washed. Offices have sponges too: the shared password file, the old server no one owns. We check what looks dirty and forget what does the cleaning.
+? The sponge is dirty because: | it is never washed | it is old | it is yellow | it is cheap | Second sentence
+? 'Offices have sponges too' is: | a metaphor | a fact about kitchens | a joke about food | an order | Compares neglected things
+? Which is an 'office sponge' in the passage? | an old server no one owns | a new chair | a clean plate | a window | Direct example
+? The advice for an IT team would be to: | review neglected shared systems | buy more sponges | wash plates daily | hide old servers | Application
+? The opposite of 'dirtiest' is: | cleanest | cleaner | more clean | dirtier | Superlative
+@ Trains in one city were never late on paper. The company called a train "on time" if it arrived within ten minutes. When the limit was cut to three minutes, punctuality fell from 98 to 71 percent overnight. No train had slowed down. Only the truth had arrived.
+? Why did punctuality fall? | The definition became stricter | Trains became slower | Passengers increased | Tracks were broken | Third sentence
+? By how many percentage points did it fall? | 27 | 98 | 71 | 3 | 98 − 71
+? 'Overnight' here means: | very suddenly | during sleep | in the dark | after a year | Idiomatic use
+? The passage warns us to check: | how a figure is defined | the train ticket | the weather | the driver's age | Main idea
+? The last sentence is meant to be: | ironic | literal | sad | scientific | 'Only the truth had arrived'
+@ A translator was asked for the hardest word in her language. She did not choose a long one. She chose "home". Dictionaries give the same meaning everywhere, but each reader opens a different door on hearing it.
+? What did the translator choose? | home | door | language | dictionary | Third sentence
+? Her choice was surprising because the word is: | common and short | long | foreign | forgotten | 'did not choose a long one'
+? 'Opens a different door' suggests that readers: | imagine different things | live in big houses | lose their keys | cannot read | Figurative meaning
+? The passage is mainly about: | personal meaning of words | building houses | making dictionaries | learning to travel | Main idea
+? 'Hardest' is which degree? | superlative | comparative | positive | none | hard, harder, hardest
+@ Trees in a city do quiet arithmetic. One large tree can cool its street by two or three degrees and hold back the first rush of rain. Yet it appears in the budget only as the cost of sweeping its leaves. What is not counted as a benefit is soon cut as an expense.
+? A large tree can cool a street by: | 2 to 3 degrees | 10 degrees | half a degree | 20 degrees | Second sentence
+? In the budget, the tree appears as: | a cost | a benefit | a tax | an income | Third sentence
+? The author fears that trees will be: | cut because benefits are ignored | planted too much | sold abroad | watered too often | Last sentence
+? 'Yet' shows: | contrast | addition | time | reason | Conjunction
+? 'Quiet arithmetic' means that trees: | give benefits we do not notice | can count | make noise | grow in rows | Figurative meaning
+@ Two teams built the same app. One planned for six months and released it once. The other released a poor version in two weeks and improved it twenty times. By the sixth month, the second team had learned from its users what the first team was still guessing.
+? How long did the first team plan? | six months | two weeks | twenty weeks | one year | Second sentence
+? The second team's first version was: | poor | perfect | expensive | late | Third sentence
+? The second team learned from: | its users | the first team | books | a manager | Last sentence
+? The second team's method is closest to: | Agile | Waterfall | V-Model | Big Bang | Small, frequent releases
+? 'Still guessing' suggests the first team: | lacked real feedback | was cheating | had finished | was playing a game | Inference

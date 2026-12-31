@@ -1,0 +1,145 @@
+# ta-software-eng/software-engineering-basics | સોફ્ટવેરનો ગુણ
+Reliability = લાંબો સમય ભૂલ વગર કામ કરે
+Usability = વાપરવામાં સહેલું
+Portability = બીજા મશીન કે OS પર સહેલાઈથી ચાલે
+Maintainability = ફેરફાર અને સુધારા સહેલાં
+Efficiency = ઓછા સાધનમાં ઝડપી કામ
+Scalability = વપરાશ વધે તોય સંભાળી લે
+? 'Software crisis' શબ્દ કઈ સમસ્યા બતાવે? | સોફ્ટવેર મોડું, મોંઘું અને ભૂલભરેલું બનવું | કમ્પ્યુટરની અછત | વાયરસનો હુમલો | વીજળી જવી | એટલે Software engineering શરૂ થયું
+# ta-software-eng/sdlc-models | SDLC મોડેલ
+Waterfall = એક તબક્કો પૂરો થાય પછી જ બીજો શરૂ
+Spiral = દરેક ચક્રમાં જોખમ (risk) ની તપાસ
+V-Model = દરેક વિકાસ તબક્કા સાથે ચકાસણીની જોડી
+Prototype = પહેલાં કાચો નમૂનો બનાવી અભિપ્રાય લે
+Incremental = ભાગે-ભાગે તૈયાર ઉત્પાદન આપે
+RAD = બહુ ટૂંકા સમયમાં component થી ઝડપી વિકાસ
+Agile = નાના sprint અને વારંવાર ગ્રાહકનો પ્રતિભાવ
+? જરૂરિયાત શરૂઆતથી પૂરી સ્પષ્ટ અને બદલાવાની નથી. કયું મોડેલ યોગ્ય? | Waterfall | Spiral | Agile | Prototype | ક્રમિક, દસ્તાવેજ આધારિત
+? મોટો, મોંઘો અને જોખમી પ્રોજેક્ટ. કયું મોડેલ? | Spiral | Waterfall | Big Bang | RAD | Boehm નું મોડેલ
+? ગ્રાહકને ખબર નથી કે સ્ક્રીન કેવી જોઈએ. કયું મોડેલ? | Prototype | Waterfall | V-Model | Big Bang | નમૂનો જોઈ અભિપ્રાય મળે
+# ta-software-eng/requirements-srs | જરૂરિયાત
+Functional requirement = સિસ્ટમે શું કરવું, જેમ કે રસીદ આપવી
+Non-functional requirement = કેટલું સારું, જેમ કે 2 સેકન્ડમાં જવાબ
+SRS = બધી જરૂરિયાત લખેલો કરાર જેવો દસ્તાવેજ
+Use case = વપરાશકર્તા સિસ્ટમથી એક કામ કેવી રીતે કરે
+Feasibility study = પ્રોજેક્ટ શક્ય અને પોસાય તેવો છે કે નહીં
+Elicitation = મુલાકાત, સર્વેથી જરૂરિયાત ભેગી કરવી
+RTM = દરેક જરૂરિયાતને તેના test case સાથે જોડતું કોષ્ટક
+? 'પોર્ટલ 99.9% સમય ચાલુ રહે' કયા પ્રકારની જરૂરિયાત? | Non-functional | Functional | Business rule | Test case | Availability = ગુણવત્તા
+? 'અરજદારને SMS જાય' કયા પ્રકારની જરૂરિયાત? | Functional | Non-functional | Design constraint | Feasibility | સિસ્ટમનું કામ
+# ta-software-eng/architecture-design | ડિઝાઇનનો શબ્દ
+Cohesion = મોડ્યુલની અંદરનાં કામ એકબીજા સાથે કેટલાં જોડાયેલાં
+Coupling = બે મોડ્યુલ એકબીજા પર કેટલાં આધારિત
+Layered architecture = દેખાવ, તર્ક અને ડેટા અલગ સ્તરમાં
+Client-server = એક માગે, બીજું સેવા આપે
+High-level design = આખી સિસ્ટમનાં મોડ્યુલ અને જોડાણ
+Low-level design = દરેક મોડ્યુલની અંદરની વિગત
+? સારી ડિઝાઇનમાં શું હોવું જોઈએ? | High cohesion, Low coupling | Low cohesion, High coupling | High cohesion, High coupling | Low cohesion, Low coupling | અંદર એકતા, બહાર ઓછી નિર્ભરતા
+? બે મોડ્યુલ એક જ global ચલ વાપરે તે કયું coupling? | Common | Data | Stamp | Message | Data coupling સારું, content સૌથી ખરાબ
+# ta-software-eng/project-management | પ્રોજેક્ટ મેનેજમેન્ટ
+Gantt chart = સમય સામે કામની આડી પટ્ટી
+WBS = મોટા કામને નાનાં કામમાં વહેંચતું વૃક્ષ
+Critical path = સૌથી લાંબો રસ્તો, જેમાં મોડું થાય તો પ્રોજેક્ટ મોડો
+PERT = આશાવાદી, નિરાશાવાદી અને સંભવિત ત્રણ સમયથી અંદાજ
+COCOMO = code ની લાઇન (KLOC) પરથી મહેનતનો અંદાજ
+Function point = input, output, ફાઇલ જેવાં કામ પરથી કદ
+Milestone = મહત્ત્વનો પડાવ, જેની પોતાની લંબાઈ નથી
+? Critical path પરના કામનો slack (float) કેટલો? | 0 | 1 દિવસ | મહત્તમ | ઋણ | મોડું થવાની છૂટ નથી
+? Brooks નો નિયમ શું કહે છે? | મોડા પ્રોજેક્ટમાં માણસ ઉમેરતાં તે વધુ મોડો થાય | માણસ બમણા, સમય અડધો | ભૂલ ક્યારેય શૂન્ય ન થાય | ખર્ચ હંમેશાં ઘટે | શીખવવામાં અને વાતચીતમાં સમય જાય
+# ta-software-eng/quality-assurance | ગુણવત્તા
+Verification = ઉત્પાદન બરાબર રીતે બનાવીએ છીએ?
+Validation = ગ્રાહકને જોઈએ તે જ ઉત્પાદન બનાવ્યું?
+Quality assurance = પ્રક્રિયા સુધારી ભૂલ થતી અટકાવવી
+Quality control = તૈયાર ઉત્પાદનમાં ભૂલ શોધવી
+Code review = ચલાવ્યા વગર સાથીએ code વાંચવો
+Six Sigma = 10 લાખ તકે 3.4 થી વધુ ખામી નહીં
+# ta-software-eng/quality-assurance | CMMI સ્તર
+CMMI Level 1 = Initial — અવ્યવસ્થિત, વ્યક્તિ આધારિત
+CMMI Level 2 = Managed — પ્રોજેક્ટ સ્તરે આયોજન
+CMMI Level 3 = Defined — આખી સંસ્થામાં એક પ્રક્રિયા
+CMMI Level 4 = Quantitatively Managed — આંકડાથી નિયંત્રણ
+CMMI Level 5 = Optimizing — સતત સુધારો
+# ta-software-eng/testing | ટેસ્ટિંગ
+Unit testing = એક નાના ભાગ (function) ની ચકાસણી
+Integration testing = મોડ્યુલ જોડ્યા પછી તેમની વચ્ચેની ચકાસણી
+System testing = આખી સિસ્ટમની ચકાસણી
+Acceptance testing = ગ્રાહક સ્વીકારે તે માટેની ચકાસણી
+Regression testing = ફેરફાર પછી જૂનું બગડ્યું નથી તે જોવું
+Smoke testing = નવી build ચાલે છે કે નહીં તેની ઝડપી તપાસ
+Load testing = અપેક્ષિત વપરાશમાં સિસ્ટમ કેવી ચાલે
+Stress testing = મર્યાદાથી વધુ ભાર આપી ક્યાં તૂટે તે જોવું
+# ta-software-eng/testing | ટેસ્ટિંગની રીત
+Black box = અંદરનો code જોયા વગર input-output તપાસ
+White box = code ના રસ્તા અને શાખા તપાસ
+Grey box = અંદરની થોડી જાણ સાથે તપાસ
+Alpha testing = બનાવનારની જગ્યાએ, અંદરના લોકો દ્વારા
+Beta testing = બહારના સાચા વપરાશકર્તા દ્વારા
+Boundary value analysis = મર્યાદાની આસપાસની કિંમત તપાસ
+Equivalence partitioning = સરખા વર્તનવાળાં જૂથમાંથી એક-એક કિંમત
+? ઉંમર 18 થી 60 માન્ય છે. Boundary value માટે સૌથી યોગ્ય જૂથ? | 17, 18, 60, 61 | 20, 30, 40, 50 | 0, 100 | 18, 39, 60 | સીમા અને તેની તરત બહાર
+? ઉપરનાં મોડ્યુલ તૈયાર, નીચેનું બાકી છે. તેની જગ્યાએ શું વપરાય? | Stub | Driver | Patch | Mockup | Bottom-up માં driver
+# ta-software-eng/version-configuration | વર્ઝન / કન્ફિગરેશન
+Baseline = મંજૂર થયેલી, સ્થિર આવૃત્તિ
+Configuration item = જેના ફેરફારની નોંધ રખાય તે વસ્તુ
+Change Control Board = ફેરફાર મંજૂર કે નામંજૂર કરતી સમિતિ
+Configuration audit = આવૃત્તિ મંજૂર દસ્તાવેજ મુજબ છે તેની તપાસ
+Centralized VCS = એક જ સર્વર પર ઇતિહાસ, જેમ કે SVN
+Distributed VCS = દરેક પાસે પૂરો ઇતિહાસ, જેમ કે Git
+? Version 4.2.7 (Semantic versioning) માં 2 શું બતાવે? | Minor — નવી સુવિધા, જૂનું ચાલે | Major — જૂનું તૂટે | Patch — ભૂલ સુધારો | Build નંબર | MAJOR.MINOR.PATCH
+? ફક્ત ભૂલ સુધારીએ તો 2.5.3 પછી કઈ version? | 2.5.4 | 2.6.0 | 3.0.0 | 2.5.3.0 | PATCH વધે
+# ta-software-eng/git-github | Git આદેશ
+git clone = આખી repository ની નકલ પોતાના મશીન પર લાવે
+git add = ફેરફારને staging area માં મૂકે
+git commit = staging ના ફેરફાર ઇતિહાસમાં નોંધે
+git push = સ્થાનિક commit ને remote પર મોકલે
+git pull = remote ના ફેરફાર લાવી ભેળવે (fetch + merge)
+git fetch = remote ના ફેરફાર લાવે, પણ ભેળવે નહીં
+git stash = અધૂરું કામ થોડી વાર બાજુ પર મૂકે
+git revert = જૂના commit ને રદ કરતો નવો commit બનાવે
+git status = કઈ ફાઇલો બદલાઈ તે બતાવે
+? બે જણે એક જ લાઇન જુદી રીતે બદલી. merge વખતે શું થાય? | Merge conflict | Deadlock | Fast-forward | Rebase | હાથે નક્કી કરવું પડે
+# ta-software-eng/maintenance | જાળવણી
+Corrective = મળેલી ભૂલ સુધારવી
+Adaptive = નવા OS, કાયદા કે વાતાવરણ પ્રમાણે ફેરફાર
+Perfective = નવી સુવિધા, વધુ સારી ઝડપ
+Preventive = ભવિષ્યની તકલીફ ટાળવા code સુધારવો
+Refactoring = વર્તન બદલ્યા વગર code ની રચના સુધારવી
+Reverse engineering = તૈયાર સોફ્ટવેર પરથી ડિઝાઇન શોધવી
+? GST દર બદલાતાં સોફ્ટવેર બદલવું તે કઈ જાળવણી? | Adaptive | Corrective | Perfective | Preventive | બહારનો નિયમ બદલાયો
+? જાળવણીનો સૌથી મોટો ભાગ સામાન્ય રીતે કયો? | Perfective | Corrective | Preventive | Adaptive | લગભગ અડધો ખર્ચ
+# ta-software-eng/devops-cicd | DevOps શબ્દ
+Continuous Integration = code વારંવાર ભેળવી આપમેળે build અને test
+Continuous Delivery = બહાર મૂકવા તૈયાર, છેલ્લું બટન માણસ દબાવે
+Continuous Deployment = માણસ વગર સીધું production માં
+Infrastructure as Code = સર્વર ગોઠવણી ફાઇલમાં લખવી (Terraform)
+Blue-green deployment = બે સરખાં વાતાવરણ, traffic એકથી બીજા પર
+Canary release = પહેલાં થોડા વપરાશકર્તાને નવી આવૃત્તિ
+Rollback = તકલીફ આવે તો જૂની આવૃત્તિ પર પાછા
+? Jenkins નો મુખ્ય ઉપયોગ? | CI/CD pipeline ચલાવવી | ડેટાબેઝ બનાવવો | UI ડિઝાઇન | ઈમેલ મોકલવા | Automation server
+# ta-software-eng/uml-diagrams | UML ડાયાગ્રામ
+Class diagram = class, attribute, method અને તેમના સંબંધ
+Use case diagram = actor અને તેને મળતી સેવા
+Sequence diagram = સમય પ્રમાણે object વચ્ચેના સંદેશ
+Activity diagram = કામનો પ્રવાહ, flowchart જેવો
+State diagram = એક object ની બદલાતી સ્થિતિ
+Deployment diagram = સોફ્ટવેર કયા હાર્ડવેર પર ચાલે
+Component diagram = સોફ્ટવેરના ભાગ અને તેમના interface
+? UML માં ભરેલો હીરો (filled diamond) શું બતાવે? | Composition | Aggregation | Inheritance | Dependency | ખાલી હીરો = aggregation
+# ta-software-eng/agile-scrum | Scrum શબ્દ
+Product Owner = શું બનાવવું અને તેનો ક્રમ નક્કી કરે
+Scrum Master = અડચણ દૂર કરે, પદ્ધતિ જળવાય તે જુએ
+Product backlog = બનાવવાનાં બધાં કામની ક્રમવાર યાદી
+Sprint backlog = આ sprint માં કરવાનાં કામ
+Daily standup = રોજ 15 મિનિટની બેઠક
+Sprint review = તૈયાર કામ stakeholder ને બતાવવું
+Sprint retrospective = ટીમ પોતાની રીત સુધારવા ચર્ચા કરે
+Velocity = એક sprint માં પૂરા થતા story point
+? Agile Manifesto કયા વર્ષમાં લખાયું? | 2001 | 1995 | 2010 | 1986 | 4 મૂલ્ય, 12 સિદ્ધાંત
+? કામ એક સાથે કેટલાં ચાલે તેની મર્યાદા (WIP limit) કઈ પદ્ધતિની ઓળખ છે? | Kanban | Waterfall | Spiral | COCOMO | ખાનાંવાળું board
+# ta-software-eng/secure-sdlc | સુરક્ષિત વિકાસ
+Threat modelling = ડિઝાઇન વખતે જ સંભવિત હુમલા વિચારવા (STRIDE)
+SAST = code ચલાવ્યા વગર ખામી શોધવી
+DAST = ચાલતી એપ પર બહારથી હુમલો કરી ખામી શોધવી
+Shift left = સુરક્ષા શરૂઆતના તબક્કાથી ઉમેરવી
+SCA = બહારની library ની ખામી અને લાઇસન્સ તપાસવાં
+Secure code review = સુરક્ષાની નજરે code વાંચવો

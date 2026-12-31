@@ -2,7 +2,7 @@
 @section('content')
     @php($fmt = fn ($n) => rtrim(rtrim(number_format($n, 2), '0'), '.'))
     @php($total = count($mock->questions))
-    <a href="{{ route('mocks') }}" class="text-sm text-emerald-700 hover:underline">← મોક ટેસ્ટ</a>
+    <a href="{{ route('exam-mocks', $exam['slug']) }}" class="text-sm text-emerald-700 hover:underline">← મોક ટેસ્ટ</a>
     <h1 class="mt-2 text-2xl font-bold">{{ $mock->title }} — પરિણામ</h1>
     <p class="mt-2 text-3xl font-bold text-emerald-700">{{ $fmt($attempt->score) }} <span class="text-lg text-gray-500">/ {{ $total }}</span></p>
     @if ($parts->isNotEmpty())
@@ -46,6 +46,7 @@
             @php($topic = isset($q['topic']) ? ($topics[$q['topic']] ?? null) : null)
             <div class="rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
                 <p class="font-medium whitespace-pre-wrap"><span class="text-gray-400">{{ $i + 1 }}.</span> {{ $q['question'] }}</p>
+                @isset($q['figure'])<div class="mt-3 overflow-x-auto text-gray-800">{!! $q['figure'] !!}</div>@endisset
                 <p class="mt-2 text-sm">
                     @if ($given)<span class="text-rose-700">તમારો: {{ $given }}. {{ $q['options'][ord($given) - 65] }}</span> · @else<span class="text-gray-500">ખાલી</span> · @endif
                     <span class="text-emerald-700">સાચો: {{ $q['answer'] }}. {{ $q['options'][ord($q['answer']) - 65] }}</span>

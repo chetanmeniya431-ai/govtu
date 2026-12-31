@@ -1,0 +1,37 @@
+# ta-ict-trends/ai-trends-2026 | AI નો પ્રવાહ
+Agentic AI = AI જાતે અનેક પગલાંનું કામ કરે
+Multimodal AI = લખાણ, ચિત્ર, અવાજ એકસાથે
+Small Language Model = નાનું, ફોન પર ચાલે
+Sovereign AI = દેશનું પોતાનું મોડેલ અને ડેટા
+Physical AI = AI + robot કે ગાડી
+A2A = બે AI agent વચ્ચે વાતનું ધોરણ
+? 2026 નું AI Impact Summit ક્યાં યોજાયું? | નવી દિલ્હી | પૅરિસ | સિઓલ | લંડન | 2023 UK, 24 કોરિયા, 25 ફ્રાન્સ, 26 ભારત
+# ta-ict-trends/semiconductor-electronics | Chip શબ્દ
+Fabless = ફક્ત ડિઝાઇન, કારખાનું નહીં (Qualcomm)
+Foundry = બીજાની ડિઝાઇનની chip બનાવે (TSMC)
+ATMP / OSAT = chip ને પૅક અને ટેસ્ટ કરે
+Wafer = silicon ની પાતળી ગોળ તકતી
+PLI = ઉત્પાદન પ્રમાણે પ્રોત્સાહન
+DLI = chip ડિઝાઇન માટે પ્રોત્સાહન
+? ધોલેરામાં Tata નું કારખાનું કયા પ્રકારનું છે? | Fab (wafer બનાવટ) | ફક્ત પૅકેજિંગ | મોબાઇલ એસેમ્બલી | સોલર પેનલ | સાણંદ = પૅકેજિંગ
+# ta-ict-trends/telecom-connectivity | ટેલિકોમ સેવા
+CEIR = ચોરાયેલો ફોન બંધ કરાવવો
+TAFCOP = તમારા નામે કેટલાં SIM તે જોવું
+Chakshu = છેતરપિંડીના કૉલ-SMS ની ફરિયાદ
+FWA = 5G થી ઘરનું Wi-Fi
+LEO ઉપગ્રહ = ધરતીની નજીક, ઓછો વિલંબ
+GEO ઉપગ્રહ = 36,000 km ઊંચે, સ્થિર દેખાય
+? ભારતમાં 5G સેવા ક્યારે શરૂ થઈ? | 1 ઑક્ટોબર 2022 | 15 ઑગસ્ટ 2021 | 1 એપ્રિલ 2023 | 26 જાન્યુઆરી 2020 | India Mobile Congress
+# ta-ict-trends/cyber-quantum-trends | સાયબર પ્રવાહ
+SBOM = સોફ્ટવેરમાં કયા ભાગ છે તેની યાદી
+Digital arrest = નકલી પોલીસ વીડિયો કૉલની ઠગાઈ
+Passkey = પાસવર્ડ વગર login, ફોનમાં private key
+DPDP Rules = 13 નવેમ્બર 2025 એ જાહેર
+Post-quantum = quantum સામે ટકે તેવી encryption
+# ta-ict-trends/india-digital-numbers | 2026 નો આંકડો
+UPI = મહિને આશરે 25 અબજ વ્યવહાર
+આધાર = આશરે 145 કરોડ
+DigiLocker = આશરે 73 કરોડ વપરાશકર્તા
+CSC = આશરે 5 લાખ કેન્દ્ર
+BharatNet = આશરે 2.2 લાખ પંચાયત તૈયાર
+? UN ના E-Government સૂચકાંક (EGDI) 2026 માં ભારતનો ક્રમ? | 80 | 97 | 107 | 38 | 2024 માં 97

@@ -1,0 +1,70 @@
+ડેટા સ્ટ્રક્ચર: Queue ~ Circular queue
+ફંક્શનનો શબ્દ: Static variable ~ Local variable
+OOP નો ગુણ: Interface ~ Abstraction
+Linked list: Singly linked list ~ Circular linked list
+SDLC મોડેલ: Agile ~ Incremental ~ RAD
+SDLC મોડેલ: Prototype ~ RAD
+SDLC મોડેલ: V-Model ~ Waterfall
+ટેસ્ટિંગની રીત: Black box ~ Boundary value analysis
+ટેસ્ટિંગની રીત: Black box ~ Equivalence partitioning
+જાળવણી: Preventive ~ Refactoring
+સુરક્ષિત વિકાસ: SAST ~ Secure code review
+Hosting: Serverless ~ Auto scaling
+Hosting: Shared hosting ~ VPS
+મોબાઇલ એપ: Native app ~ Kotlin
+મોબાઇલ એપ: Native app ~ Swift
+Login ટેકનોલોજી: JWT ~ Access token
+PWA નો ભાગ: Service worker ~ Cache API
+NoSQL: Cassandra ~ BASE
+NoSQL: Cassandra ~ Sharding
+NoSQL: MongoDB ~ Sharding
+Key / Constraint: Primary key ~ Candidate key ~ UNIQUE
+Index: Composite index ~ Non-clustered index
+Index: Clustered index ~ B+ tree
+DBA કામ: Full backup ~ mysqldump
+CAP: Consistency ~ CP system ~ Partition tolerance
+CAP: Availability ~ AP system ~ Partition tolerance
+સોફ્ટવેર લાઇસન્સ: Freeware ~ Proprietary
+સોફ્ટવેર લાઇસન્સ: Shareware ~ Proprietary
+સોફ્ટવેર લાઇસન્સ: OEM license ~ Proprietary
+સોફ્ટવેર લાઇસન્સ: Subscription ~ Proprietary
+સોફ્ટવેર લાઇસન્સ: Public domain ~ Open source
+ઓપન સોર્સ લાઇસન્સ: GPL ~ AGPL
+ઓપન સોર્સ લાઇસન્સ: MIT ~ Apache 2.0
+જાળવણી કરાર: AMC ~ Comprehensive AMC
+જાળવણી કરાર: AMC ~ Non-comprehensive AMC
+નેટવર્ક સાધન: Router ~ Gateway
+VPN શબ્દ: SSL VPN ~ Remote access VPN
+IEEE ધોરણ: 802.11 ~ 802.11ax
+IEEE ધોરણ: 802.11 ~ 802.11be
+ડેટાનો પ્રકાર: Primary data ~ Structured
+ડેટાનો પ્રકાર: Primary data ~ Semi-structured
+ડેટાનો પ્રકાર: Primary data ~ Unstructured
+ડેટાનો પ્રકાર: Secondary data ~ Structured
+ડેટાનો પ્રકાર: Secondary data ~ Semi-structured
+ડેટાનો પ્રકાર: Secondary data ~ Unstructured
+ડેટા સંગ્રહ: OLAP ~ Data warehouse
+ડેટા સંગ્રહ: Data lake ~ Data lakehouse
+RAID: RAID 1 ~ RAID 10
+Cloud મોડેલ: Public cloud ~ IaaS
+Cloud મોડેલ: Public cloud ~ PaaS
+Cloud મોડેલ: Public cloud ~ SaaS
+સરકારી cloud: MeghRaj ~ Government Community Cloud ~ NIC
+નવા પ્રવાહ: Hyperconverged ~ Software-defined data centre
+Malware: Keylogger ~ Spyware
+હુમલો: Phishing ~ Spear phishing ~ Whaling
+સુરક્ષા સાધન: NGFW ~ IPS
+સુરક્ષા સાધન: NGFW ~ Stateful firewall
+Wi-Fi / Zero trust: WPA2 ~ WPA3
+IT Act ની કલમ: કલમ 43 ~ કલમ 66
+IT Act ની કલમ: કલમ 67 ~ કલમ 67B
+DPDP શબ્દ: Data Fiduciary ~ Significant Data Fiduciary
+PKI: Certificate Authority ~ Root CA
+નકશાનો શબ્દ: Raster ~ Remote sensing
+AI શબ્દ: Narrow AI ~ Expert system
+AI agent: Agent ~ Tool calling
+Generative AI: LLM ~ Transformer
+AR / VR: Augmented Reality ~ Mixed Reality
+લોકશાહીનું સાધન: Referendum ~ Plebiscite
+ડિજિટલ શબ્દ: Digitization ~ Paperless office
+ડિજિટલ શબ્દ: Digitalization ~ Paperless office

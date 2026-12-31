@@ -1,0 +1,105 @@
+# ta-app-dev/web-fundamentals | HTTP status code
+200 = OK — સફળ
+201 = Created — નવું બન્યું
+301 = Moved Permanently — કાયમ બીજે ખસેડ્યું
+400 = Bad Request — માગણી ખોટી
+401 = Unauthorized — લૉગિન કરો
+403 = Forbidden — ઓળખ્યા, પણ મંજૂરી નથી
+404 = Not Found — પાનું મળ્યું નહીં
+500 = Internal Server Error — સર્વરની અંદર ભૂલ
+503 = Service Unavailable — સર્વર હાલ વ્યસ્ત કે બંધ
+# ta-app-dev/web-fundamentals | HTML ટૅગ
+<a> = બીજા પાના પર જતી link
+<img> = ચિત્ર
+<ul> = ટપકાંવાળી યાદી
+<ol> = ક્રમાંકવાળી યાદી
+<tr> = કોષ્ટકની હાર
+<title> = બ્રાઉઝરના ટૅબ પરનું નામ
+<script> = JavaScript મૂકવાની જગ્યા
+? વેબ પાનામાં HTML, CSS અને JavaScript અનુક્રમે શું આપે? | માળખું, દેખાવ, વર્તન | દેખાવ, માળખું, વર્તન | વર્તન, દેખાવ, માળખું | માળખું, વર્તન, ડેટાબેઝ | HTML = હાડકાં, CSS = કપડાં, JS = હલનચલન
+? HTTP ને 'stateless' કેમ કહેવાય? | દરેક માગણી સ્વતંત્ર, સર્વર જૂની યાદ ન રાખે | સ્ટેટસ કોડ નથી આવતો | તે રાજ્ય સરકારનું નથી | ફક્ત લખાણ મોકલે | એટલે cookie / session જોઈએ
+# ta-app-dev/frontend-backend | ટેકનોલોજી
+React = Meta ની UI બનાવવાની JavaScript library
+Angular = Google નું TypeScript આધારિત framework
+Laravel = PHP નું MVC framework
+Django = Python નું web framework
+Spring Boot = Java નું backend framework
+Node.js = બ્રાઉઝરની બહાર JavaScript ચલાવતું runtime
+Bootstrap = તૈયાર responsive CSS
+? Cookie અને session માં મુખ્ય ફરક? | Cookie બ્રાઉઝરમાં, session સર્વર પર | Cookie સર્વર પર, session બ્રાઉઝરમાં | બંને સર્વર પર | બંને ડેટાબેઝના પ્રકાર | Session ID cookie માં જાય
+? 'Full stack developer' એટલે? | Frontend અને backend બંને જાણે | ફક્ત ડેટાબેઝ જાણે | ફક્ત ડિઝાઇન કરે | ફક્ત stack ડેટા સ્ટ્રક્ચર જાણે | આગળ + પાછળ
+# ta-app-dev/api-development | HTTP method
+GET = માહિતી વાંચવી
+POST = નવું બનાવવું
+PUT = આખું બદલવું
+PATCH = થોડો ભાગ બદલવો
+DELETE = કાઢી નાખવું
+OPTIONS = કઈ method ચાલે તે પૂછવું
+? નીચેનામાંથી idempotent નથી તે method? | POST | GET | PUT | DELETE | વારંવાર મોકલતાં દર વખતે નવું બને
+? Swagger / OpenAPI શા માટે વપરાય? | API નું દસ્તાવેજીકરણ | ડેટાબેઝ backup | ચિત્ર સંપાદન | વાયરસ તપાસ | API શું લે-આપે તે લખેલું
+# ta-app-dev/rest-graphql | API શૈલી
+REST = resource દીઠ URL અને HTTP method, મોટા ભાગે JSON
+SOAP = કડક XML ઢબ અને WSDL કરાર
+GraphQL = એક જ endpoint, client જોઈએ તેટલાં જ field માગે
+gRPC = HTTP/2 પર Protocol Buffers, ઝડપી service-to-service
+WebSocket = બંને બાજુથી સતત ખુલ્લું જોડાણ, જેમ કે chat
+Webhook = ઘટના બને ત્યારે સર્વર સામેથી URL પર ખબર મોકલે
+? REST ની over-fetching ની તકલીફ શેનાથી ટળે? | GraphQL | SOAP | FTP | SMTP | જોઈતાં field જ મળે
+# ta-app-dev/ui-ux | UI/UX શબ્દ
+Wireframe = રંગ વગરનું કાચું માળખું
+Prototype = દબાવી શકાય તેવો ચાલતો નમૂનો
+Persona = કાલ્પનિક પણ સાચા જેવો વપરાશકર્તા
+Usability testing = સાચા લોકો પાસે વપરાવી તકલીફ જોવી
+Responsive design = સ્ક્રીનના કદ પ્રમાણે ગોઠવણ બદલાય
+A/B testing = બે આવૃત્તિ જુદા લોકોને બતાવી સરખાવવી
+Accessibility = દિવ્યાંગ પણ વાપરી શકે તેવી ડિઝાઇન
+# ta-app-dev/cloud-hosting-serverless | Hosting
+Shared hosting = એક સર્વર પર ઘણી વેબસાઇટ, સસ્તું
+VPS = એક સર્વરના અલગ આભાસી ભાગ
+Dedicated hosting = આખું સર્વર એક જ ગ્રાહકનું
+Serverless = સર્વર સંભાળ્યા વગર function ચલાવો, ચાલે તેટલું ભાડું
+CDN = નજીકના સર્વરથી ફાઇલ આપી ઝડપ વધારે
+Auto scaling = ભાર પ્રમાણે સર્વર આપમેળે વધે-ઘટે
+? Serverless function લાંબા સમય પછી પહેલી વાર ધીમું ચાલે તે? | Cold start | Deadlock | Throttling | Fork | વાતાવરણ નવું શરૂ થાય
+? AWS Lambda શેનું ઉદાહરણ છે? | Function as a Service | Storage as a Service | Dedicated server | CDN | Azure Functions પણ
+# ta-app-dev/microservices | Microservices શબ્દ
+Monolith = આખી એપ એક જ મોટા ભાગમાં
+Microservice = એક કામની નાની, અલગથી મૂકાતી સેવા
+API Gateway = બધી માગણીનો એક જ પ્રવેશદ્વાર
+Service discovery = બીજી સેવાનું સરનામું આપમેળે શોધવું
+Circuit breaker = બગડેલી સેવાને વારંવાર બોલાવવાનું રોકે
+Message queue = સેવાઓ વચ્ચે સંદેશ રાખે (RabbitMQ, Kafka)
+? Microservices માં સામાન્ય રીતે ડેટાબેઝ કેવી રીતે હોય? | દરેક સેવાનો પોતાનો | બધાનો એક જ | કોઈનો નહીં | ફક્ત કાગળ પર | Loose coupling
+# ta-app-dev/docker-containers | Docker શબ્દ
+Dockerfile = image બનાવવાની સૂચનાની ફાઇલ
+Image = ફક્ત વાંચી શકાય તેવો નમૂનો
+Container = image નું ચાલતું સ્વરૂપ
+Volume = container કાઢો તોય ડેટા સાચવે
+Docker Hub = image ની જાહેર જગ્યા
+docker compose = અનેક container એક YAML ફાઇલથી ચલાવે
+? VM કરતાં container હળવું કેમ? | Host નું kernel વહેંચે, આખું OS નથી હોતું | તેમાં RAM ની જરૂર નથી | તે ફક્ત Windows પર ચાલે | તેને image નથી | VM માં guest OS હોય
+? docker run -p 8080:80 નો અર્થ? | Host નો 8080 → container નો 80 | Container નો 8080 → host નો 80 | 80 container ચલાવો | 8080 MB RAM | ડાબે host, જમણે container
+# ta-app-dev/mobile-platforms | મોબાઇલ એપ
+Native app = એક OS માટે ખાસ, જેમ કે Kotlin કે Swift
+Hybrid app = વેબ code ને એપના ખોખામાં મૂકે
+Flutter = Google નું, Dart ભાષાનું cross-platform framework
+React Native = JavaScript થી Android અને iOS બંને
+Kotlin = Android માટે Google ની પસંદગીની ભાષા
+Swift = iOS માટે Apple ની ભાષા
+APK = Android એપ install કરવાની ફાઇલ
+# ta-app-dev/jwt-oauth | Login ટેકનોલોજી
+JWT = header, payload, signature — ત્રણ ભાગનું token
+OAuth 2.0 = પાસવર્ડ આપ્યા વગર બીજી એપને મર્યાદિત પહોંચ
+OpenID Connect = OAuth ઉપર ઓળખ (login) નો થર
+SAML = XML આધારિત single sign-on
+Refresh token = નવું access token મેળવવા, લાંબી મુદત
+Access token = API વાપરવા, ટૂંકી મુદત
+? JWT નો payload કોણ વાંચી શકે? | કોઈ પણ — તે ફક્ત encoded છે | ફક્ત સર્વર | કોઈ નહીં | ફક્ત admin | એટલે તેમાં પાસવર્ડ ન મૂકાય
+? 'Login with Google' બટન પાછળ મુખ્ય શું છે? | OAuth 2.0 / OpenID Connect | FTP | SMTP | SNMP | Google ઓળખ આપે, પાસવર્ડ નહીં
+# ta-app-dev/pwa | PWA નો ભાગ
+Service worker = પાછળ ચાલતી script, offline અને push આપે
+Web app manifest = નામ, icon, રંગની JSON ફાઇલ
+HTTPS = PWA માટે ફરજિયાત સુરક્ષિત જોડાણ
+App shell = સાદું માળખું જે તરત દેખાય
+Cache API = offline માટે ફાઇલો સાચવે
+? PWA install કરવા શું જરૂરી નથી? | App store | HTTPS | Manifest | બ્રાઉઝર | સીધું બ્રાઉઝરમાંથી ઉમેરાય

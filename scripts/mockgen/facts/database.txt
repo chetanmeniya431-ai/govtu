@@ -1,0 +1,129 @@
+# ta-database/dbms-basics | DBMS શબ્દ
+Tuple = કોષ્ટકની એક હાર
+Attribute = કોષ્ટકની એક કૉલમ
+Degree = કૉલમની સંખ્યા
+Cardinality = હારની સંખ્યા
+Domain = કૉલમમાં આવી શકે તેવી કિંમતોનો સમૂહ
+Schema = ડેટાબેઝનું માળખું (ખાલી ફોર્મ)
+Instance = કોઈ એક ક્ષણે ભરેલો ડેટા
+? એક કોષ્ટકમાં 6 કૉલમ અને 40 હાર છે. Degree અને cardinality? | 6 અને 40 | 40 અને 6 | 46 અને 240 | 6 અને 240 | Degree = કૉલમ
+? એક જ માહિતી ઘણી જગ્યાએ હોવી તે? | Redundancy | Integrity | Atomicity | Concurrency | DBMS તે ઘટાડે
+? Relational model કોણે આપ્યું? | E. F. Codd | Peter Chen | Charles Babbage | Dennis Ritchie | 1970; ER model = Peter Chen
+# ta-database/nosql | NoSQL
+MongoDB = Document પ્રકાર — JSON જેવા દસ્તાવેજ
+Redis = Key-Value પ્રકાર — મેમરીમાં, cache માટે
+Cassandra = Wide-column પ્રકાર — મોટા પાયે લખવા
+Neo4j = Graph પ્રકાર — node અને સંબંધ
+BASE = થોડી વાર પછી સરખું થતું મોડેલ (Eventual consistency)
+Sharding = ડેટાને ઘણાં મશીનમાં વહેંચવો
+? 'મિત્રના મિત્ર' શોધવા સૌથી યોગ્ય? | Graph database | Key-Value database | Spreadsheet | Column database | સંબંધ જ મુખ્ય
+? NoSQL નું પૂરું નામ? | Not Only SQL | No Structured Query Logic | New Open SQL | Non-Operational SQL | SQL ની વિરુદ્ધ નહીં
+# ta-database/data-modelling | ER ડાયાગ્રામનું ચિહ્ન
+લંબચોરસ = Entity
+બેવડો લંબચોરસ = Weak entity
+હીરો = Relationship
+લંબગોળ = Attribute
+બેવડો લંબગોળ = Multivalued attribute (જેમ કે ફોન નંબર)
+ટપકાંવાળો લંબગોળ = Derived attribute (જેમ કે ઉંમર)
+નીચે લીટીવાળું નામ = Primary key
+? વિદ્યાર્થી અને વિષય (એક વિદ્યાર્થીના ઘણા વિષય, એક વિષયના ઘણા વિદ્યાર્થી) કયો સંબંધ? | M : N | 1 : N | 1 : 1 | N : 1 | ત્રીજું કોષ્ટક જોઈએ
+? M : N સંબંધને કોષ્ટકમાં કેવી રીતે મુકાય? | બંને key વાળું નવું કોષ્ટક | એક કોષ્ટકમાં વધારાની હાર | ફક્ત index થી | શક્ય નથી | Junction table
+# ta-database/normalization | Normal form
+1NF = પહેલું પગલું: દરેક ખાનામાં એક જ કિંમત
+2NF = બીજું પગલું: Partial dependency કાઢવી
+3NF = ત્રીજું પગલું: Transitive dependency કાઢવી
+BCNF = ત્રીજા પગલાથી કડક: દરેક determinant candidate key
+4NF = છેલ્લું પગલું: Multivalued dependency કાઢવી
+Denormalization = ઝડપ માટે જાણીને પુનરાવર્તન રાખવું
+? એક ખાનામાં '98250, 98251' બે ફોન નંબર છે. કયો normal form તૂટે? | 1NF | 2NF | 3NF | BCNF | કિંમત atomic નથી
+? કોષ્ટક (RollNo, Name, DeptId, DeptName), key = RollNo. કયો form તૂટે? | 3NF | 1NF | 2NF | એકેય નહીં | DeptId → DeptName, transitive
+? કોષ્ટક (RollNo, SubjectId, SubjectName, Marks), key = (RollNo, SubjectId). કયો form તૂટે? | 2NF | 1NF | 4NF | એકેય નહીં | SubjectName અડધી key પર આધારિત
+# ta-database/keys-constraints | Key / Constraint
+Primary key = હારની અજોડ ઓળખ, NULL ન હોય
+Foreign key = બીજા કોષ્ટકની primary key ને ચીંધે
+Candidate key = primary key બની શકે તેવી દરેક ઓછામાં ઓછી key
+Composite key = બે કે વધુ કૉલમથી બનતી key
+UNIQUE = બે સરખી કિંમત નહીં, પણ NULL ચાલે
+CHECK = કિંમત શરત પાળે, જેમ કે age >= 18
+DEFAULT = કિંમત ન આપો તો આપમેળે મુકાય
+? જેનું અસ્તિત્વ નથી તે વિભાગ નંબર કર્મચારી કોષ્ટકમાં ન જાય તે કોણ જુએ? | Foreign key (Referential integrity) | CHECK | DEFAULT | Index | Entity integrity = primary key NULL નહીં
+# ta-database/sql-commands | SQL આદેશનો વર્ગ
+CREATE, ALTER, DROP = DDL — માળખું
+INSERT, UPDATE, DELETE = DML — ડેટા ફેરફાર
+GRANT, REVOKE = DCL — પરવાનગી
+COMMIT, ROLLBACK = TCL — વ્યવહાર
+SELECT = DQL — ડેટા વાંચવો
+# ta-database/sql-commands | SQL આદેશ
+DELETE = શરત પ્રમાણે હાર કાઢે, પાછી લાવી શકાય
+TRUNCATE = બધી હાર એકસાથે કાઢે, માળખું રહે
+DROP = કોષ્ટક માળખા સહિત કાઢી નાખે
+ALTER = કોષ્ટકમાં કૉલમ ઉમેરે કે બદલે
+GRANT = વપરાશકર્તાને અધિકાર આપે
+REVOKE = આપેલો અધિકાર પાછો લે
+# ta-database/sql-queries-functions | SQL નો ભાગ
+WHERE = જૂથ બનતાં પહેલાં હાર ગાળે
+HAVING = જૂથ બન્યા પછી જૂથ ગાળે
+GROUP BY = સરખી કિંમતનાં જૂથ બનાવે
+ORDER BY = પરિણામ ગોઠવે
+DISTINCT = પુનરાવર્તન કાઢે
+LIKE = નમૂનાથી શોધે (%, _)
+BETWEEN = બંને છેડા સહિતની હદ
+? 'A' થી શરૂ થતાં નામ શોધવા? | LIKE 'A%' | LIKE '%A' | LIKE 'A_' | = 'A*' | % = ગમે તેટલા અક્ષર
+? બીજો અક્ષર 'a' હોય તેવાં નામ? | LIKE '_a%' | LIKE '%a_' | LIKE 'a_%' | LIKE '%a%' | _ = બરાબર એક અક્ષર
+? ખાલી (NULL) ફોન નંબરવાળી હાર શોધવા સાચું? | WHERE phone IS NULL | WHERE phone = NULL | WHERE phone = 0 | WHERE phone LIKE NULL | NULL સાથે = ન ચાલે
+# ta-database/joins-views | Join / View
+INNER JOIN = બંનેમાં મળતી હાર જ
+LEFT JOIN = ડાબાની બધી, જમણાની મળતી
+RIGHT JOIN = જમણાની બધી, ડાબાની મળતી
+FULL OUTER JOIN = બંનેની બધી હાર
+CROSS JOIN = દરેક સાથે દરેક (m × n)
+SELF JOIN = કોષ્ટક પોતાની સાથે જોડાય
+View = query નું સાચવેલું આભાસી કોષ્ટક
+Materialized view = જેનું પરિણામ ડિસ્ક પર સચવાય
+# ta-database/procedures-triggers-cursors | ડેટાબેઝ પ્રોગ્રામ
+Stored procedure = નામ આપેલો SQL સમૂહ, CALL થી ચાલે
+Function = હંમેશાં એક કિંમત પાછી આપે, SELECT માં વપરાય
+Trigger = INSERT, UPDATE, DELETE થતાં આપમેળે ચાલે
+Cursor = પરિણામની હાર એક-એક કરી વાંચે
+Event = નક્કી સમયે ચાલતું SQL (MySQL)
+? પગાર બદલાય ત્યારે જૂનો પગાર આપમેળે audit કોષ્ટકમાં લખવા? | Trigger | View | Index | Cursor | AFTER UPDATE
+# ta-database/transactions-acid | Transaction શબ્દ
+Atomicity = આખું થાય અથવા કંઈ નહીં
+Consistency = નિયમો પહેલાં અને પછી જળવાય
+Isolation = સાથે ચાલતા વ્યવહાર એકબીજાને ન નડે
+Durability = commit પછી વીજળી જાય તોય સચવાય
+Deadlock = બે વ્યવહાર એકબીજાની રાહ જોઈ અટકી જાય
+Dirty read = commit ન થયેલો ડેટા વાંચવો
+Savepoint = જ્યાં સુધી પાછા જઈ શકાય તે નિશાન
+? A ના ખાતામાંથી પૈસા કપાયા પણ B માં જમા થતાં પહેલાં સર્વર બંધ થયું. પૈસા પાછા કોણ લાવે? | Atomicity | Durability | Isolation | Normalization | અધૂરું કામ rollback
+# ta-database/indexing | Index
+Clustered index = ડેટા પોતે એ ક્રમમાં ગોઠવાય, કોષ્ટક દીઠ એક
+Non-clustered index = અલગ યાદી, ઘણા બની શકે
+Composite index = એકથી વધુ કૉલમ પર
+B+ tree = હદ (range) શોધવા ઉત્તમ, મોટા ભાગના RDBMS માં
+Hash index = ફક્ત બરાબર (=) શોધવા ઝડપી
+? વધારે index રાખવાનું નુકસાન? | INSERT, UPDATE ધીમાં અને વધુ જગ્યા | SELECT ધીમું | ડેટા ખોવાય | Primary key ન રહે | દરેક ફેરફારે index પણ બદલાય
+# ta-database/query-optimization | Query સુધારો
+EXPLAIN = query કેવી રીતે ચાલશે તે યોજના બતાવે
+Full table scan = index વગર આખું કોષ્ટક વાંચવું
+Partitioning = મોટા કોષ્ટકને ભાગમાં વહેંચવું
+Query cache = અગાઉના પરિણામ ફરી વાપરવાં
+Slow query log = વધુ સમય લેતી query ની નોંધ
+? SELECT * ને બદલે જોઈતી કૉલમ લખવી કેમ સારી? | ઓછો ડેટા વંચાય અને મોકલાય | તે ફરજિયાત છે | * ભૂલ આપે | Index કાઢી નાખે | Covering index પણ કામ લાગે
+# ta-database/administration-security-backup | DBA કામ
+Full backup = આખા ડેટાબેઝની નકલ
+Incremental backup = છેલ્લા કોઈ પણ backup પછીના ફેરફાર
+Differential backup = છેલ્લા full backup પછીના બધા ફેરફાર
+Replication = બીજા સર્વર પર સતત નકલ
+Data masking = 98XXXXXX10 જેવું ઢાંકીને બતાવવું
+Audit log = કોણે ક્યારે શું કર્યું તેની નોંધ
+mysqldump = MySQL નો logical backup
+? SQL injection રોકવાનો મુખ્ય ઉપાય? | Prepared statement | મોટો પાસવર્ડ | વધુ RAM | Denormalization | Input ને ડેટા જ ગણે
+? રવિવારે full અને રોજ incremental backup છે. ગુરુવારે બગાડ થાય તો શું જોઈએ? | રવિવારનો full + સોમ, મંગળ, બુધના બધા incremental | ફક્ત બુધનો | રવિવારનો full + બુધનો | ફક્ત રવિવારનો | Differential હોત તો full + છેલ્લો એક
+# ta-database/cap-theorem | CAP
+Consistency = બધા node પર એક જ તાજો ડેટા
+Availability = દરેક માગણીને જવાબ મળે
+Partition tolerance = નેટવર્ક તૂટે તોય સિસ્ટમ ચાલે
+CP system = જવાબ ન આપે પણ ખોટો ડેટા નહીં, જેમ કે HBase
+AP system = જૂનો ડેટા પણ આપે, અટકે નહીં, જેમ કે Cassandra
+? CAP theorem મુજબ વહેંચાયેલી સિસ્ટમ એકસાથે વધુમાં વધુ કેટલા ગુણ પૂરા આપી શકે? | 2 | 1 | 3 | 4 | નેટવર્ક તૂટે ત્યારે C અને A માંથી એક

@@ -1,0 +1,150 @@
+# ta-networks/network-types-topologies | Topology / નેટવર્ક
+Star = બધાં સાધન એક વચ્ચેના switch સાથે
+Bus = બધાં એક જ મુખ્ય કેબલ પર
+Ring = દરેક સાધન આગળ-પાછળનાં બે સાથે, ગોળાકાર
+Mesh = દરેક સાધન દરેક સાથે, સૌથી ભરોસાપાત્ર
+Tree = સ્તરવાર ગોઠવાયેલાં star
+LAN = એક મકાન કે કૅમ્પસનું નેટવર્ક
+MAN = આખા શહેરનું નેટવર્ક
+WAN = દેશ-દુનિયા સુધીનું નેટવર્ક
+? Full mesh માં 6 સાધન માટે કેટલી link? | 15 | 6 | 30 | 12 | n(n − 1)/2
+? Full mesh માં 10 સાધન માટે કેટલી link? | 45 | 10 | 90 | 20 | n(n − 1)/2
+? Star topology ની મુખ્ય નબળાઈ? | વચ્ચેનું switch બગડે તો બધું બંધ | એક કેબલ તૂટે તો બધું બંધ | કેબલ જોઈએ જ નહીં | ફક્ત 2 સાધન | એક કેબલ તૂટે તો ફક્ત એક સાધન
+# ta-networks/network-devices | નેટવર્ક સાધન
+Hub = આવેલો signal બધા port પર મોકલે, Layer 1
+Switch = MAC address જોઈ એક જ port પર મોકલે, Layer 2
+Router = IP address જોઈ નેટવર્ક વચ્ચે રસ્તો શોધે, Layer 3
+Repeater = નબળો signal ફરી મજબૂત કરે
+Modem = digital અને analog signal વચ્ચે ફેરવે
+Gateway = જુદા protocol વાળાં નેટવર્ક જોડે
+Access point = વાયરવાળા નેટવર્કમાં Wi-Fi ઉમેરે
+Firewall = નિયમ પ્રમાણે traffic રોકે કે જવા દે
+? 24 port વાળા switch માં કેટલાં collision domain? | 24 | 1 | 12 | 48 | દરેક port અલગ; broadcast domain 1
+? 8 port વાળા hub માં કેટલાં collision domain? | 1 | 8 | 4 | 0 | આખું hub એક
+# ta-networks/transmission-media | માધ્યમ
+UTP = કચેરીના LAN માં વપરાતો સામાન્ય તાંબાનો વાયર
+Coaxial = કેબલ ટીવીમાં વપરાતો વાયર
+Single-mode fibre = laser, લાંબું અંતર
+Multi-mode fibre = LED, ટૂંકું અંતર
+Microwave = સામસામે દેખાતા ટાવર વચ્ચે
+Infrared = ટીવી રિમોટ, દીવાલ પાર ન જાય
+? Optical fibre માં પ્રકાશ શાથી અંદર જ રહે? | Total internal reflection | Refraction | Diffraction | Polarisation | પૂર્ણ આંતરિક પરાવર્તન
+? UTP કેબલને જોડવાનું connector? | RJ-45 | RJ-11 | BNC | SC | RJ-11 = ફોન
+? Ethernet UTP segment ની મહત્તમ લંબાઈ? | 100 m | 500 m | 1 km | 10 m | પછી switch જોઈએ
+# ta-networks/osi-tcp-ip | OSI સ્તર
+Physical = bit, કેબલ અને signal
+Data Link = frame અને MAC address
+Network = packet, IP અને routing
+Transport = segment, port અને ભરોસાપાત્ર ડિલિવરી
+Session = વાતચીત શરૂ, ચાલુ અને પૂરી કરવી
+Presentation = encryption, compression, ઢબ બદલવી
+Application = વપરાશકર્તાની સેવા, જેમ કે HTTP
+? TCP જોડાણ શરૂ કરવાનો ક્રમ? | SYN, SYN-ACK, ACK | ACK, SYN, FIN | SYN, ACK, SYN | FIN, ACK, FIN | 3-way handshake
+? Live વીડિયો માટે UDP કેમ પસંદ થાય? | ઝડપી, ખોવાયેલું packet ફરી ન માગે | વધુ ભરોસાપાત્ર | Encryption આપે | ક્રમ સાચવે | થોડું ખોવાય તો ચાલે
+? OSI માં કેટલાં સ્તર, TCP/IP (મૂળ) માં કેટલાં? | 7 અને 4 | 5 અને 7 | 4 અને 7 | 7 અને 6 | OSI = ISO નું મોડેલ
+# ta-networks/protocols-ports | Protocol નો port
+FTP (control) = 21
+SSH = 22
+Telnet = 23
+SMTP = 25
+DNS = 53
+HTTP = 80
+POP3 = 110
+IMAP = 143
+HTTPS = 443
+RDP = 3389
+MySQL = 3306
+SNMP = 161
+# ta-networks/protocols-ports | Protocol
+SMTP = ઈમેલ મોકલવા
+IMAP = ઈમેલ સર્વર પર રાખી ઘણાં સાધનમાં વાંચવા
+ARP = IP પરથી MAC address શોધે
+ICMP = ping અને ભૂલના સંદેશ
+SNMP = નેટવર્ક સાધનો પર નજર રાખવા
+NTP = ઘડિયાળ સરખી રાખવા
+SSH = સુરક્ષિત રીતે દૂરથી login
+SFTP = સુરક્ષિત રીતે ફાઇલ મોકલવા
+# ta-networks/ip-addressing | IP શબ્દ
+127.0.0.1 = પોતાનું જ મશીન (Loopback)
+169.254.x.x = DHCP ન મળે ત્યારે આપમેળે (APIPA)
+10.0.0.0/8 = Private, Class A
+172.16.0.0/12 = Private, Class B
+192.168.0.0/16 = Private, Class C
+255.255.255.255 = આખા સ્થાનિક નેટવર્કને (Broadcast)
+224.0.0.0 થી = Multicast, Class D
+# ta-networks/ipv6 | IPv6
+128 bit = IPv6 સરનામાની લંબાઈ
+::1 = IPv6 loopback
+fe80::/10 = Link-local સરનામું
+ff00::/8 = Multicast સરનામું
+2000::/3 = Global unicast સરનામું
+Dual stack = IPv4 અને IPv6 બંને સાથે ચલાવવાં
+Tunneling = IPv6 packet ને IPv4 ની અંદર મોકલવું
+? IPv6 માં કયો પ્રકાર નથી? | Broadcast | Unicast | Multicast | Anycast | તેની જગ્યાએ multicast
+? 2001:0db8:0000:0000:0000:0000:0000:0001 નું ટૂંકું રૂપ? | 2001:db8::1 | 2001:db8:1 | 2001:db8::0::1 | 21:db8::1 | :: ફક્ત એક જ વાર
+# ta-networks/dns-dhcp-nat | DNS record / સેવા
+A record = નામ પરથી IPv4 સરનામું
+AAAA record = નામ પરથી IPv6 સરનામું
+MX record = ડોમેનનું મેલ સર્વર
+CNAME = એક નામનું બીજું નામ (alias)
+PTR record = IP પરથી નામ
+DHCP = સાધનને આપમેળે IP આપે
+NAT = ઘણાં private IP ને એક public IP થી બહાર મોકલે
+NS record = ડોમેનનું name server
+? DHCP નો ક્રમ? | Discover, Offer, Request, Acknowledge | Offer, Discover, Acknowledge, Request | Request, Offer, Discover, Acknowledge | Discover, Request, Offer, Acknowledge | DORA
+# ta-networks/vlan-qos | VLAN / QoS
+VLAN = એક switch ને અલગ આભાસી નેટવર્કમાં વહેંચે
+Trunk port = ઘણાં VLAN નો traffic લઈ જાય
+Access port = એક જ VLAN નું સાધન જોડાય
+Jitter = packet પહોંચવાના સમયમાં વધઘટ
+Latency = packet પહોંચતાં લાગતો સમય
+Throughput = ખરેખર મળતી ઝડપ
+QoS = અવાજ, વીડિયોને પહેલી પસંદ આપવી
+STP = switch વચ્ચે loop રોકે
+? VLAN tagging નું IEEE ધોરણ? | 802.1Q | 802.11 | 802.3 | 802.1D | 802.1D = STP
+? બે જુદાં VLAN વચ્ચે વાત કરાવવા શું જોઈએ? | Router કે Layer 3 switch | Hub | Repeater | લાંબો કેબલ | Inter-VLAN routing
+# ta-networks/internet-intranet-email | Internet શબ્દ
+Internet = આખી દુનિયાનું જાહેર નેટવર્ક
+Intranet = સંસ્થાનું અંદરનું ખાનગી નેટવર્ક
+Extranet = બહારના ભાગીદારને પણ મર્યાદિત પ્રવેશ
+BCC = મેળવનારનું નામ બીજાને ન દેખાય
+URL = વેબ પાનાનું પૂરું સરનામું
+Proxy server = વપરાશકર્તા વતી માગણી મોકલે, ગાળે, સાચવે
+ISP = ઇન્ટરનેટ જોડાણ આપતી કંપની
+# ta-networks/vpn | VPN શબ્દ
+Site-to-site VPN = બે કચેરીનાં નેટવર્ક કાયમ જોડે
+Remote access VPN = ઘરેથી કર્મચારી કચેરીમાં જોડાય
+IPsec = Layer 3 પર encryption નો સમૂહ
+SSL VPN = બ્રાઉઝરથી ચાલતું VPN
+MPLS = label થી ઝડપી રસ્તો, કંપનીની ખાનગી સેવા
+WireGuard = નાનો code, નવું ઝડપી VPN
+# ta-networks/cellular-5g | મોબાઇલ પેઢી
+1G = ફક્ત analog અવાજ
+2G = Digital અવાજ અને SMS (GSM)
+3G = મોબાઇલ ઇન્ટરનેટ, વીડિયો કૉલ (WCDMA)
+4G = આખું IP આધારિત, LTE
+5G = 1 ms જેટલો ઓછો વિલંબ, network slicing
+6G = ~2030 નું લક્ષ્ય, terahertz
+# ta-networks/cellular-5g | 5G શબ્દ
+eMBB = બહુ ઝડપી ઇન્ટરનેટ
+URLLC = બહુ ઓછો વિલંબ, જેમ કે દૂરથી સર્જરી
+mMTC = લાખો નાનાં IoT સાધન
+Network slicing = એક નેટવર્કના જુદા આભાસી ભાગ
+Massive MIMO = ઘણા antenna એકસાથે
+Beamforming = signal સીધો સાધન તરફ
+# ta-networks/iot-sdn-virtualization | SDN / NFV
+SDN = નિયંત્રણ (control) ને ડેટા મોકલવાથી અલગ કરે
+NFV = firewall, router ને સોફ્ટવેર તરીકે ચલાવે
+Control plane = રસ્તો નક્કી કરે
+Data plane = packet ખરેખર આગળ મોકલે
+OpenFlow = SDN controller અને switch વચ્ચેનો protocol
+MQTT = IoT માટે હળવો publish-subscribe protocol
+# ta-networks/network-wireless-standards | IEEE ધોરણ
+802.3 = Ethernet
+802.11 = Wi-Fi
+802.15.1 = Bluetooth
+802.15.4 = ZigBee
+802.16 = WiMAX
+802.11ax = Wi-Fi 6
+802.11be = Wi-Fi 7
+? 5 GHz કરતાં 2.4 GHz Wi-Fi કેવું? | ધીમું, પણ દૂર સુધી પહોંચે | ઝડપી અને દૂર સુધી | ધીમું અને ઓછું પહોંચે | બંને સરખાં | નીચી આવૃત્તિ દીવાલ પાર જાય

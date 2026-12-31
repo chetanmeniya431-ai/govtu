@@ -76,8 +76,10 @@ class TaSyllabusTest extends TestCase
 
     public function test_full_papers_follow_the_notice_and_link_to_real_pages(): void
     {
-        $mocks = Mock::where('exam', 'ta')->get();
-        $this->assertGreaterThanOrEqual(5, $mocks->count());
+        $mocks = Mock::where(['exam' => 'ta', 'scope' => 'full'])->get();
+        $this->assertCount(25, $mocks);
+        $seen = [];
+        $topics = [];
         $partA = ['ta-reasoning' => 30, 'ta-maths' => 30, 'ta-constitution' => 10, 'ta-current-affairs' => 10, 'ta-comprehension' => 10];
         foreach ($mocks as $mock) {
             $q = collect($mock->questions);
@@ -90,8 +92,52 @@ class TaSyllabusTest extends TestCase
                 [$section, $slug] = explode('/', $x['topic']);
                 $this->assertTrue(Topic::where(compact('section', 'slug'))->exists(), "{$mock->slug} Q".($i + 1).": {$x['topic']}");
                 $this->assertCount(4, array_unique($x['options']), "{$mock->slug} Q".($i + 1).' has repeated options');
+                $topics[$x['topic']] = ($topics[$x['topic']] ?? 0) + 1;
+                if ($mock->slug > 'mock-ta-05') {
+                    $options = $x['options'];
+                    sort($options);
+                    $key = json_encode([$x['question'], $x['figure'] ?? '', $options]);
+                    $this->assertArrayNotHasKey($key, $seen, "{$mock->slug} Q".($i + 1).' is a repeat');
+                    $seen[$key] = true;
+                }
             }
         }
+        foreach (Topic::where('section', 'like', 'ta-%')->where('section', '!=', 'ta-strategy')->where('order', '>', 0)->get() as $t) {
+            $this->assertGreaterThanOrEqual(3, $topics["{$t->section}/{$t->slug}"] ?? 0, "{$t->section}/{$t->slug}");
+        }
+    }
+
+    public function test_reasoning_and_maths_tests_cover_every_topic_at_least_three_times(): void
+    {
+        $mocks = Mock::where(['exam' => 'ta', 'scope' => 'section'])->get();
+        $this->assertCount(25, $mocks);
+        $seen = [];
+        $topics = [];
+        foreach ($mocks as $mock) {
+            $q = collect($mock->questions);
+            $this->assertSame(['ta-reasoning' => 30, 'ta-maths' => 30], $q->countBy('section')->all(), $mock->slug);
+            foreach ($q as $i => $x) {
+                $this->assertCount(4, array_unique($x['options']), "{$mock->slug} Q".($i + 1));
+                $options = $x['options'];
+                sort($options);
+                $key = json_encode([$x['question'], $x['figure'] ?? '', $options]);
+                $this->assertArrayNotHasKey($key, $seen, "{$mock->slug} Q".($i + 1).' is a repeat');
+                $seen[$key] = true;
+                $topics[$x['topic']] = ($topics[$x['topic']] ?? 0) + 1;
+            }
+        }
+        foreach (Topic::whereIn('section', ['ta-reasoning', 'ta-maths'])->where('order', '>', 0)->get() as $t) {
+            $this->assertGreaterThanOrEqual(3, $topics["{$t->section}/{$t->slug}"] ?? 0, "{$t->section}/{$t->slug}");
+        }
+    }
+
+    public function test_each_exam_has_its_own_test_page_and_pictures_are_shown(): void
+    {
+        $this->get('/exam/ta/mock')->assertOk()->assertSee('/mock/mock-ta-01"', false)->assertSee('/mock/mock-ta-rm-01"', false)
+            ->assertDontSee('/mock/mock-01"', false);
+        $this->get('/exam/prelim/mock')->assertOk()->assertSee('/mock/mock-01"', false)->assertDontSee('/mock/mock-ta', false);
+        $mock = Mock::where('scope', 'section')->get()->first(fn ($m) => collect($m->questions)->contains(fn ($q) => isset($q['figure'])));
+        $this->get('/mock/'.$mock->slug)->assertOk()->assertSee('aria-label="પ્રશ્નની આકૃતિ"', false);
     }
 
     public function test_full_paper_is_scored_with_negative_marking(): void

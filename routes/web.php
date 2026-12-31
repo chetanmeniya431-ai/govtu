@@ -13,6 +13,7 @@ Route::get('/exam/{exam}/formulas', [PageController::class, 'formulas'])->whereI
 Route::get('/language/{lang}', [PageController::class, 'language'])->whereIn('lang', array_keys(Lang::ALL))->name('language');
 Route::get('/cheat-sheet', [PageController::class, 'cheatSheet'])->name('cheat-sheet');
 Route::get('/revision/{section?}', [PageController::class, 'revision'])->name('revision');
+Route::get('/exam/{exam}/mock', [PageController::class, 'mocks'])->whereIn('exam', $exams)->name('exam-mocks');
 Route::get('/mock', [PageController::class, 'mocks'])->name('mocks');
 Route::get('/mock/{slug}', MockTest::class)->name('mock');
 Route::get('/mock-result/{attempt}', [PageController::class, 'mockResult'])->name('mock-result');

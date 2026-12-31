@@ -39,7 +39,7 @@
         @if ($exam['syllabus'])
             <a href="{{ route('syllabus', $exam['slug']) }}" class="rounded-md bg-emerald-600 px-4 py-2 font-medium text-white hover:bg-emerald-700">અભ્યાસક્રમ ચેકલિસ્ટ</a>
         @endif
-        <a href="{{ route('mocks') }}" class="rounded-md border border-emerald-600 px-4 py-2 font-medium text-emerald-700 hover:bg-emerald-50">મોક ટેસ્ટ{{ $mocks ? " ($mocks)" : '' }}</a>
+        <a href="{{ route('exam-mocks', $exam['slug']) }}" class="rounded-md border border-emerald-600 px-4 py-2 font-medium text-emerald-700 hover:bg-emerald-50">મોક ટેસ્ટ{{ $mocks ? " ($mocks)" : '' }}</a>
         <a href="{{ route('cheat-sheet') }}" class="rounded-md border border-emerald-600 px-4 py-2 font-medium text-emerald-700 hover:bg-emerald-50">ચીટ શીટ</a>
     </div>
 @endsection

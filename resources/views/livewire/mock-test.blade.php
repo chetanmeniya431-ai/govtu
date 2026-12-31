@@ -30,6 +30,7 @@
             @endif
             <div class="rounded-lg border border-gray-200 bg-white p-4 shadow-sm" id="q{{ $i }}">
                 <p class="font-medium whitespace-pre-wrap"><span class="text-gray-400">{{ $i + 1 }}.</span> {{ $q['question'] }}</p>
+                @isset($q['figure'])<div class="mt-3 overflow-x-auto text-gray-800">{!! $q['figure'] !!}</div>@endisset
                 <div class="mt-3 grid gap-2 sm:grid-cols-2">
                     @foreach ($q['options'] as $k => $opt)
                         @php($letter = chr(65 + $k))

@@ -129,16 +129,15 @@ class PageController extends Controller
         return view('revision', compact('sections', 'meta', 'html', 'lang'));
     }
 
-    public function mocks()
+    /** The tests of one exam only: the exam in the link, or the exam the reader is in. */
+    public function mocks(?string $exam = null)
     {
+        $exam = $this->examMeta($exam ?? Exams::current());
         $attempts = MockAttempt::where('user_id', CurrentUser::get()->id)->whereNotNull('submitted_at')
             ->latest('submitted_at')->get()->groupBy('mock_id');
-        // The exam the reader is in comes first.
-        $current = Exams::current();
-        $groups = Mock::orderBy('slug')->get()->groupBy('exam')
-            ->sortBy(fn ($mocks, $exam) => $exam === $current ? 0 : 1);
+        $groups = Mock::where('exam', $exam['slug'])->orderBy('slug')->get()->groupBy('scope');
 
-        return view('mocks', ['groups' => $groups, 'exams' => Exams::all(), 'attempts' => $attempts]);
+        return view('mocks', ['exam' => $exam, 'groups' => $groups, 'attempts' => $attempts]);
     }
 
     public function mockResult(MockAttempt $attempt)
