@@ -84,6 +84,8 @@ Quick start:
    pause screen (user decision). The clock stands still on the server, resume moves `started_at`; no answering while paused.
    Time over (user request 2027-01-01): no automatic submit. The result of that moment is kept (`timeout_score`, `timeout_results`), the reader
    may go on without a clock, and the result page shows both results.
+   The result page lists every question in paper order with all options: right answer green, the reader's wrong answer red;
+   filter buttons બધા / ખોટા / સાચા / ખાલી (user request 2027-01-01).
    The test list shows only the last result of a test; `/mock/{slug}/results` lists all of them (user request 2027-01-01).
    A question starting with "(ઉપરનો ફકરો)" or "(Passage above)" gets its passage repeated; any other question must stand alone.
 5. **Last-minute revision** (user decision 2026-12-17, replaced the "mark for revision" list) — `/revision/{section}`

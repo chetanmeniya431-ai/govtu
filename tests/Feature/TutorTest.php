@@ -78,7 +78,12 @@ class TutorTest extends TestCase
         $this->assertSame(30, $attempt->section_results['maths']['blank']);
 
         $topic = Topic::where(['section' => 'reasoning', 'slug' => explode('/', $q[2]['topic'])[1]])->first();
-        $this->get(route('mock-result', $attempt))->assertOk()->assertSee($topic->url(), false);
+        $page = $this->get(route('mock-result', $attempt))->assertOk()->assertSee($topic->url(), false)
+            ->assertSee('✘ તમારો જવાબ')->assertSee('✔ સાચો જવાબ')->assertSee('✔ તમારો જવાબ સાચો');
+        // Every question is listed, in paper order.
+        preg_match_all('/data-state="(\w+)"/', $page->getContent(), $m);
+        $this->assertSame(['right', 'right', 'wrong', 'blank'], array_slice($m[1], 0, 4));
+        $this->assertCount(count($q), $m[1]);
     }
 
     public function test_pause_stops_the_clock_and_resume_continues_it(): void

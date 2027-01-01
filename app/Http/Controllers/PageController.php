@@ -172,6 +172,7 @@ class PageController extends Controller
         return view('mock-result', [
             'attempt' => $attempt,
             'mock' => $attempt->mock,
+            'passages' => $attempt->mock->passages(),
             'exam' => $exam,
             'parts' => $partsOf($attempt->section_results),
             'timeoutParts' => $attempt->timeout_results ? $partsOf($attempt->timeout_results) : null,

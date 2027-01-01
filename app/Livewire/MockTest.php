@@ -188,22 +188,6 @@ class MockTest extends Component
             ])->values()->all();
     }
 
-    /** One question is shown at a time, so "(ઉપરનો ફકરો)" / "(Passage above)" questions get their passage again. */
-    private function passages(array $questions): array
-    {
-        $out = [];
-        $passage = null;
-        foreach ($questions as $i => $q) {
-            if (preg_match('/^\((ઉપરનો ફકરો|Passage above)\)/u', $q['question'])) {
-                $out[$i] = $passage;
-            } elseif (($end = strrpos($q['question'], "\n\n")) !== false) {
-                $passage = substr($q['question'], 0, $end);
-            }
-        }
-
-        return $out;
-    }
-
     public function render()
     {
         $attempt = $this->attempt();
@@ -214,7 +198,7 @@ class MockTest extends Component
             'paused' => (bool) $attempt->paused_at,
             'over' => (bool) $attempt->timeout_results,
             'tabs' => $this->tabs($attempt->mock),
-            'passages' => $this->passages($attempt->mock->questions),
+            'passages' => $attempt->mock->passages(),
         ])->title($attempt->mock->title);
     }
 }
