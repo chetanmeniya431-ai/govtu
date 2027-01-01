@@ -84,36 +84,43 @@ class MockTest extends Component
     }
 
     /**
-     * @param  array|null  $answers  the full answer sheet from the browser, in case an earlier save did not arrive
-     * @param  bool  $timeUp  sent by the clock, not by the reader. Refused (returns the seconds left) when the test still
-     *                        has time here, e.g. it was paused in another tab.
+     * The clock reached 0: keeps the result of this moment once; the test stays open so the reader can go on.
+     * Returns 0 when kept, the seconds left when the test still has time here (e.g. paused in another tab),
+     * or -1 when it is already submitted.
      */
-    public function submit(?array $answers = null, bool $timeUp = false)
+    #[Renderless]
+    public function timeUp(array $answers): int
+    {
+        return DB::transaction(function () use ($answers) {
+            $attempt = $this->attempt(lock: true);
+            if ($attempt->submitted_at) {
+                return -1;
+            }
+            if ($attempt->timeout_results) {
+                return 0;
+            }
+            if ($attempt->paused_at || $attempt->secondsLeft() > 5) {
+                return max(1, $attempt->secondsLeft());
+            }
+            $sheet = $this->valid($attempt->mock, $answers);
+            $results = $this->results($attempt->mock, $sheet);
+            $attempt->update([
+                'answers' => $sheet,
+                'timeout_results' => $results,
+                'timeout_score' => array_sum(array_column($results, 'score')),
+            ]);
+
+            return 0;
+        });
+    }
+
+    /** @param array|null $answers the full answer sheet from the browser, in case an earlier save did not arrive */
+    public function submit(?array $answers = null)
     {
         $attempt = $this->attempt();
-        if ($timeUp && ! $attempt->submitted_at && $attempt->secondsLeft() > 5) {
-            return $attempt->secondsLeft();
-        }
-        $sheet = $answers === null ? $attempt->answers : $this->valid($attempt->mock, $answers);
         if (! $attempt->submitted_at) {
-            $neg = (float) config('tutor.negative_mark');
-            $results = [];
-            foreach ($attempt->mock->questions as $i => $q) {
-                $r = &$results[$q['section']];
-                $r ??= ['total' => 0, 'correct' => 0, 'wrong' => 0, 'blank' => 0, 'score' => 0.0];
-                $r['total']++;
-                $given = $sheet[$i] ?? null;
-                if ($given === null) {
-                    $r['blank']++;
-                } elseif ($given === $q['answer']) {
-                    $r['correct']++;
-                    $r['score'] += 1;
-                } else {
-                    $r['wrong']++;
-                    $r['score'] -= $neg;
-                }
-                unset($r);
-            }
+            $sheet = $answers === null ? $attempt->answers : $this->valid($attempt->mock, $answers);
+            $results = $this->results($attempt->mock, $sheet);
             $attempt->update([
                 'answers' => $sheet,
                 'section_results' => $results,
@@ -124,6 +131,31 @@ class MockTest extends Component
         }
 
         return $this->redirectRoute('mock-result', $attempt->id);
+    }
+
+    /** Right, wrong, blank and marks per section for one answer sheet. */
+    private function results(Mock $mock, array $sheet): array
+    {
+        $neg = (float) config('tutor.negative_mark');
+        $results = [];
+        foreach ($mock->questions as $i => $q) {
+            $r = &$results[$q['section']];
+            $r ??= ['total' => 0, 'correct' => 0, 'wrong' => 0, 'blank' => 0, 'score' => 0.0];
+            $r['total']++;
+            $given = $sheet[$i] ?? null;
+            if ($given === null) {
+                $r['blank']++;
+            } elseif ($given === $q['answer']) {
+                $r['correct']++;
+                $r['score'] += 1;
+            } else {
+                $r['wrong']++;
+                $r['score'] -= $neg;
+            }
+            unset($r);
+        }
+
+        return $results;
     }
 
     /** Keeps only A–D answers to questions that exist. */
@@ -180,6 +212,7 @@ class MockTest extends Component
             'mock' => $attempt->mock,
             'secondsLeft' => $attempt->secondsLeft(),
             'paused' => (bool) $attempt->paused_at,
+            'over' => (bool) $attempt->timeout_results,
             'tabs' => $this->tabs($attempt->mock),
             'passages' => $this->passages($attempt->mock->questions),
         ])->title($attempt->mock->title);

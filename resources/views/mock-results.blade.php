@@ -7,7 +7,7 @@
             <li>
                 <a href="{{ route('mock-result', $a) }}" class="flex items-center justify-between gap-3 rounded-lg border border-gray-200 bg-white p-4 shadow-sm hover:bg-emerald-50">
                     <span class="text-sm text-gray-600">{{ $a->submitted_at->format('d-m-Y H:i') }}</span>
-                    <span class="font-semibold text-emerald-700">{{ rtrim(rtrim(number_format($a->score, 2), '0'), '.') }} / {{ count($mock->questions) }} →</span>
+                    <span class="text-right font-semibold text-emerald-700">@if ($a->timeout_score !== null)<span class="text-sm font-normal text-gray-600">સમયમાં {{ rtrim(rtrim(number_format($a->timeout_score, 2), '0'), '.') }} · છેલ્લું</span> @endif{{ rtrim(rtrim(number_format($a->score, 2), '0'), '.') }} / {{ count($mock->questions) }} →</span>
                 </a>
             </li>
         @empty

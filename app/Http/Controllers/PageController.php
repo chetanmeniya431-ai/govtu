@@ -135,17 +135,17 @@ class PageController extends Controller
         $exam = $this->examMeta($exam ?? Exams::current());
         $attempts = MockAttempt::where('user_id', CurrentUser::get()->id)->whereNotNull('submitted_at')
             ->latest('submitted_at')->latest('id')->get(['id', 'mock_id', 'score', 'submitted_at'])->groupBy('mock_id');
-        $paused = MockAttempt::where('user_id', CurrentUser::get()->id)->whereNull('submitted_at')->whereNotNull('paused_at')->pluck('mock_id');
+        $open = MockAttempt::where('user_id', CurrentUser::get()->id)->whereNull('submitted_at')->where(fn ($q) => $q->whereNotNull('paused_at')->orWhereNotNull('timeout_score'))->pluck('mock_id');
         $groups = Mock::where('exam', $exam['slug'])->orderBy('slug')->get()->groupBy('scope');
 
-        return view('mocks', ['exam' => $exam, 'groups' => $groups, 'attempts' => $attempts, 'paused' => $paused]);
+        return view('mocks', ['exam' => $exam, 'groups' => $groups, 'attempts' => $attempts, 'open' => $open]);
     }
 
     /** Every result of one test, newest first. */
     public function mockResults(Mock $mock)
     {
         $attempts = MockAttempt::where(['user_id' => CurrentUser::get()->id, 'mock_id' => $mock->id])->whereNotNull('submitted_at')
-            ->latest('submitted_at')->latest('id')->get(['id', 'score', 'submitted_at']);
+            ->latest('submitted_at')->latest('id')->get(['id', 'score', 'timeout_score', 'submitted_at']);
 
         return view('mock-results', ['mock' => $mock, 'attempts' => $attempts]);
     }
@@ -158,8 +158,8 @@ class PageController extends Controller
         $exam = Exams::get($attempt->mock->exam) ?? Exams::get(array_key_first(config('tutor.exams')));
 
         // Exams with separate parts (Part A / Part B) need the pass mark in every part.
-        $parts = collect($exam['parts'] ?? [])->map(function ($part, $key) use ($attempt, $sections, $exam) {
-            $rows = collect($attempt->section_results)->filter(fn ($r, $s) => ($sections[$s]['part'] ?? null) === $key);
+        $partsOf = fn (array $results) => collect($exam['parts'] ?? [])->map(function ($part, $key) use ($results, $sections, $exam) {
+            $rows = collect($results)->filter(fn ($r, $s) => ($sections[$s]['part'] ?? null) === $key);
             if ($rows->isEmpty()) {
                 return null;
             }
@@ -173,7 +173,8 @@ class PageController extends Controller
             'attempt' => $attempt,
             'mock' => $attempt->mock,
             'exam' => $exam,
-            'parts' => $parts,
+            'parts' => $partsOf($attempt->section_results),
+            'timeoutParts' => $attempt->timeout_results ? $partsOf($attempt->timeout_results) : null,
             'topics' => $topics,
             'sections' => $sections,
         ]);

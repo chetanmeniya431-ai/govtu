@@ -12,6 +12,7 @@ class MockAttempt extends Model
     protected $casts = [
         'answers' => 'array',
         'section_results' => 'array',
+        'timeout_results' => 'array',
         'started_at' => 'datetime',
         'paused_at' => 'datetime',
         'submitted_at' => 'datetime',

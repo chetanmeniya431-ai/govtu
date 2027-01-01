@@ -95,7 +95,7 @@ class TutorTest extends TestCase
         $page->call('pause')->assertReturned($total - 600); // a second tap changes nothing
         $test()->assertViewHas('paused', true)->assertViewHas('secondsLeft', $total - 600); // page opened again
         $this->get($list)->assertSee('ફરી ચાલુ કરો');
-        $page->call('submit', [], true)->assertNoRedirect(); // the clock of another tab cannot end a paused test
+        $page->call('timeUp', [])->assertReturned($total - 600); // the clock of another tab cannot end a paused test
         $this->assertNull(MockAttempt::firstOrFail()->submitted_at);
 
         $page->call('resume')->assertReturned($total - 600);
@@ -104,8 +104,28 @@ class TutorTest extends TestCase
         $this->get($list)->assertDontSee('ફરી ચાલુ કરો');
         $this->travel(3)->hours();
         $page->call('pause')->assertReturned(0); // time is over: cannot be paused
-        $page->call('submit', [], true)->assertRedirect();
+        $page->call('submit', [])->assertRedirect();
         $this->assertSame(1, MockAttempt::count());
+    }
+
+    public function test_after_time_out_the_reader_can_go_on_and_sees_both_results(): void
+    {
+        $mock = Mock::where('slug', 'mock-16')->firstOrFail();
+        $q = $mock->questions;
+        $page = Livewire::test(MockTest::class, ['slug' => 'mock-16'])->call('choose', 0, $q[0]['answer']);
+        $this->travel($mock->minutes)->minutes();
+        $page->call('timeUp', [0 => $q[0]['answer'], 1 => $q[1]['answer']])->assertReturned(0)->assertNoRedirect();
+        $page->call('choose', 2, $q[2]['answer']);
+        $page->call('timeUp', [])->assertReturned(0); // kept only once
+        Livewire::test(MockTest::class, ['slug' => 'mock-16'])->assertViewHas('over', true); // opened again: still open
+        $this->get(route('exam-mocks', $mock->exam))->assertSee('ફરી ચાલુ કરો');
+        $page->call('submit')->assertRedirect();
+
+        $attempt = MockAttempt::firstOrFail();
+        $this->assertEquals([2, 3], [(float) $attempt->timeout_score, (float) $attempt->score]);
+        $this->get(route('mock-result', $attempt))->assertOk()->assertSee('સમય પૂરો થયો ત્યારે')->assertSee('છેલ્લું પરિણામ');
+        $this->get(route('mock-results', $mock))->assertOk()->assertSee('સમયમાં 2 ·');
+        $page->call('timeUp', [])->assertReturned(-1);
     }
 
     public function test_test_list_shows_only_the_last_result_and_links_to_all(): void

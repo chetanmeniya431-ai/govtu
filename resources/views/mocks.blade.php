@@ -25,7 +25,7 @@
                             <div class="font-semibold">{{ $m->title }}</div>
                             <div class="text-sm text-gray-500">{{ count($m->questions) }} પ્રશ્ન · {{ $m->minutes }} મિનિટ</div>
                         </div>
-                        <a href="{{ route('mock', $m->slug) }}" class="shrink-0 rounded-md bg-emerald-600 px-4 py-2 text-sm font-medium text-white hover:bg-emerald-700">{{ $paused->contains($m->id) ? '▶ ફરી ચાલુ કરો' : 'શરૂ કરો' }}</a>
+                        <a href="{{ route('mock', $m->slug) }}" class="shrink-0 rounded-md bg-emerald-600 px-4 py-2 text-sm font-medium text-white hover:bg-emerald-700">{{ $open->contains($m->id) ? '▶ ફરી ચાલુ કરો' : 'શરૂ કરો' }}</a>
                     </div>
                     @if ($last = ($attempts[$m->id] ?? collect())->first())
                         <div class="mt-3 flex items-center justify-between gap-3 border-t border-gray-100 pt-3 text-sm">

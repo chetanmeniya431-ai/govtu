@@ -4,25 +4,26 @@
     @php($total = count($mock->questions))
     <a href="{{ route('exam-mocks', $exam['slug']) }}" class="text-sm text-emerald-700 hover:underline">← મોક ટેસ્ટ</a>
     <h1 class="mt-2 text-2xl font-bold">{{ $mock->title }} — પરિણામ</h1>
-    <p class="mt-2 text-3xl font-bold text-emerald-700">{{ $fmt($attempt->score) }} <span class="text-lg text-gray-500">/ {{ $total }}</span></p>
-    @if ($parts->isNotEmpty())
-        <div class="mt-3 grid gap-3 sm:grid-cols-2">
-            @foreach ($parts as $p)
-                <div class="rounded-lg border p-3 {{ $p['pass'] ? 'border-emerald-300 bg-emerald-50' : 'border-rose-300 bg-rose-50' }}">
-                    <div class="font-semibold">{{ $p['title_gu'] }}: {{ $fmt($p['score']) }} / {{ $p['total'] }}</div>
-                    <div class="text-sm {{ $p['pass'] ? 'text-emerald-700' : 'text-rose-700' }}">{{ $p['pass'] ? '✔ પાસ' : '✘ નાપાસ' }} — ઓછામાં ઓછા {{ $fmt($p['need']) }} જોઈએ ({{ $exam['pass_percent'] }}%)</div>
-                </div>
-            @endforeach
+    @if ($attempt->timeout_results)
+        {{-- The time ran out and the reader could go on: both results --}}
+        <div class="mt-4 grid gap-4 md:grid-cols-2">
+            <section class="rounded-lg border border-amber-300 bg-white p-4 shadow-sm">
+                <h2 class="font-bold text-amber-700">⏰ સમય પૂરો થયો ત્યારે</h2>
+                @include('partials.mock-score', ['score' => $attempt->timeout_score, 'parts' => $timeoutParts])
+            </section>
+            <section class="rounded-lg border border-emerald-300 bg-white p-4 shadow-sm">
+                <h2 class="font-bold text-emerald-800">🏁 છેલ્લું પરિણામ (વધારાના સમય સાથે)</h2>
+                @include('partials.mock-score', ['score' => $attempt->score])
+            </section>
         </div>
-        <p class="mt-2 text-sm text-gray-600">{{ $parts->every('pass') ? '✔ દરેક ભાગમાં પાસ' : '✘ દરેક ભાગમાં અલગથી '.$exam['pass_percent'].'% લાવવા ફરજિયાત છે' }}</p>
     @else
-        <p class="text-sm text-gray-600">{{ $attempt->score >= $exam['pass_percent'] / 100 * $total ? '✔ '.$exam['pass_percent'].'% પાસ ગુણ ઉપર' : '✘ '.$exam['pass_percent'].'% થી ઓછું' }}</p>
+        @include('partials.mock-score', ['score' => $attempt->score])
     @endif
 
     <div class="mt-6 overflow-x-auto">
         <table class="w-full rounded-lg bg-white text-sm shadow-sm">
             <thead class="bg-emerald-50 text-left"><tr>
-                <th class="px-3 py-2">વિભાગ</th><th class="px-3 py-2">સાચા</th><th class="px-3 py-2">ખોટા</th><th class="px-3 py-2">ખાલી</th><th class="px-3 py-2">ગુણ</th></tr></thead>
+                <th class="px-3 py-2">વિભાગ</th><th class="px-3 py-2">સાચા</th><th class="px-3 py-2">ખોટા</th><th class="px-3 py-2">ખાલી</th>@if ($attempt->timeout_results)<th class="px-3 py-2">સમયમાં ગુણ</th>@endif<th class="px-3 py-2">{{ $attempt->timeout_results ? 'છેલ્લા ગુણ' : 'ગુણ' }}</th></tr></thead>
             <tbody>
             {{-- MySQL reorders JSON keys, so put the sections back in exam order --}}
             @foreach ($sections->intersectByKeys($attempt->section_results)->map(fn ($s, $slug) => $attempt->section_results[$slug]) as $slug => $r)
@@ -31,6 +32,7 @@
                     <td class="px-3 py-2 text-emerald-700">{{ $r['correct'] }}</td>
                     <td class="px-3 py-2 text-rose-700">{{ $r['wrong'] }}</td>
                     <td class="px-3 py-2">{{ $r['blank'] }}</td>
+                    @if ($attempt->timeout_results)<td class="px-3 py-2 text-amber-700">{{ $fmt($attempt->timeout_results[$slug]['score']) }}</td>@endif
                     <td class="px-3 py-2 font-semibold">{{ $fmt($r['score']) }} / {{ $r['total'] }}</td>
                 </tr>
             @endforeach
