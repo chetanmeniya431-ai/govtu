@@ -133,6 +133,8 @@ class TaSyllabusTest extends TestCase
 
     public function test_each_exam_has_its_own_test_page_and_pictures_are_shown(): void
     {
+        // Opened first, so there is no remembered exam: the menu must still be the TA one.
+        $this->get('/mock/mock-ta-rm-01/results')->assertOk()->assertSee('/ta-reasoning"', false);
         $this->get('/exam/ta/mock')->assertOk()->assertSee('/mock/mock-ta-01"', false)->assertSee('/mock/mock-ta-rm-01"', false)
             ->assertDontSee('/mock/mock-01"', false);
         $this->get('/exam/prelim/mock')->assertOk()->assertSee('/mock/mock-01"', false)->assertDontSee('/mock/mock-ta', false);

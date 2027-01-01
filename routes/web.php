@@ -16,6 +16,7 @@ Route::get('/revision/{section?}', [PageController::class, 'revision'])->name('r
 Route::get('/exam/{exam}/mock', [PageController::class, 'mocks'])->whereIn('exam', $exams)->name('exam-mocks');
 Route::get('/mock', [PageController::class, 'mocks'])->name('mocks');
 Route::get('/mock/{slug}', MockTest::class)->name('mock');
+Route::get('/mock/{mock:slug}/results', [PageController::class, 'mockResults'])->name('mock-results');
 Route::get('/mock-result/{attempt}', [PageController::class, 'mockResult'])->name('mock-result');
 $sections = array_column(config('tutor.sections'), 'slug');
 Route::get('/{section}', [PageController::class, 'section'])->whereIn('section', $sections)->name('section');

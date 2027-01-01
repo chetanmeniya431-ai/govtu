@@ -53,6 +53,8 @@ class Exams
                 $exam = self::get($slug) ? $slug : null;
             } elseif ($route->getName() === 'mock' && $slug = $route->parameter('slug')) {
                 $exam = Mock::where('slug', $slug)->value('exam');
+            } elseif (($mock = $route->parameter('mock')) instanceof Mock) {
+                $exam = $mock->exam;
             } elseif ($route->getName() === 'mock-result' && $attempt = $route->parameter('attempt')) {
                 $exam = $attempt instanceof MockAttempt ? $attempt->mock?->exam : null;
             }

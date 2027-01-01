@@ -80,4 +80,20 @@ class TutorTest extends TestCase
         $topic = Topic::where(['section' => 'reasoning', 'slug' => explode('/', $q[2]['topic'])[1]])->first();
         $this->get(route('mock-result', $attempt))->assertOk()->assertSee($topic->url(), false);
     }
+
+    public function test_test_list_shows_only_the_last_result_and_links_to_all(): void
+    {
+        $mock = Mock::where('slug', 'mock-16')->firstOrFail();
+        $user = \App\Support\CurrentUser::get()->id;
+        $make = fn ($score, $at) => MockAttempt::create(['user_id' => $user, 'mock_id' => $mock->id, 'score' => $score,
+            'answers' => [], 'section_results' => [], 'started_at' => $at, 'submitted_at' => $at]);
+        $old = $make(11, now()->subDay());
+        $last = $make(22, now());
+
+        $this->get(route('exam-mocks', $mock->exam))->assertOk()
+            ->assertSee(route('mock-result', $last).'"', false)->assertDontSee(route('mock-result', $old).'"', false)
+            ->assertSee(route('mock-results', $mock).'"', false);
+        $this->get(route('mock-results', $mock))->assertOk()
+            ->assertSeeInOrder([route('mock-result', $last).'"', route('mock-result', $old).'"'], false);
+    }
 }

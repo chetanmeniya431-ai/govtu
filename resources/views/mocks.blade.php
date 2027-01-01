@@ -27,10 +27,12 @@
                         </div>
                         <a href="{{ route('mock', $m->slug) }}" class="shrink-0 rounded-md bg-emerald-600 px-4 py-2 text-sm font-medium text-white hover:bg-emerald-700">શરૂ કરો</a>
                     </div>
-                    @foreach ($attempts[$m->id] ?? [] as $a)
-                        <a href="{{ route('mock-result', $a) }}" class="mt-2 block text-sm text-emerald-700 hover:underline">
-                            {{ $a->submitted_at->format('d-m-Y H:i') }} — સ્કોર {{ rtrim(rtrim(number_format($a->score, 2), '0'), '.') }} / {{ count($m->questions) }}</a>
-                    @endforeach
+                    @if ($last = ($attempts[$m->id] ?? collect())->first())
+                        <div class="mt-3 flex items-center justify-between gap-3 border-t border-gray-100 pt-3 text-sm">
+                            <a href="{{ route('mock-result', $last) }}" class="text-emerald-700 hover:underline">છેલ્લું પરિણામ: <strong>{{ rtrim(rtrim(number_format($last->score, 2), '0'), '.') }} / {{ count($m->questions) }}</strong></a>
+                            <a href="{{ route('mock-results', $m) }}" class="shrink-0 rounded-md border border-emerald-600 px-3 py-1 font-medium text-emerald-700 hover:bg-emerald-50">બધાં પરિણામ ({{ $attempts[$m->id]->count() }})</a>
+                        </div>
+                    @endif
                 </li>
             @endforeach
         </ul>
