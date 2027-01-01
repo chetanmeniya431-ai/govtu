@@ -52,10 +52,48 @@ class MockTest extends Component
         });
     }
 
-    /** @param array|null $answers the full answer sheet from the browser, in case an earlier save did not arrive */
-    public function submit(?array $answers = null)
+    /** Stops the clock, also when the page is closed. Returns the seconds left (0 = time is over, not paused). */
+    #[Renderless]
+    public function pause(): int
+    {
+        return DB::transaction(function () {
+            $attempt = $this->attempt(lock: true);
+            if (! $attempt->submitted_at && ! $attempt->paused_at && $attempt->secondsLeft() > 0) {
+                $attempt->update(['paused_at' => now()]);
+            }
+
+            return $attempt->secondsLeft();
+        });
+    }
+
+    /** Starts the clock again: the start moves forward by the length of the pause. Returns the seconds left. */
+    #[Renderless]
+    public function resume(): int
+    {
+        return DB::transaction(function () {
+            $attempt = $this->attempt(lock: true);
+            if (! $attempt->submitted_at && $attempt->paused_at) {
+                $attempt->update([
+                    'started_at' => $attempt->started_at->copy()->addSeconds((int) $attempt->paused_at->diffInSeconds(now())),
+                    'paused_at' => null,
+                ]);
+            }
+
+            return $attempt->secondsLeft();
+        });
+    }
+
+    /**
+     * @param  array|null  $answers  the full answer sheet from the browser, in case an earlier save did not arrive
+     * @param  bool  $timeUp  sent by the clock, not by the reader. Refused (returns the seconds left) when the test still
+     *                        has time here, e.g. it was paused in another tab.
+     */
+    public function submit(?array $answers = null, bool $timeUp = false)
     {
         $attempt = $this->attempt();
+        if ($timeUp && ! $attempt->submitted_at && $attempt->secondsLeft() > 5) {
+            return $attempt->secondsLeft();
+        }
         $sheet = $answers === null ? $attempt->answers : $this->valid($attempt->mock, $answers);
         if (! $attempt->submitted_at) {
             $neg = (float) config('tutor.negative_mark');
@@ -81,6 +119,7 @@ class MockTest extends Component
                 'section_results' => $results,
                 'score' => array_sum(array_column($results, 'score')),
                 'submitted_at' => now(),
+                'paused_at' => null,
             ]);
         }
 
@@ -136,11 +175,11 @@ class MockTest extends Component
     public function render()
     {
         $attempt = $this->attempt();
-        $deadline = $attempt->started_at->copy()->addMinutes($attempt->mock->minutes);
 
         return view('livewire.mock-test', [
             'mock' => $attempt->mock,
-            'secondsLeft' => max(0, (int) ceil(now()->diffInSeconds($deadline, false))),
+            'secondsLeft' => $attempt->secondsLeft(),
+            'paused' => (bool) $attempt->paused_at,
             'tabs' => $this->tabs($attempt->mock),
             'passages' => $this->passages($attempt->mock->questions),
         ])->title($attempt->mock->title);

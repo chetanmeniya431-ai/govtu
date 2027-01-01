@@ -135,9 +135,10 @@ class PageController extends Controller
         $exam = $this->examMeta($exam ?? Exams::current());
         $attempts = MockAttempt::where('user_id', CurrentUser::get()->id)->whereNotNull('submitted_at')
             ->latest('submitted_at')->latest('id')->get(['id', 'mock_id', 'score', 'submitted_at'])->groupBy('mock_id');
+        $paused = MockAttempt::where('user_id', CurrentUser::get()->id)->whereNull('submitted_at')->whereNotNull('paused_at')->pluck('mock_id');
         $groups = Mock::where('exam', $exam['slug'])->orderBy('slug')->get()->groupBy('scope');
 
-        return view('mocks', ['exam' => $exam, 'groups' => $groups, 'attempts' => $attempts]);
+        return view('mocks', ['exam' => $exam, 'groups' => $groups, 'attempts' => $attempts, 'paused' => $paused]);
     }
 
     /** Every result of one test, newest first. */

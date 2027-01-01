@@ -1,7 +1,7 @@
 {{-- Computer-based exam screen: section tabs, one question at a time, question palette. The browser keeps the place,
      the visited and the marked questions (localStorage); the server keeps the answers. --}}
 <div wire:ignore x-data="{
-        left: {{ $secondsLeft }},
+        left: {{ $secondsLeft }}, paused: @js($paused), busy: false,
         answers: @js((object) $answers),
         tabs: @js($tabs),
         cur: 0, seen: {}, marked: {}, last: {}, palette: false, summary: false, sent: false, queue: Promise.resolve(), unsaved: {},
@@ -9,9 +9,22 @@
         init() {
             try { const s = JSON.parse(localStorage.getItem(this.key) || '{}'); this.seen = s.seen || {}; this.marked = s.marked || {}; this.last = s.last || {}; this.cur = s.cur || 0; for (const [i, v] of Object.entries(s.unsaved || {})) { v ? this.answers[i] = v : delete this.answers[i]; this.send(i); } } catch (e) {}
             this.go(this.cur);
+            if (!this.paused) this.run();
+        },
+        run() {
+            clearInterval(this.tick);
             const end = Date.now() + this.left * 1000;
-            this.tick = setInterval(() => { this.left = Math.max(0, Math.round((end - Date.now()) / 1000)); if (this.left <= 0) this.finish(); }, 1000);
-            if (this.left <= 0) this.finish();
+            this.tick = setInterval(() => { this.left = Math.max(0, Math.round((end - Date.now()) / 1000)); if (this.left <= 0) this.finish(true); }, 1000);
+            if (this.left <= 0) this.finish(true);
+        },
+        {{-- The clock on the server counts, so the screen changes only after the server has answered with the seconds left. --}}
+        pause() {
+            if (this.busy || this.sent) return; this.busy = true;
+            this.queue.then(() => $wire.pause()).then(n => { if (n > 0) { clearInterval(this.tick); this.left = n; this.paused = true; } }).catch(() => {}).finally(() => { this.busy = false; });
+        },
+        resume() {
+            if (this.busy) return; this.busy = true;
+            $wire.resume().then(n => { if (typeof n === 'number') { this.left = n; this.paused = false; this.run(); } }).catch(() => {}).finally(() => { this.busy = false; });
         },
         get clock() { const p = n => String(n).padStart(2, '0'); return p(Math.floor(this.left / 3600)) + ':' + p(Math.floor(this.left / 60) % 60) + ':' + p(this.left % 60); },
         get tab() { return this.tabs.find(t => t.qs.includes(this.cur)); },
@@ -24,7 +37,8 @@
         step(d) { const o = this.order, n = o[o.indexOf(this.cur) + d]; if (n !== undefined) this.go(n); else if (d > 0) this.summary = true; },
         save() { try { localStorage.setItem(this.key, JSON.stringify({ seen: this.seen, marked: this.marked, last: this.last, cur: this.cur, unsaved: this.unsaved })); } catch (e) {} },
         {{-- Selection is shown at once in the browser; saves go to the server one after another. --}}
-        pick(i, letter) { this.answers[i] === letter ? delete this.answers[i] : this.answers[i] = letter; this.send(i); },
+        {{-- No answering while the clock stands still. --}}
+        pick(i, letter) { if (this.paused) return; this.answers[i] === letter ? delete this.answers[i] : this.answers[i] = letter; this.send(i); },
         {{-- An answer stays in localStorage until the server has it, so a reload or a short network loss does not lose it.
             Only `true` from the server counts: Livewire also resolves requests that the browser cancelled. --}}
         send(i) { const v = this.answers[i] ?? null; this.unsaved[i] = v; this.save(); this.queue = this.queue.then(() => this.unsaved[i] === v ? $wire.choose(Number(i), v) : null).then(ok => { if (ok === true && this.unsaved[i] === v) { delete this.unsaved[i]; this.save(); } }).catch(() => {}); },
@@ -33,18 +47,21 @@
         state(i) { const a = !!this.answers[i]; return this.marked[i] ? (a ? 'both' : 'marked') : a ? 'done' : this.seen[i] ? 'blank' : 'new'; },
         count(qs, ...s) { return qs.filter(i => s.includes(this.state(i))).length; },
         look: { new: 'border-gray-300 bg-white text-gray-700', blank: 'border-rose-600 bg-rose-600 text-white', done: 'border-emerald-600 bg-emerald-600 text-white', marked: 'border-violet-600 bg-violet-600 text-white', both: 'border-violet-600 bg-violet-600 text-white ring-2 ring-emerald-400 ring-offset-1' },
-        finish() { if (this.sent) return; this.sent = true; clearInterval(this.tick); this.queue.then(() => $wire.submit({ ...this.answers })).then(() => { try { localStorage.removeItem(this.key); } catch (e) {} }).catch(() => { this.sent = false; }); }
+        finish(timeUp = false) { if (this.sent) return; this.sent = true; clearInterval(this.tick); this.queue.then(() => $wire.submit({ ...this.answers }, timeUp)).then(n => { if (typeof n === 'number') return location.reload(); try { localStorage.removeItem(this.key); } catch (e) {} }).catch(() => { this.sent = false; }); }
      }">
 
     <div class="sticky top-0 z-20 border-b border-gray-200 bg-white">
         <div class="flex items-center justify-between gap-3 px-4 py-2">
             <div class="min-w-0">
                 <div class="truncate font-semibold">{{ $mock->title }}</div>
-                <a href="{{ route('exam-mocks', $mock->exam) }}" class="text-xs text-gray-500 hover:underline">← બહાર નીકળો (સમય ચાલુ રહેશે)</a>
+                <a href="{{ route('exam-mocks', $mock->exam) }}" class="text-xs text-gray-500 hover:underline">← બહાર નીકળો (<span x-text="paused ? 'સમય રોકેલો છે' : 'સમય ચાલુ રહેશે'">સમય ચાલુ રહેશે</span>)</a>
             </div>
             <div class="flex shrink-0 items-center gap-3">
-                <div class="text-right leading-tight"><div class="text-xs text-gray-500">બાકી સમય</div>
+                <div class="text-right leading-tight"><div class="text-xs" :class="paused ? 'font-semibold text-amber-700' : 'text-gray-500'" x-text="paused ? 'સમય રોકેલો' : 'બાકી સમય'">બાકી સમય</div>
                     <div class="font-mono text-lg font-semibold" :class="left < 300 ? 'text-rose-600' : 'text-gray-800'" x-text="clock"></div></div>
+                <button type="button" @click="paused ? resume() : pause()" :disabled="busy" :aria-label="paused ? 'ચાલુ કરો' : 'રોકો'"
+                        class="whitespace-nowrap rounded-md border px-3 py-1.5 text-sm font-medium disabled:opacity-50" :class="paused ? 'border-amber-500 bg-amber-500 text-white' : 'border-gray-300 text-gray-700 hover:border-emerald-400'"
+                        ><span x-text="paused ? '▶' : '⏸'">⏸</span> <span class="hidden sm:inline" x-text="paused ? 'ચાલુ કરો' : 'રોકો'">રોકો</span></button>
                 <button type="button" @click="summary = true" class="rounded-md bg-emerald-600 px-3 py-1.5 text-sm font-medium text-white hover:bg-emerald-700">સબમિટ</button>
             </div>
         </div>
@@ -79,8 +96,8 @@
                     <div class="mt-4 space-y-2">
                         @foreach ($q['options'] as $k => $opt)
                             @php($letter = chr(65 + $k))
-                            <button type="button" @click="pick({{ $i }}, '{{ $letter }}')" :aria-pressed="answers[{{ $i }}] === '{{ $letter }}'"
-                                    class="flex w-full items-start gap-3 rounded-md border px-3 py-2 text-left"
+                            <button type="button" @click="pick({{ $i }}, '{{ $letter }}')" :disabled="paused" :aria-pressed="answers[{{ $i }}] === '{{ $letter }}'"
+                                    class="flex w-full items-start gap-3 rounded-md border px-3 py-2 text-left disabled:cursor-not-allowed disabled:opacity-60"
                                     :class="answers[{{ $i }}] === '{{ $letter }}' ? 'border-emerald-500 bg-emerald-50 font-medium' : 'border-gray-300 bg-white hover:border-emerald-400'">
                                 <span class="mt-1.5 h-4 w-4 shrink-0 rounded-full border-2" :class="answers[{{ $i }}] === '{{ $letter }}' ? 'border-emerald-600 bg-emerald-600 shadow-[inset_0_0_0_2px_white]' : 'border-gray-400'"></span>
                                 <span><span class="font-semibold">{{ $letter }}.</span> {{ $opt }}</span>
@@ -113,7 +130,7 @@
     <div class="fixed inset-x-0 bottom-0 z-30 border-t border-gray-200 bg-white px-4 py-2">
         <div class="mx-auto grid max-w-7xl grid-cols-6 gap-2 text-sm font-medium lg:flex">
             <button type="button" @click="mark()" class="col-span-2 rounded-md border border-violet-500 px-3 py-2 text-violet-700" x-text="marked[cur] ? 'માર્ક કાઢો' : 'ફરી જોવા માર્ક'"></button>
-            <button type="button" @click="clear()" class="col-span-2 rounded-md border border-gray-300 px-3 py-2 text-gray-700">જવાબ ભૂંસો</button>
+            <button type="button" @click="clear()" :disabled="paused" class="disabled:opacity-40 col-span-2 rounded-md border border-gray-300 px-3 py-2 text-gray-700">જવાબ ભૂંસો</button>
             <button type="button" @click="palette = true" class="col-span-2 rounded-md border border-gray-300 px-3 py-2 text-gray-700 lg:hidden">બધા પ્રશ્ન</button>
             <button type="button" @click="step(-1)" :disabled="cur === order[0]" class="col-span-3 rounded-md border border-gray-300 px-4 py-2 text-gray-700 disabled:opacity-40 lg:ml-auto">← પાછળ</button>
             <button type="button" @click="step(1)" class="col-span-3 rounded-md bg-emerald-600 px-4 py-2 text-white hover:bg-emerald-700">સેવ કરી આગળ →</button>

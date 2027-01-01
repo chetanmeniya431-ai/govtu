@@ -80,6 +80,8 @@ Quick start:
    Screen like the computer-based exam (user request 2026-12-31): one tab per section (any section, any time; TA Part B = one
    tab "કમ્પ્યુટર" with all 120, user decision), one question at a time,
    question palette with 5 states, mark for review, summary before submit. No site menu during a test (`focus` layout).
+   Pause / resume (user request 2027-01-01): `paused_at` on the attempt; one button beside the clock, no separate
+   pause screen (user decision). The clock stands still on the server, resume moves `started_at`; no answering while paused.
    The test list shows only the last result of a test; `/mock/{slug}/results` lists all of them (user request 2027-01-01).
    A question starting with "(ઉપરનો ફકરો)" or "(Passage above)" gets its passage repeated; any other question must stand alone.
 5. **Last-minute revision** (user decision 2026-12-17, replaced the "mark for revision" list) — `/revision/{section}`

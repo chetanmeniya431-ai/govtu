@@ -81,6 +81,33 @@ class TutorTest extends TestCase
         $this->get(route('mock-result', $attempt))->assertOk()->assertSee($topic->url(), false);
     }
 
+    public function test_pause_stops_the_clock_and_resume_continues_it(): void
+    {
+        $this->freezeSecond();
+        $test = fn () => Livewire::test(MockTest::class, ['slug' => 'mock-16']);
+        $total = Mock::where('slug', 'mock-16')->value('minutes') * 60;
+        $list = route('exam-mocks', Mock::where('slug', 'mock-16')->value('exam'));
+
+        $page = $test();
+        $this->travel(10)->minutes();
+        $page->call('pause')->assertReturned($total - 600);
+        $this->travel(5)->hours();
+        $page->call('pause')->assertReturned($total - 600); // a second tap changes nothing
+        $test()->assertViewHas('paused', true)->assertViewHas('secondsLeft', $total - 600); // page opened again
+        $this->get($list)->assertSee('ફરી ચાલુ કરો');
+        $page->call('submit', [], true)->assertNoRedirect(); // the clock of another tab cannot end a paused test
+        $this->assertNull(MockAttempt::firstOrFail()->submitted_at);
+
+        $page->call('resume')->assertReturned($total - 600);
+        $this->travel(1)->minutes();
+        $page->call('resume')->assertReturned($total - 660);
+        $this->get($list)->assertDontSee('ફરી ચાલુ કરો');
+        $this->travel(3)->hours();
+        $page->call('pause')->assertReturned(0); // time is over: cannot be paused
+        $page->call('submit', [], true)->assertRedirect();
+        $this->assertSame(1, MockAttempt::count());
+    }
+
     public function test_test_list_shows_only_the_last_result_and_links_to_all(): void
     {
         $mock = Mock::where('slug', 'mock-16')->firstOrFail();
